@@ -9,8 +9,16 @@ export default async function handler(req, res) {
         return res.status(405).json({ _error: "Method not allowed" });
     }
 
-    const { userInput, category } = req.body;
-    const apiKey = process.env.GEMINI_API_KEY; // Safely hidden on Vercel!
+    const { userInput, category } = req.body || {};
+    if (!userInput || !category) {
+        return res.status(400).json({ _error: "Missing userInput or category" });
+    }
+
+    const apiKey = process.env.GEMINI_API_KEY;
+    if (!apiKey) {
+        return res.status(500).json({ _error: "GEMINI_API_KEY is not set on Vercel" });
+    }
+
     const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
 
     const promptText = `You are the anime trivia judge for "Animeillion: Mt. Fuji Ascent".
