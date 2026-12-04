@@ -151,7 +151,7 @@
           { "name": "Tan Otori", "anime": "Even the Student Council Has Its Holes!", "aliases": ["tan","otori"], "pop": 56, "note": "Sometimes it takes a man to be 'best girl'" },
           { "name": "Jinta Yadomi", "anime": "Anohana: The Flower We Saw That Day", "aliases": ["jintan", "jinta","yadomi"], "pop": 18, "note": "It happened once, I think..." },
           { "name": "Yu Ishigami", "anime": "Kaguya-sama: Love is War", "aliases": ["yu","ishigami"], "pop": 8, "note": "Holy tuff" },
-          { "name": "Subaru Natsuki", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["Subaru Natsuki", "Natsumi Schwartz","Natsumi","Schwartz","Subaru","Natsuki"], "pop": 1, "note": "Best girl." }
+          { "name": "Subaru Natsuki", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["Natsuki Subaru", "Natsumi Schwartz","Natsumi","Schwartz","Subaru","Natsuki"], "pop": 1, "note": "Best girl." }
          ]
       },
       {
@@ -196,7 +196,7 @@
       {
         "id": "d1-5",
         "sector": "PERSON",
-        "prompt": "Name an anime Youtube channel or streamer with more than 10k followers.",
+        "prompt": "Name an anime YouTube channel or streamer with more than 10k followers.",
         "hint": "Anyone with a account on YouTube, Tiktok, Twitch, or Instagram.",
         "answers": [
             { "name": "TheAnimeMen", "aliases": ["the anime men"], "pop": 92, "note": "Peak music videos :D" },
@@ -204,6 +204,98 @@
             { "name": "SephirothSword57", "aliases": ["sephiroth sword", "seph sama"], "pop": 37, "note": "The one and only GOAAAT" },
             { "name": "The React Pack", "aliases": [], "pop": 15, "note": "Reaction channels can get pretty niche." },
             { "name": "firefoxvulpix", "aliases": ["fire", "firefox"], "pop": 1, "note": "Fellow 'Aikatsu Stars!' enjoyer" }
+        ]
+      }
+    ]
+  },
+  "2026-12-05": {
+    "title": "Daily #3",
+    "stages": [
+      {
+        "id": "d3-1",
+        "sector": "CHARACTER",
+        "prompt": "Name a hero from One Punch Man.",
+        "hint": "Anyone in a hero registry.",
+        "answers": [
+          { "name": "Saitama", "anime": "One Punch Man", "aliases": ["caped baldy", "one punch man"], "pop": 95, "note": "Bald guy." },
+          { "name": "Genos", "anime": "One Punch Man", "aliases": ["demon cyborg"], "pop": 87, "note": "Highkey carried by Dr. Kuseno" },
+          { "name": "Tatsumaki", "anime": "One Punch Man", "aliases": ["terrible tornado","tornado","tornado of terror"], "pop": 84, "note": "ouu shi" },
+          { "name": "Bang", "anime": "One Punch Man", "aliases": ["silverfang"], "pop": 75, "note": "What does he even do?" },
+          { "name": "Fubuki", "anime": "One Punch Man", "aliases": ["blizzard", "blizzard of hell"], "pop": 73, "note": "ouu shi" },
+          { "name": "King", "anime": "One Punch Man", "aliases": [], "pop": 81, "note": "Top ten tuff" },
+          { "name": "Metal Knight", "anime": "One Punch Man", "aliases": ["bofoi"], "pop": 70, "note": "What does he even do?" },
+          { "name": "Drive Knight", "anime": "One Punch Man", "aliases": [], "pop": 37, "note": "What does he even do?" },
+          { "name": "Zombieman", "anime": "One Punch Man", "aliases": [], "pop": 51, "note": "Genuinely a cool character" },
+          { "name": "Puri-Puri Prisoner", "anime": "One Punch Man", "aliases": [], "pop": 75, "note": "Freaaakkky" },
+          { "name": "Watchdog Man", "anime": "One Punch Man", "aliases": [], "pop": 35, "note": "Furry." },
+          { "name": "Tank-Top Master", "anime": "One Punch Man", "aliases": [], "pop": 68, "note": "Has a whole ahh legion." },
+          { "name": "Lightning Max", "anime": "One Punch Man", "aliases": [], "pop": 49, "note": "What does he even do?" },
+          { "name": "Spring Mustachio", "anime": "One Punch Man", "aliases": [], "pop": 18, "note": "What does he even do?" },
+          { "name": "Stinger", "anime": "One Punch Man", "aliases": [], "pop": 31, "note": "What does he even do?" },
+          { "name": "Lightning Genji", "anime": "One Punch Man", "aliases": [], "pop": 25, "note": "What does he even do?" },
+          { "name": "Golden Ball", "anime": "One Punch Man", "aliases": [], "pop": 11, "note": "What does he even do?" },
+          { "name": "Suiryu", "anime": "One Punch Man", "aliases": [], "pop": 1, "note": "Bet you never though of this." }
+         ]
+      },
+      {
+        "id": "d3-2",
+        "sector": "COMPANY",
+        "prompt": "Name an anime streaming service.",
+        "hint": "A platform for watching anime online.",
+        "answers": [
+          { "name": "Crunchyroll", "aliases": [], "pop": 97, "note": "You never had an original thought." },
+          { "name": "Netflix", "aliases": [], "pop": 92, "note": "You never had an original thought." },
+          { "name": "Hulu", "aliases": [], "pop": 84, "note": "green" },
+          { "name": "Funimation", "aliases": [], "pop": 54, "note": "rip funimation" },
+          { "name": "Pirate Site", "aliases": ["pirate"], "pop": 80, "note": "You gotta do what you gotta do." },
+          { "name": "Amazon Prime Video", "aliases": ["prime video"], "pop": 87, "note": "You never had an original thought." },
+          { "name": "HBO Max", "aliases": ["hbo"], "pop": 80, "note": "purpur" },
+          { "name": "Disney+", "aliases": ["disney plus"], "pop": 85, "note": "You never had an original thought." },
+          { "name": "YouTube TV", "aliases": [], "pop": 73, "note": "YouTube but rarer" },
+          { "name": "YouTube", "aliases": ["yt"], "pop": 82, "note": "i mean ok ig" },
+          { "name": "Animepahe", "aliases": [], "pop": 29, "note": "w ball" },
+          { "name": "animemusicquiz", "aliases": ["amq"], "pop": 18, "note": "You can watch clips, I guess." },
+          { "name": "HIDIVE", "aliases": [], "pop": 51, "note": "Crunchyroll, but rarer" },
+          { "name": "GIF Library", "aliases": ["giphy", "tumblr", "tenor"], "pop": 1, "note": "You can watch the entirity of Spirited Away on a GIF." }
+         ]
+      },
+      {
+        "id": "d3-3",
+        "sector": "CHARACTER",
+        "prompt": "Name a Pokémon.",
+        "hint": "Any Pokémon from any generation or media (as listed in the Pokedex). Think of unknown ones.",
+        "answers": [
+          { "name": "Pikachu", "anime": "Pokémon", "aliases": ["pika"], "pop": 100, "note": "I also have an electronic mouse." },
+          { "name": "Charizard", "anime": "Pokémon", "aliases": ["char"], "pop": 95, "note": "dragon" },
+          { "name": "Ferrothorn", "anime": "Pokémon", "aliases": [], "pop": 55, "note": "Harder than steel, just like me" },
+          { "name": "Dhelmise", "anime": "Pokémon", "aliases": [], "pop": 35, "note": "I mean it's an anchor, what else can I say?" },
+          { "name": "Unown", "anime": "Pokémon", "aliases": ["unknown"], "pop": 1, "note": "No one knows this Pokemon; it's unown." }
+        ]
+      },
+      {
+        "id": "d3-4",
+        "sector": "GROUP",
+        "prompt": "Name a terrorist/criminal organization in an anime series.",
+        "hint": "Any group or organization in an anime that can be classified as a terrorist or criminal organization.",
+        "answers": [
+          { "name": "Akatsuki", "anime": "Naruto", "aliases": [], "pop": 92, "note": "Tourist answer." },
+          { "name": "The Monster Association", "anime": "One Punch Man", "aliases": ["the monster assoc", "monster association"], "pop": 85, "note": "Orochi highkey chopped" },
+          { "name": "N.H.K", "anime": "Welcome to the N.H.K", "aliases": ["the nhk", "nhk"], "pop": 15, "note": "At least according to Tatsuhiro Satou" },
+          { "name": "The Brimhats", "anime": "Witch Hat Atelier", "aliases": ["brimhats"], "pop": 34, "note": "Freaky ahh witches" },
+          { "name": "The Shinomiya Conglomerate", "anime": "One Punch Man", "aliases": ["The Shinomiya Zaibatsu", "the shinomiya family", "shinomiya family", "shinomiya", "shinomiya conglomerate", "shinomiya zaibatsu"], "pop": 1, "note": "It is a mafia, as stated by Betsy, and revealed later in the manga." }
+        ]
+      },
+      {
+        "id": "d3-5",
+        "sector": "ANIME",
+        "prompt": "Name an upcoming anime.",
+        "hint": "Any season of anime that has not premiered and has been announced to be in production.",
+        "answers": [
+            { "name": "Mashle: Magic and Muscles Season 3: The Tri-Magicathlon Divine Visionary Final Exam Arc", "aliases": ["mashle", "mashle season 3", "the trimagicathlon divine visionary final exam arc"], "pop": 82, "note": "It premieres on January 9, 2027." },
+            { "name": "One-Punch Man Season 3 Part 2", "aliases": ["opm", "opm s3 p2", "opm season 3 part 2", "opm s4", "opm s3 part 2", "one punch man", "one punch man season 4"], "pop": 91, "note": "It premieres on January 9, 2027." },
+            { "name": "Now That We Draw", "aliases": ["Kakunaru Ue wa"], "pop": 46, "note": "It premieres on January 8, 2027" },
+            { "name": "The Guy She Was Interested in Wasn't a Guy at All", "aliases": ["TGSWIIWAGAA", "Green Yuri", "KiniOto", "Kininatteru Hito ga Otoko ja Nakatta"], "pop": 62, "note": "It premieres on January 8, 2027" },
+            { "name": "One Punch Man", "aliases": ["opm"], "pop": 1, "note": "HEROOO" }
         ]
       }
     ]
