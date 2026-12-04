@@ -150,7 +150,8 @@
           { "name": "Astolfo", "anime": "Fate Series", "aliases": [], "pop": 97, "note": "Yaammmmmms" },
           { "name": "Tan Otori", "anime": "Even the Student Council Has Its Holes!", "aliases": ["tan","otori"], "pop": 56, "note": "Sometimes it takes a man to be 'best girl'" },
           { "name": "Jinta Yadomi", "anime": "Anohana: The Flower We Saw That Day", "aliases": ["jintan", "jinta","yadomi"], "pop": 18, "note": "It happened once, I think..." },
-          { "name": "Subaru Natsuki", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["Natsumi Schwartz","Natsumi","Schwartz","Subaru","Natsuki"], "pop": 1, "note": "Best girl." }
+          { "name": "Yu Ishigami", "anime": "Kaguya-sama: Love is War", "aliases": ["yu","ishigami"], "pop": 8, "note": "Holy tuff" },
+          { "name": "Subaru Natsuki", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["Subaru Natsuki", "Natsumi Schwartz","Natsumi","Schwartz","Subaru","Natsuki"], "pop": 1, "note": "Best girl." }
          ]
       },
       {
@@ -161,6 +162,7 @@
         "answers": [
           { "name": "Star Platinum", "aliases": [], "pop": 91, "note": "Super iconic" },
           { "name": "Super Fly", "aliases": [], "pop": 65, "note": "Pretty niche, ig" },
+          { "name": "Bastet", "aliases": [], "pop": 25, "note": "Mad freaaakkyyyy" },
           { "name": "Wired", "aliases": [], "pop": 24, "note": "Part 7 is peak?" },
           { "name": "Gucci Bag Stand", "aliases": ["gucci", "gucci bag"], "pop": 1, "note": "Why does this even exist?" }
          ]
@@ -173,6 +175,7 @@
         "answers": [
           { "name": "Mashle", "aliases": ["mash", "masshuru"], "pop": 92, "note": "You never had an original thought." },
           { "name": "Re:Zero - Starting Life in Another World", "aliases": ["re zero", "zero kara hajimeru isekai seikatsu"], "pop": 76, "note": "Expectedly peak." },
+          { "name": "Witch Hat Atelier", "aliases": ["wha","witch hat", "tongari boshi no atorie"], "pop": 58, "note": "Tetia the GOAAAT" },
           { "name": "Little Witch Academia", "aliases": ["lwa","little witch"], "pop": 45, "note": "Unexpectedly peak." },
           { "name": "Howl's Moving Castle", "aliases": ["howls", "hauru no ugoku shiro"], "pop": 1, "note": "Top ten things no one has ever thought about." }
         ]
@@ -184,6 +187,7 @@
         "hint": "Japanese animated shows centered on characters who perform as pop idols through singing, dancing, or public appearances.",
         "answers": [
           { "name": "'Oshi No Ko'", "aliases": ["oshi"], "pop": 94, "note": "'It's only good when they're blood related!' - Yuki Suou" },
+          { "name": "Umamusume: Pretty Derby", "aliases": ["umamusu", "umamusume","pretty derby"], "pop": 90, "note": "'Special Week looks r******' - Gavin" },
           { "name": "Love Live!", "aliases": ["rabu raibu"], "pop": 78, "note": "Idol anime classic" },
           { "name": "Aikatsu Stars!", "aliases": ["aikatsu", "aidoru katsudou stars", "aidoru katsudou"], "pop": 35, "note": "'Fire' moment-" },
           { "name": "Cosmic Princess Kaguya!", "aliases": ["cpk", "chou kaguya hime"], "pop": 1, "note": "Genuinely so peak" }
@@ -193,7 +197,7 @@
         "id": "d1-5",
         "sector": "PERSON",
         "prompt": "Name an anime Youtube channel or streamer with more than 10k followers.",
-        "hint": "Anyone.",
+        "hint": "Anyone with a account on YouTube, Tiktok, Twitch, or Instagram.",
         "answers": [
             { "name": "TheAnimeMen", "aliases": ["the anime men"], "pop": 92, "note": "Peak music videos :D" },
             { "name": "penguinz0", "aliases": ["moist critical", "moist"], "pop": 78, "note": "He does anime commentary sometimes." },
