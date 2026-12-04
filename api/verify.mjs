@@ -1,5 +1,4 @@
 export default async function handler(req, res) {
-    // Allow your GitHub Pages site to talk to this backend
     res.setHeader("Access-Control-Allow-Origin", "*");
     res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
     res.setHeader("Access-Control-Allow-Headers", "Content-Type");
@@ -19,7 +18,7 @@ export default async function handler(req, res) {
         return res.status(500).json({ _error: "GEMINI_API_KEY is not set on Vercel" });
     }
 
-    const apiUrl = `https://googleapis.com{apiKey}`;
+    const apiUrl = "https://googleapis.com";
 
     const promptText = `You are the anime trivia judge for "Animeillion: Mt. Fuji Ascent".
 Determine if the player's answer is a factually valid match for the prompt and hint below.
@@ -48,11 +47,15 @@ Player's Answer: "${userInput}"`;
         try {
             const response = await fetch(apiUrl, {
                 method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
+                headers: {
+                    'Content-Type': 'application/json',
+                    'x-goog-api-key': apiKey
+                },
                 body: JSON.stringify(payload)
             });
             if (!response.ok) {
-                lastError = `HTTP ${response.status}`;
+                const errText = await response.text();
+                lastError = `HTTP ${response.status}: ${errText}`;
                 throw new Error(lastError);
             }
             const data = await response.json();
@@ -64,7 +67,7 @@ Player's Answer: "${userInput}"`;
             const cleanedJson = rawText.replace(/^```json\s*/i, '').replace(/```\s*$/i, '').trim();
             return res.status(200).json(JSON.parse(cleanedJson));
         } catch (err) {
-            lastError = err.message || "Network error";
+            lastError = err.cause?.message || err.message || "Network error";
             if (attempt === delays.length) {
                 return res.status(500).json({ _error: lastError });
             }
