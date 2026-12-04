@@ -209,7 +209,7 @@
         <section id="screen-menu" class="max-w-3xl mx-auto w-full text-center space-y-6 my-auto py-4">
             <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-panel text-xs font-mono text-sky-200 border-sky-400/30 animate-float">
                 <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
-                <span id="daily-banner-label">DAILY ASCENT #6 • DEC 3, 2026</span>
+                <span id="daily-banner-label">DAILY ASCENT</span>
             </div>
 
             <h2 id="menu-intro-headline" class="font-display text-4xl sm:text-6xl font-extrabold tracking-tight leading-tight">
@@ -240,7 +240,7 @@
                     <div class="min-w-0">
                         <span class="inline-block px-2 py-0.5 rounded bg-amber-400/15 font-mono text-[10px] uppercase tracking-wider text-amber-300 mb-1">ARCHIVE</span>
                         <div class="font-display font-extrabold text-xl sm:text-2xl text-amber-200 tracking-tight leading-none">ARCHIVE</div>
-                        <p class="text-xs text-slate-300 mt-1 truncate">Play or replay an archiveof expeditions.</p>
+                        <p class="text-xs text-slate-300 mt-1 truncate">Play or replay an archive of expeditions.</p>
                     </div>
                     <div class="w-11 h-11 shrink-0 rounded-xl bg-slate-900/90 border border-amber-400/40 text-amber-300 flex items-center justify-center group-hover:rotate-6 transition-transform">
                         <i class="fa-solid fa-box-archive text-base"></i>
@@ -1027,7 +1027,7 @@
                 document.getElementById('play-btn-subtitle').textContent = `Peak: ${todayRecord.elevation.toLocaleString()}m • Tap to inspect & share report`;
             } else {
                 document.getElementById('play-btn-title').textContent = `PLAY`;
-                document.getElementById('play-btn-subtitle').textContent = `Daily Ascent #${dailyNum} - (${dateLabel})`;
+                document.getElementById('play-btn-subtitle').textContent = `Daily Ascent #${dailyNum}`;
             }
 
             if (saved.streak > 0 || saved.bestElevation > 0) {
