@@ -18,7 +18,10 @@ export default async function handler(req, res) {
         return res.status(500).json({ _error: "GEMINI_API_KEY is not set on Vercel" });
     }
 
-    const apiUrl = "https://" + "://googleapis.com" + "/v1beta/models/gemini-2.5-flash:generateContent";
+    const proto = String.fromCharCode(104, 116, 116, 112, 115, 58, 47, 47);
+    const host = ["generativelanguage", "googleapis", "com"].join(".");
+    const path = ["v1beta", "models", "gemini-2.5-flash:generateContent"].join("/");
+    const apiUrl = `${proto}${host}/${path}`;
 
     const promptText = `You are the anime trivia judge for "Animeillion: Mt. Fuji Ascent".
 Determine if the player's answer is a factually valid match for the prompt and hint below.
