@@ -1,5 +1,5 @@
 {
-  "2026-12-04": {
+  "2026-12-3": {
     "title": "Daily #1",
     "stages": [
       {
@@ -109,14 +109,14 @@
         "id": "d1-4",
         "sector": "ANIME",
         "prompt": "Name an anime series that contains English lyrics in its opening theme.",
-        "hint": "If must contain English lyrics, not just a loanword in Japanese that sounds like an English word. Any season of the show may apply.",
+        "hint": "If must contain English lyrics, not just a loanword in Japanese that sounds like an English word. Any season of the show may apply. English covers or any English-ified song that was not part of the official release of the anime are not valid.",
         "answers": [
           { "name": "Cowboy Bebop", "aliases": ["bebop"], "pop": 82, "note": "get ready lets go" },
           { "name": "Cyberpunk Edgerunners", "aliases": ["Cyberpunk","cp"], "pop": 87, "note": "" },
           { "name": "Mob Psycho 100", "aliases": ["mob", "mob pyscho"], "pop": 76, "note": "1 2 3..." },
           { "name": "Serial Experiments Lain", "aliases": ["lain"], "pop": 94, "note": "and you dont seem to understand" },
           { "name": "Kaiju No. 8", "aliases": ["kaiju no 8"], "pop": 92, "note": "ive seen hell rise" },
-          { "name": "One Punch Man", "aliases": ["opm"], "pop": 1, "note": "HEROOO" }
+          { "name": "One Punch Man", "aliases": ["opm", "wan pan man", "one punch"], "pop": 1, "note": "HEROOO" }
         ]
       },
       {
@@ -133,8 +133,74 @@
             { "name": "Akamaru", "anime": "Naruto", "aliases": [], "pop": 74, "note": "" },
             { "name": "Shiro", "anime": "Crayon Shin-chan", "aliases": [], "pop": 50, "note": "" },
             { "name": "Koro-sensei's Dog Form", "anime": "Assassination Classroom", "aliases": ["Koro-sensei", "koro sensei", "koro"], "pop": 32, "note": "" },
-            { "name": "The Dog from Petting a Dog", "anime": "Assassination Classroom", "aliases": ["petting a dog", "petting a dog dog"], "pop": 1, "note": "" }
+            { "name": "The Dog from Petting a Dog", "anime": "Petting a Dog", "aliases": ["petting a dog", "petting a dog dog"], "pop": 1, "note": "" }
           ]
+      }
+    ]
+  },
+  "2026-12-04": {
+    "title": "Daily #2",
+    "stages": [
+      {
+        "id": "d2-1",
+        "sector": "CHARACTER",
+        "prompt": "Name a femboy from an anime series.",
+        "hint": "A male character who dresses like a female character.",
+        "answers": [
+          { "name": "Astolfo", "anime": "Fate Series", "aliases": [], "pop": 97, "note": "Yaammmmmms" },
+          { "name": "Tan Otori", "anime": "Even the Student Council Has Its Holes!", "aliases": ["tan","otori"], "pop": 56, "note": "Sometimes it takes a man to be 'best girl'" },
+          { "name": "Jinta Yadomi", "anime": "Anohana: The Flower We Saw That Day", "aliases": ["jintan", "jinta","yadomi"], "pop": 18, "note": "It happened once, I think..." },
+          { "name": "Subaru Natsuki", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["Natsumi Schwartz","Natsumi","Schwartz","Subaru","Natsuki"], "pop": 1, "note": "Best girl." }
+         ]
+      },
+      {
+        "id": "d1-2",
+        "sector": "ABILITY",
+        "prompt": "Name a stand in JoJo's Bizarre Adventure.",
+        "hint": "A supernatural ability possessed by a character in the series- including all spin-offs, side stories, or adaptations.",
+        "answers": [
+          { "name": "Star Platinum", "aliases": [], "pop": 91, "note": "Super iconic" },
+          { "name": "Super Fly", "aliases": [], "pop": 65, "note": "Pretty niche, ig" },
+          { "name": "Wired", "aliases": [], "pop": 24, "note": "Part 7 is peak?" },
+          { "name": "Gucci Bag Stand", "aliases": ["gucci", "gucci bag"], "pop": 1, "note": "Why does this even exist?" }
+         ]
+      },
+      {
+        "id": "d1-3",
+        "sector": "ANIME",
+        "prompt": "Name an anime where the protagonist is not able to use magic in a world with magic.",
+        "hint": "Pretty awesome trope.",
+        "answers": [
+          { "name": "Mashle", "aliases": ["mash", "masshuru"], "pop": 92, "note": "You never had an original thought." },
+          { "name": "Re:Zero - Starting Life in Another World", "aliases": ["re zero", "zero kara hajimeru isekai seikatsu"], "pop": 76, "note": "Expectedly peak." },
+          { "name": "Little Witch Academia", "aliases": ["lwa","little witch"], "pop": 45, "note": "Unexpectedly peak." },
+          { "name": "Howl's Moving Castle", "aliases": ["howls", "hauru no ugoku shiro"], "pop": 1, "note": "Top ten things no one has ever thought about." }
+        ]
+      },
+      {
+        "id": "d1-4",
+        "sector": "ANIME",
+        "prompt": "Name an idol anime series.",
+        "hint": "Japanese animated shows centered on characters who perform as pop idols through singing, dancing, or public appearances.",
+        "answers": [
+          { "name": "'Oshi No Ko'", "aliases": ["oshi"], "pop": 94, "note": "'It's only good when they're blood related!' - Yuki Suou" },
+          { "name": "Love Live!", "aliases": ["rabu raibu"], "pop": 78, "note": "Idol anime classic" },
+          { "name": "Aikatsu Stars!", "aliases": ["aikatsu", "aidoru katsudou stars", "aidoru katsudou"], "pop": 35, "note": "'Fire' moment-" },
+          { "name": "Cosmic Princess Kaguya!", "aliases": ["cpk", "chou kaguya hime"], "pop": 1, "note": "Genuinely so peak" }
+        ]
+      },
+      {
+        "id": "d1-5",
+        "sector": "PERSON",
+        "prompt": "Name an anime Youtube channel or streamer with more than 10k followers.",
+        "hint": "Anyone.",
+        "answers": [
+            { "name": "TheAnimeMen", "aliases": ["the anime men"], "pop": 92, "note": "Peak music videos :D" },
+            { "name": "penguinz0", "aliases": ["moist critical", "moist"], "pop": 78, "note": "He does anime commentary sometimes." },
+            { "name": "SephirothSword57", "aliases": ["sephiroth sword", "seph sama"], "pop": 37, "note": "The one and only GOAAAT" },
+            { "name": "The React Pack", "aliases": [], "pop": 15, "note": "Reaction channels can get pretty niche." },
+            { "name": "firefoxvulpix", "aliases": ["fire", "firefox"], "pop": 1, "note": "Fellow 'Aikatsu Stars!' enjoyer" }
+        ]
       }
     ]
   }

@@ -87,7 +87,7 @@
         }
 
         /* Rarity Glows */
-        .glow-basecamp { box-shadow: 0 0 20px rgba(148, 163, 184, 0.25); border-color: #94a3b8; }
+        .glow-larper { box-shadow: 0 0 20px rgba(148, 163, 184, 0.25); border-color: #94a3b8; }
         .glow-clever { box-shadow: 0 0 25px rgba(52, 211, 153, 0.3); border-color: #34d399; }
         .glow-solid { box-shadow: 0 0 30px rgba(56, 189, 248, 0.4); border-color: #38bdf8; }
         .glow-niche { box-shadow: 0 0 35px rgba(244, 114, 182, 0.45); border-color: #f472b6; }
@@ -266,7 +266,7 @@
             <div class="grid grid-cols-2 sm:grid-cols-6 gap-2 max-w-2xl mx-auto pt-2">
                 <div class="glass-panel p-2.5 rounded-xl border-slate-500/30 text-center">
                     <div class="text-[11px] font-mono text-slate-400">90%–99% POP</div>
-                    <div class="font-bold text-xs text-slate-200 mt-0.5">BASE CAMP</div>
+                    <div class="font-bold text-xs text-slate-200 mt-0.5">LARPER</div>
                     <div class="text-[11px] text-sky-300 font-mono">+0m-100m</div>
                 </div>
                 <div class="glass-panel p-2.5 rounded-xl border-emerald-500/30 text-center">
@@ -1293,9 +1293,9 @@
 
             if (popularity >= 90) {
                 return {
-                    tier: "BASE CAMP",
+                    tier: "LARPER",
                     badgeClass: "bg-slate-500/20 text-slate-300 border border-slate-400/30",
-                    glowClass: "glow-basecamp",
+                    glowClass: "glow-larper",
                     elevation: elevationGained,
                     points: pointsGained,
                     sound: "common"
@@ -2048,10 +2048,11 @@
         function getAscentEmojiGrid(history) {
             return history.map(item => {
                 if (item.status !== 'success') return '⬛';
-                if (item.pop <= 7) return '🟨';
-                if (item.pop <= 19) return '🟪';
-                if (item.pop <= 39) return '🟦';
-                if (item.pop <= 69) return '🟩';
+                if (item.pop === 1) return '🟨';
+                if (item.pop <= 20) return '🟪';
+                if (item.pop <= 40) return '🟥';
+                if (item.pop <= 70) return '🟦';
+                if (item.pop <= 90) return '🟩';
                 return '⬜';
             }).join('');
         }
@@ -2074,11 +2075,11 @@
             const saved = loadSavedData();
             document.getElementById('summary-streak').textContent = `${saved.streak || 0} 🔥`;
 
-            let rankTitle = "Base Camp Hiker";
+            let rankTitle = "Base Camper";
             let rankDesc = "You took your first steps up Mt. Fuji. Next climb, dig into deeper anime cuts to reach the summit!";
 
             if (totalElevation >= 3776) {
-                rankTitle = "Animeillion Summit Conqueror";
+                rankTitle = "Animeillion Summiter";
                 rankDesc = "Legendary! You reached the 3,776m peak of Mt. Fuji with encyclopedic deep-cut anime knowledge.";
             } else if (totalElevation >= 3100) {
                 rankTitle = "8th Station Connoisseur";
