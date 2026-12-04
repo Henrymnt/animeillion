@@ -20,7 +20,7 @@ export default async function handler(req, res) {
 
     const proto = String.fromCharCode(104, 116, 116, 112, 115, 58, 47, 47);
     const host = ["generativelanguage", "googleapis", "com"].join(".");
-    const path = ["v1beta", "models", "gemini-2.5-flash:generateContent"].join("/");
+    const path = ["v1beta", "models", "gemini-3.5-flash-lite:generateContent"].join("/");
     const apiUrl = `${proto}${host}/${path}`;
 
     const promptText = `You are the anime trivia judge for "Animeillion: Mt. Fuji Ascent".
