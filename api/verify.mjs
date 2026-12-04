@@ -42,7 +42,7 @@ Player's Answer: "${userInput}"`;
         }
     };
 
-    const delays =;
+    const delays = new Array(500, 1000);
     let lastError = "";
     for (let attempt = 0; attempt <= delays.length; attempt++) {
         try {
