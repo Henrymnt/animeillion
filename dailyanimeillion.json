@@ -1,0 +1,141 @@
+{
+  "2026-12-03": {
+    "title": "Daily #1",
+    "stages": [
+      {
+        "id": "d1-1",
+        "sector": "CHARACTER",
+        "prompt": "Name an anime character with white hair and red eyes.",
+        "hint": "The first name, last name, or full name works.",
+        "answers": [
+          { "name": "Ken Kaneki", "anime": "Tokyo Ghoul", "aliases": ["ken", "kaneki"], "pop": 95, "note": "Tokyo Ghoul guy" },
+          { "name": "Kaworu Nagisa", "anime": "Neon Genesis Evangelion", "aliases": ["kaworu"], "pop": 79, "note": ":sad-emoji:" },
+          { "name": "Hajime Nagumo", "anime": "Arifureta: From Commonplace to World's Strongest", "aliases": ["hajime", "nagumo"], "pop": 34, "note": "Cool" },
+          { "name": "Rudo", "anime": "Gachiakuta", "aliases": ["trash guy"], "pop": 83, "note": "trash guy" },
+          { "name": "Shion", "anime": "No. 6", "aliases": [], "pop": 17, "note": "L cheats" },
+          { "name": "Rumi Usagiyama", "anime": "My Hero Academia", "aliases": ["mirko","rumi","usagiyama"], "pop": 65, "note": "We ALL goon to ts" },
+          { "name": "Eri", "anime": "My Hero Academia", "aliases": [], "pop": 53, "note": "Subaru in another world smh" },
+          { "name": "Moka Akashiya", "anime": "Rosario + Vampire", "aliases": ["moka","akashiya"], "pop": 59, "note": "Why" },
+          { "name": "Alice Nakiri", "anime": "Food Wars! Shokugeki no Soma", "aliases": ["alice", "nakiri"], "pop": 43, "note": "Why" },
+          { "name": "Kasane Randall", "anime": "Scarlet Nexus", "aliases": ["kasane", "randall"], "pop": 15, "note": "Pretty niche" },
+          { "name": "Soul Eater Evans", "anime": "Soul Eater", "aliases": ["Soul eater", "evans"], "pop": 73, "note": "" },
+          { "name": "Bell Cranel", "anime": "Is It Wrong to Try to Pick Up Girls in a Dungeon?", "aliases": ["bell", "cranel"], "pop": 69, "note": "" },
+          { "name": "Scar", "anime": "Fullmetal Alchemist: Brotherhood", "aliases": [], "pop": 64, "note": "" },
+          { "name": "Accelerator", "anime": "A Certain Magical Index", "aliases": [], "pop": 54, "note": "" },
+          { "name": "Juzo Suzuya", "anime": "Tokyo Ghoul", "aliases": ["Juuzou Suzuya", "Suzuya"], "pop": 44, "note": "" },
+          { "name": "Yuma Kuga", "anime": "World Trigger", "aliases": ["kuga"], "pop": 34, "note": "" },
+          { "name": "Illyasviel von Einzbern", "anime": "Fate/Stay Night", "aliases": ["Von Einzbern", "Illya"], "pop": 59, "note": "" },
+          { "name": "Aru Akise", "anime": "Future Diary", "aliases": ["Akise"], "pop": 44, "note": "" },
+          { "name": "Koneko Toujou", "anime": "High School DxD", "aliases": ["Tojo", "Toujou"], "pop": 32, "note": "" },
+          { "name": "Noe Archiviste", "anime": "The Case Study of Vanitas", "aliases": ["Noe", "Archiviste"], "pop": 9, "note": "" },
+          { "name": "Prussia", "anime": "Hetalia", "aliases": ["Gilbert Beilschmidt", "Gilbert", "Beilschmidt"], "pop": 6, "note": "" },
+          { "name": "Nano Eiai", "anime": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You", "aliases": ["Nano","Eiai"], "pop": 32, "note": "" },
+          { "name": "Tsukuyomi", "anime": "Oshi No Ko", "aliases": [], "pop": 28, "note": "" },
+          { "name": "The White Lady", "anime": "The Apothecary Diaries", "aliases": [], "pop": 39, "note": "" },
+          { "name": "Sophia Ascart", "anime": "My Next Life as a Villainess: All Routes Lead to Doom!", "aliases": ["Sophia", "Ascart"], "pop": 12, "note": "" },
+          { "name": "Shiro", "anime": "Deadman Wonderland", "aliases": ["Wretched Egg"], "pop": 73, "note": "ouu shi" },
+          { "name": "Tomura Shigaraki", "anime": "My Hero Academia", "aliases": ["Tomura", "Shigaraki"], "pop": 65, "note": "hand." },
+          { "name": "Neferpitou", "anime": "Hunter x Hunter", "aliases": [], "pop": 70, "note": "rip kite" },
+          { "name": "Ichigo Kurasaki", "anime": "Bleach", "aliases": ["Ichigo", "Kurasaki"], "pop": 20, "note": "White / Hollow Ichigo, to be specific" },
+          { "name": "Gohan", "anime": "Dragon Ball Super: Super Hero", "aliases": [], "pop": 15, "note": "Tis' a powerup" },
+          { "name": "Ryo Asuka", "anime": "Devilman Crybaby", "aliases": ["Ryo", "Asuka"], "pop": 55, "note": "" },
+          { "name": "Hakudoshi", "anime": "Inuyasha", "aliases": [], "pop": 17, "note": "" },
+          { "name": "Ciel Phantomhive", "anime": "Black Butler", "aliases": ["Ciel", "Phantomhive"], "pop": 60, "note": "" },
+          { "name": "Undertaker", "anime": "Black Butler", "aliases": [], "pop": 45, "note": "" },
+          { "name": "Irisviel von Einzbern", "anime": "Fate/Stay Night", "aliases": ["Irisviel"], "pop": 21, "note": "" },
+          { "name": "Isla", "anime": "Plastic Memories", "aliases": [], "pop": 15, "note": "oou niche" },
+          { "name": "Ken Takakura", "anime": "Dandadan", "aliases": ["Okarun", "Takakura"], "pop": 1, "note": "Goofy ahh form" }
+         ]
+      },
+      {
+        "id": "d1-2",
+        "sector": "ANIME",
+        "prompt": "Name a Studio Ghibli film.",
+        "hint": "Films produced by Studio Ghibli (English or Japanese titles accepted).",
+        "answers": [
+          { "name": "Spirited Away", "aliases": ["sen to chihiro no kamikakushi"], "pop": 98, "note": "2001 Academy Award winner" },
+          { "name": "My Neighbor Totoro", "aliases": ["totoro", "tonari no totoro"], "pop": 96, "note": "Ghibli's iconic mascot film" },
+          { "name": "Princess Mononoke", "aliases": ["mononoke hime"], "pop": 92, "note": "1997 historical fantasy epic" },
+          { "name": "Howl's Moving Castle", "aliases": ["howls moving castle", "hauru no ugoku shiro"], "pop": 91, "note": "2004 Diana Wynne Jones adaptation" },
+          { "name": "Kiki's Delivery Service", "aliases": ["kikis delivery service", "majo no takkyubin"], "pop": 85, "note": "1989 coming-of-age witch tale" },
+          { "name": "Ponyo", "aliases": ["ponyo on the cliff by the sea", "gake no ue no ponyo"], "pop": 82, "note": "2008 aquatic fairy tale" },
+          { "name": "Laputa: Castle in the Sky", "aliases": ["laputa", "castle in the sky","tenku no shiro laputa"], "pop": 76, "note": "1986 debut feature as Studio Ghibli" },
+          { "name": "Grave of the Fireflies", "aliases": ["hotaru no haka"], "pop": 74, "note": "1988 Isao Takahata wartime tragedy" },
+          { "name": "Nausicaä of the Valley of the Wind", "aliases": ["nausicaa", "kaze no tani no nausicaa"], "pop": 68, "note": "1984 pre-Ghibli Miyazaki masterpiece" },
+          { "name": "The Boy and the Heron", "aliases": ["how do you live", "kimitachi wa do ikiru ka"], "pop": 66, "note": "2023 Oscar-winning feature" },
+          { "name": "Porco Rosso", "aliases": ["kurenai no buta"], "pop": 54, "note": "1992 Adriatic seaplane adventure" },
+          { "name": "The Wind Rises", "aliases": ["kaze tachinu"], "pop": 52, "note": "2013 Jiro Horikoshi biopic" },
+          { "name": "Whisper of the Heart", "aliases": ["mimi wo sumaseba"], "pop": 46, "note": "1995 Yoshifumi Kondo classic" },
+          { "name": "Arrietty", "aliases": ["the secret world of arrietty", "karigurashi no arrietty"], "pop": 45, "note": "2010 Borrowers adaptation" },
+          { "name": "The Tale of the Princess Kaguya", "aliases": ["kaguyahime no monogatari", "princess kaguya"], "pop": 36, "note": "2013 watercolor-style masterpiece" },
+          { "name": "When Marnie Was There", "aliases": ["omoide no marnie"], "pop": 31, "note": "2014 Hiromasa Yonebayashi drama" },
+          { "name": "The Cat Returns", "aliases": ["neko no ongaeshi"], "pop": 29, "note": "2002 spin-off of Whisper of the Heart" },
+          { "name": "From Up on Poppy Hill", "aliases": ["kokurikozaka kara"], "pop": 24, "note": "2011 Goro Miyazaki Yokohama drama" },
+          { "name": "Pom Poko", "aliases": ["heisei tanuki gassen pom poko"], "pop": 18, "note": "1994 shape-shifting tanuki eco-fable" },
+          { "name": "Only Yesterday", "aliases": ["omoide poroporo"], "pop": 14, "note": "1991 Takahata rural nostalgia drama" },
+          { "name": "Tales from Earthsea", "aliases": ["gedo senki"], "pop": 12, "note": "2006 Ursula K. Le Guin adaptation" },
+          { "name": "Ocean Waves", "aliases": ["umi ga kikoeru", "i can hear the sea"], "pop": 5, "note": "1993 Ghibli TV film set in Kochi" },
+          { "name": "My Neighbor the Yamadas", "aliases": ["houhokekyo tonari no yamada kun"], "pop": 8, "note": "Doodle-y Ghibli classic" },
+          { "name": "The Red Turtle", "aliases": ["reddo tatoru aru shima no monogatari"], "pop": 2, "note": "maybe or maybe not ghibli, idk" },
+          { "name": "Earwig and the Witch", "aliases": ["aya to majou"], "pop": 1, "note": "why does this even exist" }
+        ]
+      },
+      {
+        "id": "d1-3",
+        "sector": "CHARACTER",
+        "defaultAnime": "Re:Zero − Starting Life in Another World",
+        "prompt": "Name a Re:Zero character.",
+        "hint": "Anybody with a name.",
+        "answers": [
+          { "name": "Rem", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 95, "note": "ouu shi" },
+          { "name": "Emilia", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "ouu shi" },
+          { "name": "Subaru Natsuki", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["subaru"], "pop": 91, "note": "" },
+          { "name": "Ram", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 85, "note": "" },
+          { "name": "Beatrice", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 79, "note": "" },
+          { "name": "Roswaal L. Mathers", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["roswaal"], "pop": 75, "note": "" },
+          { "name": "Felt", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 70, "note": "" },
+          { "name": "Satella", "anime": "", "aliases": ["satella", "witch of envy"], "pop": 75, "note": "" },
+          { "name": "Crusch Karsten", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["crusch"], "pop": 68, "note": "" },
+          { "name": "Petelgeuse Romanee-Conte", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["petelgeuse"], "pop": 77, "note": "" },
+          { "name": "Wilhelm van Astrea", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["wilhelm"], "pop": 62, "note": "" },
+          { "name": "Anastasia Hoshin", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["anastasia"], "pop": 70, "note": "" },
+          { "name": "Garfiel Tinsel", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["garfiel"], "pop": 65, "note": "" },
+          { "name": "Otto Suwen", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["otto"], "pop": 74, "note": "" },
+          { "name": "Al", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["al"], "pop": 56, "note": "" },
+          { "name": "Natsumi Schwartz", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["natsumi"], "pop": 1, "note": "ouu shi" }
+        ]
+      },
+      {
+        "id": "d1-4",
+        "sector": "ANIME",
+        "prompt": "Name an anime series that contains English lyrics in its opening theme.",
+        "hint": "If must contain English lyrics, not just a loanword in Japanese that sounds like an English word. Any season of the show may apply.",
+        "answers": [
+          { "name": "Cowboy Bebop", "aliases": ["bebop"], "pop": 82, "note": "get ready lets go" },
+          { "name": "Cyberpunk Edgerunners", "aliases": ["Cyberpunk","cp"], "pop": 87, "note": "" },
+          { "name": "Mob Psycho 100", "aliases": ["mob", "mob pyscho"], "pop": 76, "note": "1 2 3..." },
+          { "name": "Serial Experiments Lain", "aliases": ["lain"], "pop": 94, "note": "and you dont seem to understand" },
+          { "name": "Kaiju No. 8", "aliases": ["kaiju no 8"], "pop": 92, "note": "ive seen hell rise" },
+          { "name": "One Punch Man", "aliases": ["opm"], "pop": 1, "note": "HEROOO" }
+        ]
+      },
+      {
+        "id": "d1-5",
+        "sector": "CHARACTER",
+        "prompt": "Name an dog from an anime series.",
+        "hint": "Any dog, real or anthropomorphic, from any anime series.",
+        "answers": [
+            { "name": "Bond", "anime": "Spy x Family", "aliases": [], "pop": 92, "note": "" },
+            { "name": "Pesu", "anime": "Kaguya-sama: Love is War", "aliases": [], "pop": 50, "note": "" },
+            { "name": "Ein", "anime": "Cowboy Bebop", "aliases": [], "pop": 86, "note": "" },
+            { "name": "Sadaharu", "anime": "Gintama", "aliases": [], "pop": 81, "note": "" },
+            { "name": "Pochita", "anime": "Chainsaw Man", "aliases": [], "pop": 89, "note": "" },
+            { "name": "Akamaru", "anime": "Naruto", "aliases": [], "pop": 74, "note": "" },
+            { "name": "Shiro", "anime": "Crayon Shin-chan", "aliases": [], "pop": 50, "note": "" },
+            { "name": "Koro-sensei's Dog Form", "anime": "Assassination Classroom", "aliases": ["Koro-sensei", "koro sensei", "koro"], "pop": 32, "note": "" },
+            { "name": "The Dog from Petting a Dog", "anime": "Assassination Classroom", "aliases": ["petting a dog", "petting a dog dog"], "pop": 1, "note": "" }
+          ]
+      }
+    ]
+  }
+}

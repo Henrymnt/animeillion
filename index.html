@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Animillion: Mt. Fuji Ascent</title>
+    <title>Animeillion: Mt. Fuji Ascent</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Inter & Space Grotesk & JetBrains Mono -->
@@ -87,11 +87,12 @@
         }
 
         /* Rarity Glows */
-        .glow-common { box-shadow: 0 0 20px rgba(148, 163, 184, 0.25); border-color: #94a3b8; }
-        .glow-uncommon { box-shadow: 0 0 25px rgba(52, 211, 153, 0.3); border-color: #34d399; }
-        .glow-rare { box-shadow: 0 0 30px rgba(56, 189, 248, 0.4); border-color: #38bdf8; }
-        .glow-epic { box-shadow: 0 0 35px rgba(244, 114, 182, 0.45); border-color: #f472b6; }
-        .glow-animillion { 
+        .glow-basecamp { box-shadow: 0 0 20px rgba(148, 163, 184, 0.25); border-color: #94a3b8; }
+        .glow-clever { box-shadow: 0 0 25px rgba(52, 211, 153, 0.3); border-color: #34d399; }
+        .glow-solid { box-shadow: 0 0 30px rgba(56, 189, 248, 0.4); border-color: #38bdf8; }
+        .glow-niche { box-shadow: 0 0 35px rgba(244, 114, 182, 0.45); border-color: #f472b6; }
+        .glow-elite { box-shadow: 0 0 35px rgba(244, 114, 182, 0.45); border-color: purple; }
+        .glow-animeillion { 
             box-shadow: 0 0 45px rgba(250, 204, 21, 0.55), inset 0 0 20px rgba(250, 204, 21, 0.2); 
             border-color: #facc15; 
         }
@@ -155,7 +156,7 @@
             </div>
             <div>
                 <h1 class="font-display font-bold text-xl tracking-tight bg-gradient-to-r from-sky-200 via-white to-amber-200 bg-clip-text text-transparent">
-                    ANIMILLION
+                    ANIMEILLION
                 </h1>
                 <p class="text-[11px] font-mono uppercase tracking-widest text-sky-300/80">Mt. Fuji Ascent</p>
             </div>
@@ -217,7 +218,7 @@
             </h2>
 
             <p class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto leading-relaxed">
-                Think like a true connoisseur, not the crowd. Mainstream picks keep you near Base Camp—obscure deep cuts propel you up <span class="text-amber-300 font-semibold">Mt. Fuji (3,776m)</span> toward the <span class="text-sky-300 font-semibold">Animillion Summit</span>.
+                Think like a true connoisseur, not the crowd. Mainstream picks keep you near Base Camp—obscure deep cuts propel you up <span class="text-amber-300 font-semibold">Mt. Fuji (3,776m)</span> toward the <span class="text-sky-300 font-semibold">Animeillion Summit</span>.
             </p>
 
             <!-- Primary Menu Buttons: PLAY & ARCHIVE -->
@@ -237,9 +238,9 @@
                 <!-- ARCHIVE BUTTON -->
                 <button onclick="openArchiveScreen()" class="group relative overflow-hidden rounded-2xl px-5 py-4 glass-panel border-amber-400/40 hover:border-amber-300 text-left hover:scale-[1.02] active:scale-[0.99] transition-all flex items-center justify-between gap-4">
                     <div class="min-w-0">
-                        <span class="inline-block px-2 py-0.5 rounded bg-amber-400/15 font-mono text-[10px] uppercase tracking-wider text-amber-300 mb-1">PAST 5 DAYS + TODAY</span>
+                        <span class="inline-block px-2 py-0.5 rounded bg-amber-400/15 font-mono text-[10px] uppercase tracking-wider text-amber-300 mb-1">ARCHIVE</span>
                         <div class="font-display font-extrabold text-xl sm:text-2xl text-amber-200 tracking-tight leading-none">ARCHIVE</div>
-                        <p class="text-xs text-slate-300 mt-1 truncate">Play or replay the past 5 days of expeditions.</p>
+                        <p class="text-xs text-slate-300 mt-1 truncate">Play or replay an archiveof expeditions.</p>
                     </div>
                     <div class="w-11 h-11 shrink-0 rounded-xl bg-slate-900/90 border border-amber-400/40 text-amber-300 flex items-center justify-center group-hover:rotate-6 transition-transform">
                         <i class="fa-solid fa-box-archive text-base"></i>
@@ -262,37 +263,42 @@
             </div>
 
             <!-- Mt. Fuji Rarity Elevation Legend -->
-            <div class="grid grid-cols-2 sm:grid-cols-5 gap-2 max-w-2xl mx-auto pt-2">
+            <div class="grid grid-cols-2 sm:grid-cols-6 gap-2 max-w-2xl mx-auto pt-2">
                 <div class="glass-panel p-2.5 rounded-xl border-slate-500/30 text-center">
-                    <div class="text-[11px] font-mono text-slate-400">70%–99% POP</div>
-                    <div class="font-bold text-xs text-slate-200 mt-0.5">BASE TRAIL</div>
-                    <div class="text-[11px] text-sky-300 font-mono">+100m–250m</div>
+                    <div class="text-[11px] font-mono text-slate-400">90%–99% POP</div>
+                    <div class="font-bold text-xs text-slate-200 mt-0.5">BASE CAMP</div>
+                    <div class="text-[11px] text-sky-300 font-mono">+0m-100m</div>
                 </div>
                 <div class="glass-panel p-2.5 rounded-xl border-emerald-500/30 text-center">
-                    <div class="text-[11px] font-mono text-emerald-400">40%–69% POP</div>
-                    <div class="font-bold text-xs text-emerald-300 mt-0.5">5TH STATION</div>
-                    <div class="text-[11px] text-sky-300 font-mono">+300m–450m</div>
+                    <div class="text-[11px] font-mono text-emerald-400">70%–89% POP</div>
+                    <div class="font-bold text-xs text-emerald-300 mt-0.5">TOO CLEVER FOR FUJI?</div>
+                    <div class="text-[11px] text-sky-300 font-mono">+100m–300m</div>
                 </div>
                 <div class="glass-panel p-2.5 rounded-xl border-sky-500/30 text-center">
-                    <div class="text-[11px] font-mono text-sky-400">20%–39% POP</div>
-                    <div class="font-bold text-xs text-sky-300 mt-0.5">7TH STATION</div>
-                    <div class="text-[11px] text-sky-300 font-mono">+500m–650m</div>
+                    <div class="text-[11px] font-mono text-sky-400">40%–69% POP</div>
+                    <div class="font-bold text-xs text-sky-300 mt-0.5">SOLID PULL</div>
+                    <div class="text-[11px] text-sky-300 font-mono">+300m–600m</div>
                 </div>
                 <div class="glass-panel p-2.5 rounded-xl border-pink-500/30 text-center">
-                    <div class="text-[11px] font-mono text-pink-400">8%–19% POP</div>
-                    <div class="font-bold text-xs text-pink-300 mt-0.5">8TH STATION</div>
-                    <div class="text-[11px] text-sky-300 font-mono">+700m–850m</div>
+                    <div class="text-[11px] font-mono text-pink-400">20%–39% POP</div>
+                    <div class="font-bold text-xs text-pink-300 mt-0.5">HOLY NICHE</div>
+                    <div class="text-[11px] text-sky-300 font-mono">+600m–800m</div>
+                </div>
+                <div class="glass-panel p-2.5 rounded-xl border-purple-500/30 text-center">
+                    <div class="text-[11px] font-mono text-purple-400">2%–19% POP</div>
+                    <div class="font-bold text-xs text-purple-300 mt-0.5">ELITE BALL</div>
+                    <div class="text-[11px] text-sky-300 font-mono">+800m–999m</div>
                 </div>
                 <div class="col-span-2 sm:col-span-1 glass-panel p-2.5 rounded-xl border-amber-400/50 bg-amber-500/10 text-center">
-                    <div class="text-[11px] font-mono text-amber-300">1%–7% POP</div>
-                    <div class="font-bold text-xs text-amber-300 mt-0.5">ANIMILLION!</div>
-                    <div class="text-[11px] text-amber-200 font-mono">+900m–1000m</div>
+                    <div class="text-[11px] font-mono text-amber-300">1% POP</div>
+                    <div class="font-bold text-xs text-amber-300 mt-0.5">ONE IN AN ANIMEILLION</div>
+                    <div class="text-[11px] text-amber-200 font-mono">1000m</div>
                 </div>
             </div>
         </section>
 
         <!-- ==========================================
-             SCREEN 1B: PAST 5 DAYS ARCHIVE SCREEN
+             SCREEN 1B: ARCHIVE SCREEN
              ========================================== -->
         <section id="screen-archive" class="hidden max-w-4xl mx-auto w-full my-auto py-4 space-y-5">
             <div class="glass-panel rounded-3xl p-6 sm:p-8">
@@ -302,7 +308,7 @@
                             <i class="fa-solid fa-box-archive"></i> MT. FUJI EXPEDITION ARCHIVE
                         </div>
                         <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">
-                            Past 5 Days & Today's Trail
+                            Archive
                         </h2>
                         <p class="text-xs sm:text-sm text-slate-400 mt-0.5">
                             Select any daily expedition below to climb its 5 curated anime stages.
@@ -314,7 +320,7 @@
                     </button>
                 </div>
 
-                <!-- Archive Grid (Today + Past 5 Days) -->
+                <!-- Archive Grid -->
                 <div id="archive-cards-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <!-- Populated dynamically via JS -->
                 </div>
@@ -399,6 +405,19 @@
                     </div>
                 </div>
 
+                    <!-- "Did You Mean?" Typo Confirmation Box -->
+                <div id="did-you-mean-box" class="hidden rounded-2xl p-4 bg-sky-950/80 border border-sky-400/50 space-y-2.5">
+                    <div class="flex items-center justify-between text-xs font-mono text-sky-300">
+                        <span><i class="fa-solid fa-spell-check mr-1.5"></i> DID YOU MEAN ONE OF THESE?</span>
+                        <button type="button" onclick="dismissDidYouMean()" class="text-slate-400 hover:text-white underline">
+                            No, let me retype
+                        </button>
+                    </div>
+                    <div id="did-you-mean-buttons" class="flex flex-wrap gap-2">
+                        <!-- Suggestion buttons injected via JS -->
+                    </div>
+                </div>
+
                 <!-- Reveal Card (Shown after valid guess or pass) -->
                 <div id="reveal-container" class="hidden my-4 space-y-4">
                     <!-- Main Result Banner -->
@@ -441,7 +460,7 @@
                             <div class="flex justify-between text-[10px] font-mono text-slate-400 mb-1">
                                 <span>100% MAINSTREAM (BASE)</span>
                                 <span>50%</span>
-                                <span>1% ANIMILLION (SUMMIT)</span>
+                                <span>1% ANIMEILLION (SUMMIT)</span>
                             </div>
                             <div class="w-full h-3 bg-slate-900 rounded-full overflow-hidden p-0.5 border border-slate-800">
                                 <div id="reveal-rarity-bar" class="h-full rounded-full bg-gradient-to-r from-slate-400 via-sky-400 to-amber-400 transition-all duration-1000 ease-out" style="width: 0%"></div>
@@ -449,17 +468,17 @@
                         </div>
                     </div>
 
-                    <!-- Mandatory Post-Answer Animillion Answer Spotlight + Deep Cuts -->
+                    <!-- Mandatory Post-Answer Animeillion Answer Spotlight + Deep Cuts -->
                     <div class="rounded-2xl p-4 bg-slate-900/55 border border-slate-800/80 space-y-3">
                         <div class="flex items-center justify-between">
                             <span class="text-xs font-mono uppercase tracking-wider text-amber-300 flex items-center gap-1.5">
-                                <i class="fa-solid fa-crown"></i> Stage Animillion Answer & Deep Cuts
+                                <i class="fa-solid fa-crown"></i> Stage Animeillion Answer & Deep Cuts
                             </span>
                             <span class="text-[11px] text-slate-400">Rarest answers for this prompt</span>
                         </div>
 
-                        <!-- Highlighted #1 Animillion Answer -->
-                        <div id="animillion-spotlight" class="rounded-xl p-3.5 bg-gradient-to-r from-amber-500/15 via-amber-400/5 to-slate-950/90 border border-amber-400/50 flex flex-wrap items-center justify-between gap-3">
+                        <!-- Highlighted #1 Animeillion Answer -->
+                        <div id="animeillion-spotlight" class="rounded-xl p-3.5 bg-gradient-to-r from-amber-500/15 via-amber-400/5 to-slate-950/90 border border-amber-400/50 flex flex-wrap items-center justify-between gap-3">
                             <!-- Injected via JS -->
                         </div>
 
@@ -497,7 +516,7 @@
                     </div>
                     <div class="text-right">
                         <span id="gauge-total-pts" class="font-mono font-bold text-lg text-amber-300">0</span>
-                        <span class="block text-[10px] font-mono text-slate-400">ANIMILLION PTS</span>
+                        <span class="block text-[10px] font-mono text-slate-400">ANIMEILLION PTS</span>
                     </div>
                 </div>
 
@@ -568,7 +587,7 @@
                     <!-- Elevation Station Labels (Top = Summit, Bottom = Base Camp) -->
                     <div class="flex-1 flex flex-col justify-between text-[11px] font-mono z-10 py-1">
                         <div class="flex items-center justify-between border-b border-amber-400/30 pb-1 text-amber-300 font-bold">
-                            <span>3,776m+ • ANIMILLION SUMMIT</span>
+                            <span>3,776m+ • ANIMEILLION SUMMIT</span>
                             <span class="text-[10px] text-amber-200/80">Peak</span>
                         </div>
                         <div class="flex items-center justify-between border-b border-slate-700/60 pb-1 text-pink-300">
@@ -639,7 +658,7 @@
                         <div id="summary-elevation" class="font-mono font-extrabold text-xl sm:text-2xl text-sky-300 mt-1">3,420m</div>
                     </div>
                     <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-3.5">
-                        <div class="text-[11px] font-mono text-slate-400 uppercase">Animillion Score</div>
+                        <div class="text-[11px] font-mono text-slate-400 uppercase">Animeillion Score</div>
                         <div id="summary-score" class="font-mono font-extrabold text-xl sm:text-2xl text-amber-300 mt-1">5,120</div>
                     </div>
                     <div class="bg-slate-950/70 border border-slate-800 rounded-2xl p-3.5">
@@ -670,9 +689,9 @@
                     </div>
                 </div>
 
-                <!-- Stage-by-Stage Breakdown (Includes Animillion Answer for each stage) -->
+                <!-- Stage-by-Stage Breakdown (Includes Animeillion Answer for each stage) -->
                 <div class="mt-6 text-left">
-                    <h3 class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-2.5">Expedition Ascent Log & Animillion Answers</h3>
+                    <h3 class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-2.5">Expedition Ascent Log & Animeillion Answers</h3>
                     <div id="summary-log-list" class="max-h-64 overflow-y-auto space-y-2 pr-1">
                         <!-- Injected via JS -->
                     </div>
@@ -686,7 +705,7 @@
                     </button>
                     <button onclick="openArchiveScreen()" class="px-6 py-3.5 rounded-2xl glass-panel border-amber-400/40 hover:bg-slate-800/80 text-amber-200 font-display font-semibold text-base transition-all flex items-center gap-2">
                         <i class="fa-solid fa-box-archive text-amber-300"></i>
-                        <span>PAST 5 DAYS ARCHIVE</span>
+                        <span>ARCHIVE</span>
                     </button>
                     <button onclick="returnToMenu()" class="px-6 py-3.5 rounded-2xl glass-panel hover:bg-slate-800/80 text-white font-display font-semibold text-base transition-all flex items-center gap-2">
                         <i class="fa-solid fa-house text-sky-400"></i>
@@ -743,12 +762,12 @@
 
         /**
          * =========================================================================
-         * FUTURE & ARCHIVED DAILY ANIMILLION SETS (TODAY + PAST 5 DAYS)
+         * FUTURE & ARCHIVED DAILY ANIMEILLION SETS
          * =========================================================================
-         * Loaded dynamically from ./dailyanimillion.json when hosted on a server,
+         * Loaded dynamically from ./dailyanimeillion.json when hosted on a server,
          * with an automatic fallback to this embedded dataset when run offline.
          */
-        let DAILY_ANIMILLION_SETS = {
+        let DAILY_ANIMEILLION_SETS = {
             // TODAY: Daily #6 (2026-12-03)
             "2026-12-03": {
                 title: "Name an iconic white or silver-haired anime character",
@@ -910,754 +929,24 @@
                         ]
                     }
                 ]
-            },
-
-            // PAST DAY 1: Daily #5 (2026-12-02)
-            "2026-12-02": {
-                title: "Name a Hokage of Konohagakure (Naruto)",
-                stages: [
-                    {
-                        id: "d5-hokage",
-                        sector: "HIDDEN LEAF ARCHIVE",
-                        defaultAnime: "Naruto",
-                        prompt: "Name a Hokage of Konohagakure (Naruto)",
-                        hint: "Any official Hokage from the First through the Eighth.",
-                        answers: [
-                            { name: "Naruto Uzumaki", anime: "Naruto", aliases: ["naruto", "seventh hokage", "7th hokage"], pop: 99, note: "Seventh Hokage & Hero of the Leaf" },
-                            { name: "Kakashi Hatake", anime: "Naruto", aliases: ["kakashi", "sixth hokage", "6th hokage"], pop: 94, note: "Sixth Hokage" },
-                            { name: "Minato Namikaze", anime: "Naruto", aliases: ["minato", "fourth hokage", "4th hokage", "yellow flash"], pop: 90, note: "Fourth Hokage" },
-                            { name: "Tsunade", anime: "Naruto", aliases: ["tsunade senju", "lady tsunade", "fifth hokage", "5th hokage"], pop: 84, note: "Fifth Hokage & Legendary Sannin" },
-                            { name: "Hashirama Senju", anime: "Naruto", aliases: ["hashirama", "first hokage", "1st hokage"], pop: 76, note: "First Hokage & God of Shinobi" },
-                            { name: "Hiruzen Sarutobi", anime: "Naruto", aliases: ["hiruzen", "third hokage", "3rd hokage", "sarutobi"], pop: 72, note: "Third Hokage & The Professor" },
-                            { name: "Tobirama Senju", anime: "Naruto", aliases: ["tobirama", "second hokage", "2nd hokage"], pop: 60, note: "Second Hokage & Flying Raijin creator" },
-                            { name: "Shikamaru Nara", anime: "Boruto", aliases: ["shikamaru", "eighth hokage", "8th hokage"], pop: 24, note: "Eighth Hokage in Two Blue Vortex" },
-                            { name: "Danzo Shimura", anime: "Naruto Shippuden", aliases: ["danzo", "sixth hokage candidate"], pop: 6, note: "Acting Sixth Hokage Candidate" }
-                        ]
-                    },
-                    {
-                        id: "d5-titans",
-                        sector: "PARADIS WALLS",
-                        defaultAnime: "Attack on Titan",
-                        prompt: "Name one of the Nine Titans in Attack on Titan",
-                        hint: "The Nine Titan powers (e.g. Colossal Titan, Attack Titan).",
-                        answers: [
-                            { name: "Attack Titan", anime: "Attack on Titan", aliases: ["shingeki no kyojin", "eren titan"], pop: 96, note: "Always moves forward for freedom" },
-                            { name: "Colossal Titan", anime: "Attack on Titan", aliases: ["colossus titan", "bertolt titan", "armin titan"], pop: 95, note: "60-meter God of Destruction" },
-                            { name: "Armored Titan", anime: "Attack on Titan", aliases: ["reiner titan"], pop: 90, note: "Hardened full-body plating" },
-                            { name: "Beast Titan", anime: "Attack on Titan", aliases: ["zeke titan", "ape titan"], pop: 86, note: "Royal-blood throwing specialist" },
-                            { name: "Female Titan", anime: "Attack on Titan", aliases: ["annie titan"], pop: 84, note: "Crystal hardening & titan scream" },
-                            { name: "Founding Titan", anime: "Attack on Titan", aliases: ["founder", "coordinate"], pop: 78, note: "Commands all Subjects of Ymir" },
-                            { name: "Jaw Titan", anime: "Attack on Titan", aliases: ["porco titan", "ymir titan", "falco titan", "galliard"], pop: 62, note: "Ultra-agile with crushing jaws" },
-                            { name: "Cart Titan", anime: "Attack on Titan", aliases: ["pieck titan", "quadruped titan"], pop: 56, note: "Unmatched endurance & artillery mount" },
-                            { name: "War Hammer Titan", anime: "Attack on Titan", aliases: ["warhammer titan", "lara tybur titan"], pop: 6, note: "Remote crystal & structural weapons" }
-                        ]
-                    },
-                    {
-                        id: "d5-swordsmen",
-                        sector: "BLADE MASTERS",
-                        prompt: "Name an iconic anime swordsman or swordswoman",
-                        hint: "Characters famous for wielding a sword, katana, or greatsword.",
-                        answers: [
-                            { name: "Roronoa Zoro", anime: "One Piece", aliases: ["zoro"], pop: 98, note: "Three-Sword Style pirate" },
-                            { name: "Tanjiro Kamado", anime: "Demon Slayer", aliases: ["tanjiro"], pop: 96, note: "Water & Sun Breathing slayer" },
-                            { name: "Levi Ackerman", anime: "Attack on Titan", aliases: ["levi", "captain levi"], pop: 95, note: "Humanity's Strongest Soldier" },
-                            { name: "Guts", anime: "Berserk", aliases: ["black swordsman"], pop: 94, note: "Wielder of the Dragon Slayer" },
-                            { name: "Ichigo Kurosaki", anime: "Bleach", aliases: ["ichigo"], pop: 93, note: "Zangetsu Soul Reaper" },
-                            { name: "Kirito", anime: "Sword Art Online", aliases: ["kazuto kirigaya"], pop: 92, note: "Dual-wielding Aincrad clearer" },
-                            { name: "Sasuke Uchiha", anime: "Naruto", aliases: ["sasuke"], pop: 88, note: "Sword of Kusanagi user" },
-                            { name: "Kyojuro Rengoku", anime: "Demon Slayer", aliases: ["rengoku"], pop: 87, note: "Flame Hashira" },
-                            { name: "Zenitsu Agatsuma", anime: "Demon Slayer", aliases: ["zenitsu"], pop: 86, note: "Thunderclap and Flash" },
-                            { name: "Kenshin Himura", anime: "Rurouni Kenshin", aliases: ["himura kenshin", "battousai"], pop: 84, note: "Hiten Mitsurugi-ryu reverse-blade" },
-                            { name: "Trunks", anime: "Dragon Ball Z", aliases: ["future trunks"], pop: 82, note: "Time-traveling Z-Sword hero" },
-                            { name: "Dracule Mihawk", anime: "One Piece", aliases: ["mihawk", "hawkeye"], pop: 78, note: "World's Strongest Swordsman" },
-                            { name: "Saber", anime: "Fate/stay night", aliases: ["artoria pendragon", "altria", "king arthur"], pop: 76, note: "Excalibur Servant in Fate" },
-                            { name: "Erza Scarlet", anime: "Fairy Tail", aliases: ["erza", "titania"], pop: 74, note: "Requip Knight of Fairy Tail" },
-                            { name: "Hiei", anime: "Yu Yu Hakusho", aliases: ["jaganshi hiei"], pop: 64, note: "Dragon of the Darkness Flame" },
-                            { name: "Mugen", anime: "Samurai Champloo", aliases: ["mugen samurai champloo"], pop: 62, note: "Breakdancing Ryukyu swordsman" },
-                            { name: "Jin", anime: "Samurai Champloo", aliases: ["jin samurai champloo"], pop: 58, note: "Stoic Mujushin-ryu ronin" },
-                            { name: "Afro Samurai", anime: "Afro Samurai", aliases: ["afro"], pop: 46, note: "Number One Headband challenger" },
-                            { name: "Clare", anime: "Claymore", aliases: ["claire"], pop: 28, note: "Number 47 Claymore warrior" },
-                            { name: "Nanashi", anime: "Sword of the Stranger", aliases: ["no name"], pop: 12, note: "Red-haired ronin in Sword of the Stranger" },
-                            { name: "Manji", anime: "Blade of the Immortal", aliases: ["hundred man killer"], pop: 6, note: "Immortal samurai bound by bloodworms" }
-                        ]
-                    },
-                    {
-                        id: "d5-demonslayer",
-                        sector: "INFINITY CASTLE",
-                        defaultAnime: "Demon Slayer",
-                        prompt: "Name a Demon from Demon Slayer (Kimetsu no Yaiba)",
-                        hint: "Upper Moons, Lower Moons, or notable demons.",
-                        answers: [
-                            { name: "Nezuko Kamado", anime: "Demon Slayer", aliases: ["nezuko"], pop: 98, note: "Bamboo-muzzled demon sister" },
-                            { name: "Muzan Kibutsuji", anime: "Demon Slayer", aliases: ["muzan"], pop: 94, note: "Progenitor of all demons" },
-                            { name: "Akaza", anime: "Demon Slayer", aliases: ["upper rank three", "upper moon 3", "hakuji"], pop: 86, note: "Upper Rank Three martial artist" },
-                            { name: "Kokushibo", anime: "Demon Slayer", aliases: ["upper rank one", "upper moon 1", "michikatsu tsugikuni"], pop: 76, note: "Upper Rank One Moon Breather" },
-                            { name: "Doma", anime: "Demon Slayer", aliases: ["douma", "upper rank two", "upper moon 2"], pop: 74, note: "Upper Rank Two cult leader" },
-                            { name: "Daki", anime: "Demon Slayer", aliases: ["ume", "upper rank six"], pop: 70, note: "Entertainment District Upper Six" },
-                            { name: "Gyutaro", anime: "Demon Slayer", aliases: ["upper rank six"], pop: 68, note: "Daki's brother & true Upper Six" },
-                            { name: "Rui", anime: "Demon Slayer", aliases: ["lower rank five", "lower moon 5"], pop: 64, note: "Mount Natagumo spider demon" },
-                            { name: "Enmu", anime: "Demon Slayer", aliases: ["lower rank one", "lower moon 1"], pop: 56, note: "Mugen Train dream demon" },
-                            { name: "Tamayo", anime: "Demon Slayer", aliases: ["lady tamayo"], pop: 46, note: "Demon physician & Muzan's rival" },
-                            { name: "Hantengu", anime: "Demon Slayer", aliases: ["upper rank four", "upper moon 4", "zohakuten"], pop: 38, note: "Emotion-splitting Upper Four" },
-                            { name: "Yushiro", anime: "Demon Slayer", aliases: ["yushiro yamamoto"], pop: 36, note: "Tamayo's fiercely loyal assistant" },
-                            { name: "Gyokko", anime: "Demon Slayer", aliases: ["upper rank five", "upper moon 5"], pop: 34, note: "Swordsmith Village vase demon" },
-                            { name: "Kaigaku", anime: "Demon Slayer", aliases: ["new upper rank six"], pop: 22, note: "Zenitsu's traitorous senior" },
-                            { name: "Nakime", anime: "Demon Slayer", aliases: ["biwa demon", "new upper rank four"], pop: 20, note: "Infinity Castle biwa player" },
-                            { name: "Susamaru", anime: "Demon Slayer", aliases: ["temari demon"], pop: 18, note: "Asakusa temari ball demon" },
-                            { name: "Kyogai", anime: "Demon Slayer", aliases: ["drum demon", "former lower six"], pop: 16, note: "Tsuzumi Mansion former Lower Six" },
-                            { name: "Yahaba", anime: "Demon Slayer", aliases: ["arrow demon"], pop: 14, note: "Koketsu Arrow demon" },
-                            { name: "Hand Demon", anime: "Demon Slayer", aliases: ["final selection demon"], pop: 12, note: "Trapped on Mt. Fujikasane" },
-                            { name: "Swamp Demon", anime: "Demon Slayer", aliases: ["bog demon"], pop: 6, note: "Tanjiro's first solo mission demon" }
-                        ]
-                    },
-                    {
-                        id: "d5-jjk",
-                        sector: "JUJUTSU TECH",
-                        defaultAnime: "Jujutsu Kaisen",
-                        prompt: "Name a Jujutsu Sorcerer or Curse User from Jujutsu Kaisen",
-                        hint: "Students, teachers, clan members, or Culling Game players.",
-                        answers: [
-                            { name: "Satoru Gojo", anime: "Jujutsu Kaisen", aliases: ["gojo"], pop: 99, note: "Limitless & Six Eyes" },
-                            { name: "Yuji Itadori", anime: "Jujutsu Kaisen", aliases: ["itadori", "yuji"], pop: 96, note: "Vessel of Sukuna" },
-                            { name: "Megumi Fushiguro", anime: "Jujutsu Kaisen", aliases: ["megumi", "fushiguro"], pop: 92, note: "Ten Shadows Technique" },
-                            { name: "Nobara Kugisaki", anime: "Jujutsu Kaisen", aliases: ["nobara", "kugisaki"], pop: 88, note: "Straw Doll Technique" },
-                            { name: "Yuta Okkotsu", anime: "Jujutsu Kaisen", aliases: ["yuta", "okkotsu"], pop: 86, note: "Special Grade Queen of Curses" },
-                            { name: "Toji Fushiguro", anime: "Jujutsu Kaisen", aliases: ["toji", "toji zenin", "sorcerer killer"], pop: 85, note: "Zero Cursed Energy assassin" },
-                            { name: "Kento Nanami", anime: "Jujutsu Kaisen", aliases: ["nanami"], pop: 84, note: "7:3 Ratio Sorcerer" },
-                            { name: "Suguru Geto", anime: "Jujutsu Kaisen", aliases: ["geto"], pop: 82, note: "Cursed Spirit Manipulation" },
-                            { name: "Maki Zenin", anime: "Jujutsu Kaisen", aliases: ["maki"], pop: 80, note: "Heavenly Restriction powerhouse" },
-                            { name: "Aoi Todo", anime: "Jujutsu Kaisen", aliases: ["todo"], pop: 78, note: "Boogie Woogie 530,000 IQ" },
-                            { name: "Toge Inumaki", anime: "Jujutsu Kaisen", aliases: ["inumaki", "toge"], pop: 72, note: "Cursed Speech 'Salmon'" },
-                            { name: "Choso", anime: "Jujutsu Kaisen", aliases: ["death painting"], pop: 66, note: "Big brother Blood Manipulation" },
-                            { name: "Kinji Hakari", anime: "Jujutsu Kaisen", aliases: ["hakari"], pop: 58, note: "Idle Death Gamble pachinko domain" },
-                            { name: "Mei Mei", anime: "Jujutsu Kaisen", aliases: ["meimei"], pop: 50, note: "Black Bird Manipulation" },
-                            { name: "Kasumi Miwa", anime: "Jujutsu Kaisen", aliases: ["miwa"], pop: 48, note: "Useless Miwa of Kyoto" },
-                            { name: "Hajime Kashimo", anime: "Jujutsu Kaisen", aliases: ["kashimo"], pop: 46, note: "400-year-old Lightning God" },
-                            { name: "Yuki Tsukumo", anime: "Jujutsu Kaisen", aliases: ["yuki"], pop: 44, note: "Special Grade Star Rage" },
-                            { name: "Hiromi Higuruma", anime: "Jujutsu Kaisen", aliases: ["higuruma"], pop: 42, note: "Deadly Sentencing lawyer" },
-                            { name: "Kokichi Muta", anime: "Jujutsu Kaisen", aliases: ["mechamaru"], pop: 36, note: "Puppet Manipulation" },
-                            { name: "Uraume", anime: "Jujutsu Kaisen", aliases: ["frozen star"], pop: 30, note: "Sukuna's ice-wielding chef" },
-                            { name: "Fumihiko Takaba", anime: "Jujutsu Kaisen", aliases: ["takaba"], pop: 24, note: "Comedian reality-warper" },
-                            { name: "Ryu Ishigori", anime: "Jujutsu Kaisen", aliases: ["ryu", "ishigori"], pop: 18, note: "Granite Blast pompadour" },
-                            { name: "Reggie Star", anime: "Jujutsu Kaisen", aliases: ["reggie"], pop: 11, note: "Contractual Re-Creation receipt user" },
-                            { name: "Arata Nitta", anime: "Jujutsu Kaisen", aliases: ["nitta"], pop: 5, note: "Pain Killer wound-halting medic" }
-                        ]
-                    }
-                ]
-            },
-
-            // PAST DAY 2: Daily #4 (2026-12-01)
-            "2026-12-01": {
-                title: "Name an anime produced by Studio MAPPA",
-                stages: [
-                    {
-                        id: "d4-mappa",
-                        sector: "ANIMATION STUDIOS",
-                        prompt: "Name an anime produced by Studio MAPPA",
-                        hint: "TV series or films animated by MAPPA.",
-                        answers: [
-                            { name: "Jujutsu Kaisen", aliases: ["jjk"], pop: 99, note: "Dark fantasy phenomenon" },
-                            { name: "Attack on Titan: The Final Season", aliases: ["attack on titan", "aot", "shingeki no kyojin"], pop: 97, note: "Season 4 adaptation" },
-                            { name: "Chainsaw Man", aliases: ["csm"], pop: 95, note: "Denji & Pochita adaptation" },
-                            { name: "Vinland Saga (Season 2)", aliases: ["vinland saga"], pop: 84, note: "Thorfinn's farmland arc" },
-                            { name: "Hell's Paradise", aliases: ["jigokuraku"], pop: 80, note: "Gabimaru on Kotaku Island" },
-                            { name: "Banana Fish", aliases: ["banana fish 2018"], pop: 74, note: "Ash Lynx & Eiji Okumura" },
-                            { name: "Yuri!!! on Ice", aliases: ["yuri on ice"], pop: 76, note: "Figure skating sensation" },
-                            { name: "Dororo", aliases: ["dororo 2019"], pop: 68, note: "Hyakkimaru's prosthetic blades" },
-                            { name: "Kakegurui", aliases: ["compulsive gambler"], pop: 72, note: "Hyakkaou Private Academy" },
-                            { name: "Zombieland Saga", aliases: ["zombie land saga"], pop: 56, note: "Franchouchou idol resurrection" },
-                            { name: "Dorohedoro", aliases: ["caiman"], pop: 48, note: "Hole & Sorcerers gritty adaptation" },
-                            { name: "Terror in Resonance", aliases: ["zankyou no terror"], pop: 52, note: "Shinichiro Watanabe thriller" },
-                            { name: "Kids on the Slope", aliases: ["sakamichi no apollon"], pop: 36, note: "1960s jazz friendship classic" },
-                            { name: "In This Corner of the World", aliases: ["kono sekai no katasumi ni"], pop: 24, note: "Award-winning Hiroshima drama film" },
-                            { name: "Punch Line", aliases: ["punchline"], pop: 12, note: "Kotaro Uchikoshi body-swap mystery" },
-                            { name: "Days", aliases: ["days tv"], pop: 6, note: "Tsukushi Tsukamoto high school soccer" }
-                        ]
-                    },
-                    {
-                        id: "d4-sports",
-                        sector: "STADIUM ARENA",
-                        prompt: "Name a Sports anime series",
-                        hint: "Any competitive sports anime (basketball, volleyball, soccer, boxing, etc.).",
-                        answers: [
-                            { name: "Haikyuu!!", aliases: ["haikyu"], pop: 98, note: "Karasuno High volleyball" },
-                            { name: "Blue Lock", aliases: ["bluelock"], pop: 95, note: "Egoist striker facility" },
-                            { name: "Kuroko's Basketball", aliases: ["kuroko no basket", "kurokos basketball"], pop: 90, note: "Generation of Miracles" },
-                            { name: "Slam Dunk", aliases: ["hanamichi sakuragi"], pop: 84, note: "Shohoku basketball legend" },
-                            { name: "Hajime no Ippo", aliases: ["fighting spirit"], pop: 78, note: "Makunouchi Ippo boxing" },
-                            { name: "Free!", aliases: ["iwatobi swim club"], pop: 74, note: "Kyoto Animation swimming" },
-                            { name: "Yuri!!! on Ice", aliases: ["yuri on ice"], pop: 72, note: "Grand Prix figure skating" },
-                            { name: "Sk8 the Infinity", aliases: ["sk8"], pop: 66, note: "Okinawa downhill skateboarding" },
-                            { name: "Prince of Tennis", aliases: ["tennis no ouji sama"], pop: 62, note: "Ryoma Echizen" },
-                            { name: "Eyeshield 21", aliases: ["deimon devil bats"], pop: 48, note: "Sena Kobayakawa American football" },
-                            { name: "Ace of Diamond", aliases: ["diamond no ace"], pop: 44, note: "Seidou High baseball" },
-                            { name: "Run with the Wind", aliases: ["kaze ga tsuyoku fuiteiru"], pop: 42, note: "Hakone Ekiden marathon relay" },
-                            { name: "Megalo Box", aliases: ["megalobox"], pop: 46, note: "Gearless Joe cyberpunk boxing" },
-                            { name: "Ping Pong the Animation", aliases: ["ping pong"], pop: 38, note: "Masaaki Yuasa table tennis masterpiece" },
-                            { name: "Chihayafuru", aliases: ["karuta"], pop: 34, note: "Competitive Hyakunin Isshu karuta" },
-                            { name: "Ashita no Joe", aliases: ["tomorrows joe"], pop: 28, note: "1970 boxing cultural icon" },
-                            { name: "Aoashi", aliases: ["ao ashi"], pop: 32, note: "Youth J-League tactical soccer" },
-                            { name: "Yowamushi Pedal", aliases: ["yowapeda"], pop: 30, note: "Sohoku road bicycle racing" },
-                            { name: "Cross Game", aliases: ["mitsuru adachi"], pop: 14, note: "Emotional high school baseball" },
-                            { name: "One Outs", aliases: ["toua tokuchi"], pop: 16, note: "Psychological gambling baseball" },
-                            { name: "Keijo!!!!!!!!", aliases: ["keijo"], pop: 26, note: "Water-platform hip/chest sport" },
-                            { name: "Giant Killing", aliases: ["east tokyo united"], pop: 7, note: "Underdog pro soccer manager drama" }
-                        ]
-                    },
-                    {
-                        id: "d4-mecha",
-                        sector: "HANGAR BAY",
-                        prompt: "Name a Mecha anime series",
-                        hint: "Anime featuring piloted giant robots, mobile suits, or cybernetic frames.",
-                        answers: [
-                            { name: "Neon Genesis Evangelion", aliases: ["evangelion", "eva"], pop: 98, note: "NERV & Evangelion Units" },
-                            { name: "Code Geass", aliases: ["code geass lelouch of the rebellion"], pop: 95, note: "Knightmare Frames & Lelouch" },
-                            { name: "Gurren Lagann", aliases: ["tengen toppa gurren lagann", "ttgl"], pop: 90, note: "Spiral power & galaxy-sized mechs" },
-                            { name: "Darling in the Franxx", aliases: ["ditf", "franxx"], pop: 86, note: "Zero Two & Strelitzia" },
-                            { name: "86 (Eighty-Six)", aliases: ["86", "eighty six"], pop: 82, note: "Juggernaut spider tanks" },
-                            { name: "Mobile Suit Gundam: The Witch from Mercury", aliases: ["gundam", "witch from mercury", "mobile suit gundam"], pop: 84, note: "Suletta Mercury & Gundam Aerial" },
-                            { name: "Mobile Suit Gundam: Iron-Blooded Orphans", aliases: ["ibo", "iron blooded orphans"], pop: 72, note: "Mikazuki Augus & Gundam Barbatos" },
-                            { name: "Mobile Suit Gundam Wing", aliases: ["gundam wing"], pop: 68, note: "Heero Yuy & Wing Zero" },
-                            { name: "Eureka Seven", aliases: ["psalms of planets eureka seven"], pop: 52, note: "LFO sky-surfing mecha" },
-                            { name: "Aldnoah.Zero", aliases: ["aldnoah zero"], pop: 46, note: "Earth vs Vers Empire" },
-                            { name: "SSSS.Gridman", aliases: ["gridman"], pop: 38, note: "Studio Trigger tokusatsu tribute" },
-                            { name: "Macross", aliases: ["super dimension fortress macross", "robotech"], pop: 44, note: "Variable fighters & idol songs" },
-                            { name: "The Big O", aliases: ["big o"], pop: 28, note: "Noir Paradigm City megadeus" },
-                            { name: "Patlabor", aliases: ["mobile police patlabor"], pop: 22, note: "Mamoru Oshii police labor units" },
-                            { name: "Gunbuster", aliases: ["aim for the top gunbuster"], pop: 24, note: "Hideaki Anno 1988 Gainax OVA" },
-                            { name: "Bokurano", aliases: ["ours"], pop: 12, note: "Tragic Zearth pilot pact" },
-                            { name: "RahXephon", aliases: ["rahxephon 2002"], pop: 10, note: "Musical Dolem mecha mystery" },
-                            { name: "The Vision of Escaflowne", aliases: ["escaflowne"], pop: 26, note: "Tarot & fantasy Guymelefs" },
-                            { name: "Mazinger Z", aliases: ["mazinger"], pop: 34, note: "Go Nagai super robot pioneer" },
-                            { name: "Getter Robo", aliases: ["getter"], pop: 18, note: "Combining super robot classic" },
-                            { name: "Armored Trooper VOTOMS", aliases: ["votoms"], pop: 6, note: "Chirico Cuvie gritty Scopedog" }
-                        ]
-                    },
-                    {
-                        id: "d4-mascot",
-                        sector: "COMPANION VAULT",
-                        prompt: "Name an iconic anime animal companion or mascot",
-                        hint: "Talking animals, magical familiars, or non-human sidekicks.",
-                        answers: [
-                            { name: "Pikachu", anime: "Pokemon", aliases: ["pika"], pop: 99, note: "Ash Ketchum's Electric Mouse" },
-                            { name: "Tony Tony Chopper", anime: "One Piece", aliases: ["chopper"], pop: 92, note: "Human-Human Fruit reindeer" },
-                            { name: "Happy", anime: "Fairy Tail", aliases: ["happy fairy tail"], pop: 86, note: "Aye sir! Blue Exceed" },
-                            { name: "Pochita", anime: "Chainsaw Man", aliases: ["chainsaw devil"], pop: 88, note: "Chainsaw Dog Devil" },
-                            { name: "Kon", anime: "Bleach", aliases: ["kon bleach"], pop: 76, note: "Mod Soul inside a plush lion" },
-                            { name: "Luna", anime: "Sailor Moon", aliases: ["luna sailor moon"], pop: 80, note: "Usagi's black guardian cat" },
-                            { name: "Kyubey", anime: "Puella Magi Madoka Magica", aliases: ["incubator"], pop: 78, note: "Contract-making Incubator" },
-                            { name: "Hawk", anime: "The Seven Deadly Sins", aliases: ["captain of scraps disposal"], pop: 70, note: "Boar Hat talking pig" },
-                            { name: "Sadaharu", anime: "Gintama", aliases: ["sadaharu gintama"], pop: 58, note: "Giant head-biting Inugami" },
-                            { name: "Elizabeth", anime: "Gintama", aliases: ["elizabeth gintama"], pop: 60, note: "Katsura's signboard penguin-duck" },
-                            { name: "Kero", anime: "Cardcaptor Sakura", aliases: ["kerberos", "kero chan"], pop: 64, note: "Guardian of the Clow Cards" },
-                            { name: "Ein", anime: "Cowboy Bebop", aliases: ["ein bebop"], pop: 66, note: "Data-dog Pembroke Welsh Corgi" },
-                            { name: "Puck", anime: "Re:Zero", aliases: ["puck rezero"], pop: 68, note: "Emilia's Great Spirit of Fire" },
-                            { name: "Bond Forger", anime: "Spy x Family", aliases: ["bond"], pop: 82, note: "Future-seeing Great Pyrenees" },
-                            { name: "Dimple", anime: "Mob Psycho 100", aliases: ["ekubo"], pop: 62, note: "Green spirit with red cheeks" },
-                            { name: "Nyanko-sensei", anime: "Natsume's Book of Friends", aliases: ["madara", "nyanko"], pop: 38, note: "Maneki-neko spirit bodyguard" },
-                            { name: "Pen Pen", anime: "Neon Genesis Evangelion", aliases: ["penpen"], pop: 48, note: "Misato's warm-water penguin" },
-                            { name: "Jiji", anime: "Kiki's Delivery Service", aliases: ["jiji cat"], pop: 54, note: "Kiki's witty black cat" },
-                            { name: "Migi", anime: "Parasyte", aliases: ["migi parasyte"], pop: 65, note: "Shinichi's right-hand parasite" },
-                            { name: "Ryo-Ohki", anime: "Tenchi Muyo!", aliases: ["ryo ohki"], pop: 18, note: "Cabbit spaceship hybrid" },
-                            { name: "Mokona", anime: "Magic Knight Rayearth / xxxHOLiC", aliases: ["mokona modoki"], pop: 22, note: "CLAMP dimensional rabbit-bun" },
-                            { name: "Menchi", anime: "Excel Saga", aliases: ["emergency food supply"], pop: 7, note: "Excel's emergency ration puppy" }
-                        ]
-                    },
-                    {
-                        id: "d4-kyoto",
-                        sector: "KYOTO ANIMATION",
-                        prompt: "Name an anime produced by Kyoto Animation (KyoAni)",
-                        hint: "TV series or films animated by Kyoto Animation.",
-                        answers: [
-                            { name: "Violet Evergarden", aliases: ["violet"], pop: 96, note: "Auto Memory Doll letters" },
-                            { name: "A Silent Voice", aliases: ["koe no katachi", "the shape of voice"], pop: 95, note: "Naoko Yamada masterpiece film" },
-                            { name: "K-On!", aliases: ["kon", "k on"], pop: 88, note: "Ho-kago Tea Time light music club" },
-                            { name: "The Melancholy of Haruhi Suzumiya", aliases: ["haruhi suzumiya", "haruhi"], pop: 86, note: "SOS Brigade cultural phenomenon" },
-                            { name: "Clannad", aliases: ["clannad after story"], pop: 84, note: "Dango Daikazoku tearjerker" },
-                            { name: "Miss Kobayashi's Dragon Maid", aliases: ["dragon maid", "kobayashi san chi no maid dragon"], pop: 85, note: "Tohru & Kanna Kamui" },
-                            { name: "Hyouka", aliases: ["hyouka 2012"], pop: 76, note: "Houtarou Oreki's energy-saving mysteries" },
-                            { name: "Nichijou", aliases: ["my ordinary life"], pop: 78, note: "Surreal slapstick comedy" },
-                            { name: "Love, Chunibyo & Other Delusions!", aliases: ["chuunibyou", "chunibyo"], pop: 74, note: "Rikka Takanashi's Wicked Lord Shingan" },
-                            { name: "Free!", aliases: ["iwatobi swim club"], pop: 70, note: "Competitive swimming" },
-                            { name: "Beyond the Boundary", aliases: ["kyoukai no kanata"], pop: 66, note: "Mirai Kuriyama blood sword" },
-                            { name: "Sound! Euphonium", aliases: ["hibike euphonium"], pop: 54, note: "Kitauji High concert band" },
-                            { name: "Lucky Star", aliases: ["lucky star 2007"], pop: 68, note: "Konata Izumi otaku slice-of-life" },
-                            { name: "Tamako Market", aliases: ["tamako love story"], pop: 36, note: "Usagiyama Shopping District mochi" },
-                            { name: "Amagi Brilliant Park", aliases: ["amaburi"], pop: 44, note: "Kanye West saves a theme park" },
-                            { name: "Liz and the Blue Bird", aliases: ["liz to aoi tori"], pop: 24, note: "Naoko Yamada oboe & flute film" },
-                            { name: "Tsurune", aliases: ["tsurune kazemai"], pop: 22, note: "Traditional Japanese kyudo archery" },
-                            { name: "Full Metal Panic? Fumoffu", aliases: ["fumoffu", "full metal panic"], pop: 34, note: "Sousuke Sagara high school chaos" },
-                            { name: "Kanon", aliases: ["kanon 2006"], pop: 28, note: "Key winter visual novel adaptation" },
-                            { name: "Air", aliases: ["air tv"], pop: 26, note: "Key summer sky adaptation" },
-                            { name: "Munto", aliases: ["sora wo miageru shoujo"], pop: 6, note: "KyoAni's first original TV fantasy" }
-                        ]
-                    }
-                ]
-            },
-
-            // PAST DAY 3: Daily #3 (2026-11-30)
-            "2026-11-30": {
-                title: "Name an iconic anime villain or antagonist",
-                stages: [
-                    {
-                        id: "d3-villains",
-                        sector: "ROGUES GALLERY",
-                        prompt: "Name an iconic anime villain or antagonist",
-                        hint: "Main villains or memorable antagonists from any anime.",
-                        answers: [
-                            { name: "Light Yagami", anime: "Death Note", aliases: ["kira"], pop: 98, note: "God of the New World" },
-                            { name: "Madara Uchiha", anime: "Naruto Shippuden", aliases: ["madara"], pop: 96, note: "Ghost of the Uchiha" },
-                            { name: "Frieza", anime: "Dragon Ball Z", aliases: ["freeza"], pop: 97, note: "Emperor of Universe 7" },
-                            { name: "Dio Brando", anime: "JoJo's Bizarre Adventure", aliases: ["dio"], pop: 95, note: "ZA WARUDO vampire" },
-                            { name: "Sosuke Aizen", anime: "Bleach", aliases: ["aizen"], pop: 92, note: "All according to plan" },
-                            { name: "Ryomen Sukuna", anime: "Jujutsu Kaisen", aliases: ["sukuna"], pop: 94, note: "King of Curses" },
-                            { name: "Hisoka Morow", anime: "Hunter x Hunter", aliases: ["hisoka"], pop: 90, note: "Bungee Gum magician" },
-                            { name: "Meruem", anime: "Hunter x Hunter", aliases: ["ant king"], pop: 84, note: "Chimera Ant King" },
-                            { name: "Pain", anime: "Naruto Shippuden", aliases: ["nagato", "yahiko"], pop: 88, note: "Akatsuki leader & Six Paths" },
-                            { name: "Griffith", anime: "Berserk", aliases: ["femto"], pop: 82, note: "Fifth member of the God Hand" },
-                            { name: "Johan Liebert", anime: "Monster", aliases: ["johan"], pop: 74, note: "The Nameless Monster" },
-                            { name: "Yoshikage Kira", anime: "JoJo's Bizarre Adventure", aliases: ["kira yoshikage"], pop: 76, note: "Morioh Killer Queen" },
-                            { name: "Askeladd", anime: "Vinland Saga", aliases: ["lucius artorius castus"], pop: 72, note: "Cunning Viking mercenary leader" },
-                            { name: "Makima", anime: "Chainsaw Man", aliases: ["control devil"], pop: 86, note: "Public Safety Control Devil" },
-                            { name: "Shogo Makishima", anime: "Psycho-Pass", aliases: ["makishima"], pop: 42, note: "Sibyl System anarchist" },
-                            { name: "Bondrewd", anime: "Made in Abyss", aliases: ["lord of dawn"], pop: 38, note: "Sovereign of Dawn at Ido Front" },
-                            { name: "Char Aznable", anime: "Mobile Suit Gundam", aliases: ["red comet", "casval"], pop: 46, note: "The Red Comet" },
-                            { name: "Vicious", anime: "Cowboy Bebop", aliases: ["vicious bebop"], pop: 48, note: "Red Dragon Syndicate rival" },
-                            { name: "Izaya Orihara", anime: "Durarara!!", aliases: ["izaya"], pop: 44, note: "Shinjuku information broker" },
-                            { name: "Legato Bluesummers", anime: "Trigun", aliases: ["legato"], pop: 18, note: "Gung-Ho-Guns telepath" },
-                            { name: "Friend", anime: "20th Century Boys", aliases: ["tomodachi"], pop: 16, note: "Masked cult leader" },
-                            { name: "Rau Le Creuset", anime: "Mobile Suit Gundam SEED", aliases: ["rau"], pop: 7, note: "Masked Providence Gundam pilot" }
-                        ]
-                    },
-                    {
-                        id: "d3-music",
-                        sector: "SOUNDSTAGE",
-                        prompt: "Name a Music or Idol anime series",
-                        hint: "Anime centered around bands, classical music, jazz, or idols.",
-                        answers: [
-                            { name: "Bocchi the Rock!", aliases: ["bocchi"], pop: 95, note: "Kessoku Band guitar hero" },
-                            { name: "Your Lie in April", aliases: ["shigatsu wa kimi no uso"], pop: 94, note: "Kousei Arima & Kaori Miyazono" },
-                            { name: "K-On!", aliases: ["kon"], pop: 88, note: "After-school tea & rock" },
-                            { name: "Nana", aliases: ["nana 2006"], pop: 78, note: "Black Stones & Trapnest" },
-                            { name: "Oshi no Ko", aliases: ["my star"], pop: 90, note: "Ai Hoshino & B-Komachi" },
-                            { name: "Given", aliases: ["given 2019"], pop: 74, note: "Mafuyu Sato's rock band" },
-                            { name: "Love Live! School Idol Project", aliases: ["love live"], pop: 76, note: "μ's school idols" },
-                            { name: "Sound! Euphonium", aliases: ["hibike euphonium"], pop: 60, note: "High school concert band" },
-                            { name: "Carole & Tuesday", aliases: ["carole and tuesday"], pop: 54, note: "Mars synth-pop duo" },
-                            { name: "Zombieland Saga", aliases: ["franchouchou"], pop: 58, note: "Undead Saga Prefecture idols" },
-                            { name: "Beck: Mongolian Chop Squad", aliases: ["beck"], pop: 42, note: "Koyuki & indie rock guitar" },
-                            { name: "Kids on the Slope", aliases: ["sakamichi no apollon"], pop: 44, note: "1966 jazz piano & drums" },
-                            { name: "Nodame Cantabile", aliases: ["nodame"], pop: 38, note: "Classical conservatory rom-com" },
-                            { name: "Ya Boy Kongming!", aliases: ["paripi koumei"], pop: 56, note: "Zhuge Liang manages Eiko" },
-                            { name: "Blue Giant", aliases: ["blue giant 2023"], pop: 28, note: "Dai Miyamoto tenor saxophone film" },
-                            { name: "Macross Frontier", aliases: ["macross"], pop: 32, note: "Sheryl Nome & Ranka Lee" },
-                            { name: "Detroit Metal City", aliases: ["dmc"], pop: 30, note: "Johannes Krauser II death metal" },
-                            { name: "Symphogear", aliases: ["senki zesshou symphogear"], pop: 22, note: "Singing armored valkyries" },
-                            { name: "Vivy: Fluorite Eye's Song", aliases: ["vivy"], pop: 48, note: "100-year AI songstress mission" },
-                            { name: "Kono Oto Tomare!", aliases: ["sounds of life"], pop: 18, note: "Traditional koto club" },
-                            { name: "Interstella 5555", aliases: ["daft punk"], pop: 24, note: "Leiji Matsumoto & Daft Punk Discovery" },
-                            { name: "Legend of Black Heaven", aliases: ["kachou ouji"], pop: 6, note: "Salaryman's guitar powers space weapon" }
-                        ]
-                    },
-                    {
-                        id: "d3-time",
-                        sector: "CHRONO LAB",
-                        prompt: "Name a Time Travel or Time Loop anime",
-                        hint: "Anime where characters jump through time or repeat time loops.",
-                        answers: [
-                            { name: "Steins;Gate", aliases: ["steins gate"], pop: 98, note: "El Psy Kongroo microwave time machine" },
-                            { name: "Re:Zero - Starting Life in Another World", aliases: ["rezero", "re zero"], pop: 95, note: "Return by Death checkpoint loop" },
-                            { name: "Tokyo Revengers", aliases: ["toman"], pop: 90, note: "Takemichi's 12-year handshake leaps" },
-                            { name: "Erased", aliases: ["boku dake ga inai machi"], pop: 88, note: "Satoru Fujinuma's Revival" },
-                            { name: "Your Name", aliases: ["kimi no na wa"], pop: 94, note: "Three-year comet timeline twist" },
-                            { name: "The Girl Who Leapt Through Time", aliases: ["toki wo kakeru shoujo"], pop: 76, note: "Makoto Konno's literal time leaps" },
-                            { name: "Puella Magi Madoka Magica", aliases: ["madoka magica"], pop: 84, note: "Homura Akemi's timeline resets" },
-                            { name: "Summertime Rendering", aliases: ["summer time rendering"], pop: 64, note: "Hitogashima shadow loop thriller" },
-                            { name: "The Tatami Galaxy", aliases: ["yojouhan shinwa taikei"], pop: 46, note: "College campus alternate timelines" },
-                            { name: "Higurashi: When They Cry", aliases: ["higurashi", "when they cry"], pop: 62, note: "June 1983 Hinamizawa loops" },
-                            { name: "Orange", aliases: ["orange 2016"], pop: 54, note: "Letters sent from 10 years in the future" },
-                            { name: "Vivy: Fluorite Eye's Song", aliases: ["vivy"], pop: 48, note: "Singularity Project across a century" },
-                            { name: "Link Click", aliases: ["shiguang dailiren"], pop: 52, note: "Entering photographs for 12 hours" },
-                            { name: "The Melancholy of Haruhi Suzumiya", aliases: ["haruhi", "endless eight"], pop: 68, note: "Infamous Endless Eight August loop" },
-                            { name: "16bit Sensation: Another Layer", aliases: ["16bit sensation"], pop: 14, note: "Leaping back to 1990s Akihabara" },
-                            { name: "Noein: To Your Other Self", aliases: ["noein"], pop: 11, note: "Quantum dimension time-space war" },
-                            { name: "Thermae Romae", aliases: ["lucius modestus"], pop: 18, note: "Roman bath architect slips to modern Japan" },
-                            { name: "Zipang", aliases: ["mirai"], pop: 6, note: "Modern destroyer sent back to 1942 Midway" }
-                        ]
-                    },
-                    {
-                        id: "d3-eyes",
-                        sector: "OCULAR ABILITIES",
-                        prompt: "Name a character with special or supernatural eyes",
-                        hint: "Dojutsu, Geass, Six Eyes, Mystic Eyes, or magic eyes.",
-                        answers: [
-                            { name: "Satoru Gojo", anime: "Jujutsu Kaisen", aliases: ["gojo"], pop: 99, note: "The Six Eyes" },
-                            { name: "Sasuke Uchiha", anime: "Naruto", aliases: ["sasuke"], pop: 96, note: "Sharingan & Rinnegan" },
-                            { name: "Itachi Uchiha", anime: "Naruto", aliases: ["itachi"], pop: 95, note: "Tsukuyomi Mangekyo Sharingan" },
-                            { name: "Kakashi Hatake", anime: "Naruto", aliases: ["kakashi"], pop: 94, note: "Kakashi of the Sharingan" },
-                            { name: "Lelouch vi Britannia", anime: "Code Geass", aliases: ["lelouch", "zero"], pop: 92, note: "Geass of Absolute Obedience" },
-                            { name: "Kurapika", anime: "Hunter x Hunter", aliases: ["kurapika kurta"], pop: 88, note: "Scarlet Eyes & Emperor Time" },
-                            { name: "Ken Kaneki", anime: "Tokyo Ghoul", aliases: ["kaneki"], pop: 86, note: "One-Eyed Ghoul kakugan" },
-                            { name: "Boruto Uzumaki", anime: "Boruto", aliases: ["boruto"], pop: 74, note: "The Jougan (Pure Eye)" },
-                            { name: "Leonardo Watch", anime: "Blood Blockade Battlefront", aliases: ["leo", "kekkai sensen"], pop: 46, note: "All-Seeing Eyes of the Gods" },
-                            { name: "Shiki Ryougi", anime: "The Garden of Sinners", aliases: ["shiki", "kara no kyoukai"], pop: 38, note: "Mystic Eyes of Death Perception" },
-                            { name: "Yato", anime: "Noragami", aliases: ["yaboku"], pop: 66, note: "Piercing azure god eyes" },
-                            { name: "Ciel Phantomhive", anime: "Black Butler", aliases: ["ciel"], pop: 68, note: "Faustian contract pentagram eye" },
-                            { name: "Allen Walker", anime: "D.Gray-man", aliases: ["allen"], pop: 32, note: "Cursed Akuma-detecting left eye" },
-                            { name: "Hiei", anime: "Yu Yu Hakusho", aliases: ["jaganshi hiei"], pop: 58, note: "Jagan Eye implanted on forehead" },
-                            { name: "Misa Amane", anime: "Death Note", aliases: ["misa"], pop: 78, note: "Shinigami Eyes" },
-                            { name: "Guts", anime: "Berserk", aliases: ["guts berserk"], pop: 62, note: "Lost right eye at the Eclipse" },
-                            { name: "Yuu Otosaka", anime: "Charlotte", aliases: ["yuu"], pop: 44, note: "Five-second body-jacking eyes" },
-                            { name: "Rikka Takanashi", anime: "Love, Chunibyo & Other Delusions!", aliases: ["rikka"], pop: 52, note: "Wicked Lord Shingan contact lens" },
-                            { name: "Ais Wallenstein", anime: "DanMachi", aliases: ["ais"], pop: 36, note: "Golden Sword Princess eyes" },
-                            { name: "Hei", anime: "Darker than Black", aliases: ["black reaper"], pop: 18, note: "Contractor glowing eyes" },
-                            { name: "Ginko", anime: "Mushishi", aliases: ["mushishi"], pop: 22, note: "Emerald green Mushi-seeing eye" },
-                            { name: "Togame", anime: "Katanagatari", aliases: ["togame"], pop: 14, note: "Self-proclaimed strategist's cross-eyes" },
-                            { name: "3x3 Eyes Pai", anime: "3x3 Eyes", aliases: ["pai"], pop: 6, note: "Triclops Sanjiyan Unkara" }
-                        ]
-                    },
-                    {
-                        id: "d3-cyberpunk",
-                        sector: "NEON SECTOR",
-                        prompt: "Name a Cyberpunk or Sci-Fi Dystopia anime",
-                        hint: "High-tech, low-life, AI, cyborgs, or futuristic dystopias.",
-                        answers: [
-                            { name: "Cyberpunk: Edgerunners", aliases: ["edgerunners"], pop: 98, note: "David Martinez & Lucy in Night City" },
-                            { name: "Akira", aliases: ["kaneda", "tetsuo"], pop: 94, note: "1988 Neo-Tokyo landmark film" },
-                            { name: "Psycho-Pass", aliases: ["psychopass"], pop: 88, note: "Sibyl System Dominators" },
-                            { name: "Ghost in the Shell", aliases: ["koukaku kidoutai", "stand alone complex"], pop: 86, note: "Major Motoko Kusanagi" },
-                            { name: "Cowboy Bebop", aliases: ["bebop"], pop: 84, note: "2071 solar system bounty hunters" },
-                            { name: "Serial Experiments Lain", aliases: ["lain"], pop: 66, note: "The Wired consciousness" },
-                            { name: "Trigun", aliases: ["trigun stampede"], pop: 72, note: "Gunsmoke desert planet" },
-                            { name: "Ergo Proxy", aliases: ["re l mayer"], pop: 48, note: "Romdo domed city & AutoReivs" },
-                            { name: "Texhnolyze", aliases: ["ichise"], pop: 24, note: "Bleak underground city of Lux" },
-                            { name: "Akudama Drive", aliases: ["swindler"], pop: 44, note: "Kansai heist criminals" },
-                            { name: "Vivy: Fluorite Eye's Song", aliases: ["vivy"], pop: 52, note: "Nierland AI theme park" },
-                            { name: "Pluto", aliases: ["naoki urasawa pluto"], pop: 46, note: "Astro Boy murder mystery" },
-                            { name: "Paranoia Agent", aliases: ["lil slugger"], pop: 38, note: "Satoshi Kon urban hysteria" },
-                            { name: "Kaiba", aliases: ["kaiba 2008"], pop: 20, note: "Masaaki Yuasa memory-chip bodies" },
-                            { name: "Time of Eve", aliases: ["eve no jikan"], pop: 18, note: "Cafe where humans & androids are equal" },
-                            { name: "Bubblegum Crisis", aliases: ["knight sabers"], pop: 16, note: "1987 MegaTokyo power suits" },
-                            { name: "Armitage III", aliases: ["armitage"], pop: 10, note: "Mars Third-Type android detective" },
-                            { name: "Dennou Coil", aliases: ["denno coil"], pop: 14, note: "Augmented reality glasses kids" },
-                            { name: "Mardock Scramble", aliases: ["rune balot"], pop: 12, note: "Tow Ubukata cyborg thriller" },
-                            { name: "Angel's Egg", aliases: ["tenshi no tamago"], pop: 15, note: "1985 Mamoru Oshii & Yoshitaka Amano" },
-                            { name: "Patlabor 2: The Movie", aliases: ["patlabor 2"], pop: 7, note: "1993 political cyber-warfare thriller" }
-                        ]
-                    }
-                ]
-            },
-
-            // PAST DAY 4: Daily #2 (2026-11-29)
-            "2026-11-29": {
-                title: "Name a Stand from JoJo's Bizarre Adventure",
-                stages: [
-                    {
-                        id: "d2-jojo",
-                        sector: "MORIOH & BEYOND",
-                        defaultAnime: "JoJo's Bizarre Adventure",
-                        prompt: "Name a Stand from JoJo's Bizarre Adventure",
-                        hint: "Any Stand name (English localized or musical reference accepted).",
-                        answers: [
-                            { name: "Star Platinum", anime: "JoJo's Bizarre Adventure", aliases: ["jotaro stand"], pop: 98, note: "Jotaro Kujo's ORAORA powerhouse" },
-                            { name: "The World", anime: "JoJo's Bizarre Adventure", aliases: ["za warudo", "dio stand"], pop: 97, note: "DIO's time-stopping Stand" },
-                            { name: "Killer Queen", anime: "JoJo's Bizarre Adventure", aliases: ["deadly queen", "kira stand"], pop: 90, note: "Yoshikage Kira's bomb Stand" },
-                            { name: "Gold Experience", anime: "JoJo's Bizarre Adventure", aliases: ["golden wind", "ger", "gold experience requiem"], pop: 88, note: "Giorno Giovanna's life-giver" },
-                            { name: "Crazy Diamond", anime: "JoJo's Bizarre Adventure", aliases: ["shining diamond", "josuke stand"], pop: 85, note: "Josuke Higashikata's restoration Stand" },
-                            { name: "King Crimson", anime: "JoJo's Bizarre Adventure", aliases: ["emperor crimson", "diavolo stand"], pop: 82, note: "Erases time & skips cause" },
-                            { name: "Sticky Fingers", anime: "JoJo's Bizarre Adventure", aliases: ["zipper man", "bucciarati stand"], pop: 76, note: "Bruno Bucciarati's zippers" },
-                            { name: "Silver Chariot", anime: "JoJo's Bizarre Adventure", aliases: ["polnareff stand"], pop: 74, note: "Polnareff's rapier Stand" },
-                            { name: "Hierophant Green", anime: "JoJo's Bizarre Adventure", aliases: ["kakyoin stand"], pop: 72, note: "Emerald Splash!" },
-                            { name: "Made in Heaven", anime: "JoJo's Bizarre Adventure", aliases: ["pucci stand"], pop: 70, note: "Accelerates time to universe reset" },
-                            { name: "Dirty Deeds Done Dirt Cheap", anime: "JoJo's Bizarre Adventure", aliases: ["d4c", "filthy acts at a reasonable price"], pop: 62, note: "Funny Valentine's parallel worlds" },
-                            { name: "Tusk", anime: "JoJo's Bizarre Adventure", aliases: ["tusk act 4", "johnny stand"], pop: 58, note: "Johnny Joestar's infinite rotation" },
-                            { name: "Stone Free", anime: "JoJo's Bizarre Adventure", aliases: ["stone ocean", "jolyne stand"], pop: 66, note: "Jolyne Cujoh's string Stand" },
-                            { name: "Heaven's Door", anime: "JoJo's Bizarre Adventure", aliases: ["heavens door", "rohan stand"], pop: 64, note: "Rohan Kishibe turns people into books" },
-                            { name: "Wonder of U", anime: "JoJo's Bizarre Adventure", aliases: ["wou", "tooru stand"], pop: 46, note: "Calamity pursuit Stand" },
-                            { name: "Soft & Wet", anime: "JoJo's Bizarre Adventure", aliases: ["soft and wet"], pop: 42, note: "Josuke (Part 8) plunder bubbles" },
-                            { name: "Sex Pistols", anime: "JoJo's Bizarre Adventure", aliases: ["six bullets", "mista stand"], pop: 54, note: "Guido Mista's bullet-riding squad" },
-                            { name: "Weather Report", anime: "JoJo's Bizarre Adventure", aliases: ["heavy weather"], pop: 44, note: "Controls atmosphere & snails" },
-                            { name: "Cheap Trick", anime: "JoJo's Bizarre Adventure", aliases: ["back stand"], pop: 22, note: "Kills anyone who looks at your back" },
-                            { name: "Hey Ya!", anime: "JoJo's Bizarre Adventure", aliases: ["hey ya", "pocoloco stand"], pop: 18, note: "Pocoloco's pure encouragement Stand" },
-                            { name: "Catch the Rainbow", anime: "JoJo's Bizarre Adventure", aliases: ["blackmore stand"], pop: 14, note: "Walks on frozen raindrops" },
-                            { name: "Super Fly", anime: "JoJo's Bizarre Adventure", aliases: ["transmission tower"], pop: 12, note: "Sentient electrical pylon in Morioh" },
-                            { name: "Paper Moon King", anime: "JoJo's Bizarre Adventure", aliases: ["tsurugi stand"], pop: 6, note: "Origami sensory illusion Stand" }
-                        ]
-                    },
-                    {
-                        id: "d2-alchemy",
-                        sector: "AMESTRIS ARCHIVE",
-                        defaultAnime: "Fullmetal Alchemist",
-                        prompt: "Name a character from Fullmetal Alchemist (Brotherhood or 2003)",
-                        hint: "Alchemists, Homunculi, Ishvalans, or military officers.",
-                        answers: [
-                            { name: "Edward Elric", anime: "Fullmetal Alchemist", aliases: ["ed", "fullmetal alchemist"], pop: 99, note: "The Fullmetal Alchemist" },
-                            { name: "Alphonse Elric", anime: "Fullmetal Alchemist", aliases: ["al", "alphonse"], pop: 96, note: "Soul bound to a suit of armor" },
-                            { name: "Roy Mustang", anime: "Fullmetal Alchemist", aliases: ["mustang", "flame alchemist"], pop: 94, note: "The Flame Alchemist" },
-                            { name: "Riza Hawkeye", anime: "Fullmetal Alchemist", aliases: ["hawkeye", "riza"], pop: 86, note: "The Hawk's Eye sharpshooter" },
-                            { name: "Winry Rockbell", anime: "Fullmetal Alchemist", aliases: ["winry"], pop: 84, note: "Resembool automail mechanic" },
-                            { name: "Scar", anime: "Fullmetal Alchemist", aliases: ["ishvalan"], pop: 80, note: "Deconstruction tattoo avenger" },
-                            { name: "King Bradley", anime: "Fullmetal Alchemist", aliases: ["wrath", "fuhrer bradley"], pop: 82, note: "Wrath & Fuhrer of Amestris" },
-                            { name: "Greed", anime: "Fullmetal Alchemist", aliases: ["greeling", "ling yao"], pop: 78, note: "Ultimate Shield Homunculus" },
-                            { name: "Envy", anime: "Fullmetal Alchemist", aliases: ["envy homunculus"], pop: 76, note: "Shapeshifting Homunculus" },
-                            { name: "Lust", anime: "Fullmetal Alchemist", aliases: ["ultimate lance"], pop: 74, note: "The Ultimate Lance" },
-                            { name: "Maes Hughes", anime: "Fullmetal Alchemist", aliases: ["hughes"], pop: 85, note: "Devoted father & investigator" },
-                            { name: "Alex Louis Armstrong", anime: "Fullmetal Alchemist", aliases: ["armstrong", "major armstrong"], pop: 75, note: "Strong Arm Alchemist sparkles" },
-                            { name: "Olivier Mira Armstrong", anime: "Fullmetal Alchemist", aliases: ["olivier armstrong", "general armstrong"], pop: 62, note: "Northern Wall of Briggs commander" },
-                            { name: "Van Hohenheim", anime: "Fullmetal Alchemist", aliases: ["hohenheim"], pop: 64, note: "Living Philosopher's Stone father" },
-                            { name: "Izumi Curtis", anime: "Fullmetal Alchemist", aliases: ["izumi", "teacher"], pop: 58, note: "Passing housewife & martial master" },
-                            { name: "Pride", anime: "Fullmetal Alchemist", aliases: ["selim bradley"], pop: 60, note: "First Homunculus shadow tendrils" },
-                            { name: "Gluttony", anime: "Fullmetal Alchemist", aliases: ["gluttony homunculus"], pop: 66, note: "False Gate of Truth" },
-                            { name: "Shou Tucker", anime: "Fullmetal Alchemist", aliases: ["sewing life alchemist"], pop: 70, note: "Infamous chimera researcher" },
-                            { name: "Lan Fan", anime: "Fullmetal Alchemist", aliases: ["lanfan"], pop: 42, note: "Xingese bodyguard to Ling Yao" },
-                            { name: "May Chang", anime: "Fullmetal Alchemist", aliases: ["mei chang"], pop: 38, note: "Alkahestry princess with Xiao-Mei" },
-                            { name: "Solf J. Kimblee", anime: "Fullmetal Alchemist", aliases: ["kimblee", "crimson lotus"], pop: 46, note: "Crimson Lotus explosive alchemist" },
-                            { name: "Barry the Chopper", anime: "Fullmetal Alchemist", aliases: ["number 66"], pop: 28, note: "Butcher soul in armor #66" },
-                            { name: "Slicer", anime: "Fullmetal Alchemist", aliases: ["number 48"], pop: 16, note: "Two brothers in one armor #48" },
-                            { name: "Yoki", anime: "Fullmetal Alchemist", aliases: ["youswell"], pop: 18, note: "Disgraced Youswell mining official" },
-                            { name: "Sig Curtis", anime: "Fullmetal Alchemist", aliases: ["sig"], pop: 22, note: "Izumi's gentle giant butcher husband" },
-                            { name: "Grumman", anime: "Fullmetal Alchemist", aliases: ["general grumman"], pop: 6, note: "Eastern Command chess strategist" }
-                        ]
-                    },
-                    {
-                        id: "d2-shinigami",
-                        sector: "SOUL SOCIETY",
-                        prompt: "Name a Soul Reaper (Shinigami) from Bleach",
-                        hint: "Captains, Lieutenants, or Substitute Soul Reapers.",
-                        answers: [
-                            { name: "Ichigo Kurosaki", anime: "Bleach", aliases: ["ichigo"], pop: 99, note: "Substitute Soul Reaper" },
-                            { name: "Rukia Kuchiki", anime: "Bleach", aliases: ["rukia"], pop: 94, note: "Sode no Shirayuki wielder" },
-                            { name: "Byakuya Kuchiki", anime: "Bleach", aliases: ["byakuya"], pop: 90, note: "Squad 6 Senbonzakura Captain" },
-                            { name: "Kenpachi Zaraki", anime: "Bleach", aliases: ["kenpachi", "zaraki"], pop: 92, note: "Squad 11 battle-loving Captain" },
-                            { name: "Sosuke Aizen", anime: "Bleach", aliases: ["aizen"], pop: 91, note: "Former Squad 5 Captain" },
-                            { name: "Toshiro Hitsugaya", anime: "Bleach", aliases: ["hitsugaya", "toshiro"], pop: 88, note: "Squad 10 Ice Prodigy" },
-                            { name: "Kisuke Urahara", anime: "Bleach", aliases: ["urahara"], pop: 86, note: "Candy shop owner & Benihime" },
-                            { name: "Renji Abarai", anime: "Bleach", aliases: ["renji"], pop: 82, note: "Squad 6 Zabimaru Lieutenant" },
-                            { name: "Yoruichi Shihoin", anime: "Bleach", aliases: ["yoruichi"], pop: 84, note: "Goddess of Flash" },
-                            { name: "Shunsui Kyoraku", anime: "Bleach", aliases: ["kyoraku", "shunsui"], pop: 74, note: "Head Captain & Katen Kyokotsu" },
-                            { name: "Genryusai Yamamoto", anime: "Bleach", aliases: ["yamamoto", "old man yama"], pop: 76, note: "Founder of the Gotei 13" },
-                            { name: "Gin Ichimaru", anime: "Bleach", aliases: ["gin"], pop: 72, note: "Former Squad 3 Captain" },
-                            { name: "Mayuri Kurotsuchi", anime: "Bleach", aliases: ["mayuri"], pop: 68, note: "Squad 12 Research Captain" },
-                            { name: "Retsu Unohana", anime: "Bleach", aliases: ["unohana", "yachiru unohana"], pop: 66, note: "First Kenpachi & Squad 4 Captain" },
-                            { name: "Rangiku Matsumoto", anime: "Bleach", aliases: ["rangiku", "matsumoto"], pop: 70, note: "Squad 10 Haineko Lieutenant" },
-                            { name: "Shuhei Hisagi", anime: "Bleach", aliases: ["hisagi", "shuhei"], pop: 46, note: "Squad 9 Kazeshini Lieutenant" },
-                            { name: "Ikkaku Madarame", anime: "Bleach", aliases: ["ikkaku"], pop: 52, note: "Lucky dance & Hozukimaru" },
-                            { name: "Sajin Komamura", anime: "Bleach", aliases: ["komamura"], pop: 48, note: "Squad 7 wolf-clan Captain" },
-                            { name: "Soi Fon", anime: "Bleach", aliases: ["suifeng", "soi fong"], pop: 54, note: "Squad 2 Stealth Force Captain" },
-                            { name: "Shinji Hirako", anime: "Bleach", aliases: ["shinji"], pop: 56, note: "Visored leader & Sakanade" },
-                            { name: "Izuru Kira", anime: "Bleach", aliases: ["kira"], pop: 38, note: "Squad 3 Wabisuke Lieutenant" },
-                            { name: "Hanataro Yamada", anime: "Bleach", aliases: ["hanataro"], pop: 24, note: "Squad 4 gentle healer" },
-                            { name: "Chojiro Sasakibe", anime: "Bleach", aliases: ["sasakibe"], pop: 14, note: "Yamamoto's lightning Lieutenant" },
-                            { name: "Tetsuzaemon Iba", anime: "Bleach", aliases: ["iba"], pop: 6, note: "Squad 7 sunglasses Lieutenant" }
-                        ]
-                    },
-                    {
-                        id: "d2-triggers",
-                        sector: "STUDIO TRIGGER",
-                        prompt: "Name an anime produced or co-produced by Studio Trigger",
-                        hint: "TV series, films, or ONAs animated by Studio Trigger.",
-                        answers: [
-                            { name: "Kill la Kill", aliases: ["klk"], pop: 98, note: "Ryuko Matoi & Senketsu" },
-                            { name: "Cyberpunk: Edgerunners", aliases: ["edgerunners"], pop: 97, note: "2022 Anime of the Year" },
-                            { name: "Delicious in Dungeon", aliases: ["dungeon meshi"], pop: 90, note: "Laios & Marcille monster cooking" },
-                            { name: "Little Witch Academia", aliases: ["lwa"], pop: 82, note: "Akko Kagari at Luna Nova" },
-                            { name: "Darling in the Franxx", aliases: ["ditf", "franxx"], pop: 85, note: "Co-produced with CloverWorks" },
-                            { name: "Promare", aliases: ["promare 2019"], pop: 74, note: "Galo Thymos & Burnish firefighters" },
-                            { name: "BNA: Brand New Animal", aliases: ["bna", "brand new animal"], pop: 68, note: "Michiru Kagemori in Anima City" },
-                            { name: "SSSS.Gridman", aliases: ["gridman"], pop: 56, note: "Rikka Takarada & Akane Shinjo" },
-                            { name: "SSSS.Dynazenon", aliases: ["dynazenon"], pop: 42, note: "Gauma's kaiju-fighting squad" },
-                            { name: "Space Patrol Luluco", aliases: ["luluco"], pop: 46, note: "Ogikubo space justice short" },
-                            { name: "Kiznaiver", aliases: ["kiznaiver 2016"], pop: 54, note: "Mari Okada shared-pain experiment" },
-                            { name: "Inferno Cop", aliases: ["inferno cop 2012"], pop: 38, note: "Jack Knife Edge Town flash-style cult hit" },
-                            { name: "Star Wars: Visions (The Twins / The Elder)", aliases: ["star wars visions", "the twins", "the elder"], pop: 34, note: "Two iconic shorts in Volume 1" },
-                            { name: "When Supernatural Battles Became Commonplace", aliases: ["inou battle"], pop: 36, note: "Hatoko's legendary voice-acting rant" },
-                            { name: "Ninja Slayer From Animation", aliases: ["ninja slayer"], pop: 22, note: "Yeeart! Cyber-Saitama revenge" },
-                            { name: "Turning Girls", aliases: ["turning girls 2013"], pop: 5, note: "Trigger's 2013 web comedy about turning 30" }
-                        ]
-                    },
-                    {
-                        id: "d2-cook",
-                        sector: "GOURMET KITCHEN",
-                        prompt: "Name a Cooking, Food, or Restaurant anime",
-                        hint: "Anime centered around chefs, cafes, izakayas, or monster cuisine.",
-                        answers: [
-                            { name: "Food Wars!: Shokugeki no Soma", aliases: ["food wars", "shokugeki no soma"], pop: 98, note: "Totsuki Culinary Academy" },
-                            { name: "Delicious in Dungeon", aliases: ["dungeon meshi"], pop: 94, note: "Cooking monsters in the dungeon" },
-                            { name: "Restaurant to Another World", aliases: ["isekai shokudou"], pop: 72, note: "Western Restaurant Nekoya doors" },
-                            { name: "Campfire Cooking in Another World with My Absurd Skill", aliases: ["tondemo skill", "campfire cooking"], pop: 74, note: "Mukohda & Fel's online grocery" },
-                            { name: "Sweetness & Lightning", aliases: ["amaama to inazuma"], pop: 52, note: "Single dad & daughter cooking together" },
-                            { name: "Isekai Izakaya: Japanese Food From Another World", aliases: ["isekai izakaya nobu", "nobu"], pop: 44, note: "Cold lager & oden in Aitheria" },
-                            { name: "Today's Menu for the Emiya Family", aliases: ["emiya san chi no kyou no gohan"], pop: 56, note: "Wholesome Fate cooking spin-off" },
-                            { name: "Yakitate!! Japan", aliases: ["yakitate japan"], pop: 36, note: "Kazuma Azuma's Solar Hands bread" },
-                            { name: "Laid-Back Camp", aliases: ["yuru camp"], pop: 76, note: "Mt. Fuji hot pot & curry noodles" },
-                            { name: "Bartender", aliases: ["bartender glass of god"], pop: 34, note: "Ryu Sasakura's Eden Hall cocktails" },
-                            { name: "Silver Spoon", aliases: ["gin no saji"], pop: 48, note: "Hiromu Arakawa agricultural high school" },
-                            { name: "Toriko", aliases: ["toriko 2011"], pop: 50, note: "Gourmet Hunter full-course menu" },
-                            { name: "Kakushigoto / Rokuhoudou Yotsuiro Biyori", aliases: ["rokuhoudou"], pop: 18, note: "Traditional Kyoto tea house" },
-                            { name: "Ristorante Paradiso", aliases: ["casetta dell orso"], pop: 14, note: "Rome restaurant staffed by bespectacled gentlemen" },
-                            { name: "Koufuku Graffiti", aliases: ["gourmet girl graffiti"], pop: 22, note: "Shaft food-sharing warmth" },
-                            { name: "Fighting Foodons", aliases: ["kakutou ryouri densetsu bistro recipe"], pop: 12, note: "Monster battles created from cooked dishes" },
-                            { name: "Cooking Master Boy", aliases: ["chuuka ichiban"], pop: 16, note: "Liu Mao Xing's legendary Chinese cuisine" },
-                            { name: "Oishinbo", aliases: ["the gourmet"], pop: 6, note: "136-episode classic culinary journalism anime" }
-                        ]
-                    }
-                ]
-            },
-
-            // PAST DAY 5: Daily #1 (2026-11-28)
-            "2026-11-28": {
-                title: "Name a member of the Akatsuki (Naruto)",
-                stages: [
-                    {
-                        id: "d1-akatsuki",
-                        sector: "CRIMSON CLOUDS",
-                        defaultAnime: "Naruto Shippuden",
-                        prompt: "Name a member of the Akatsuki (Naruto)",
-                        hint: "Any official member of the red-cloud organization.",
-                        answers: [
-                            { name: "Itachi Uchiha", anime: "Naruto Shippuden", aliases: ["itachi"], pop: 99, note: "Partnered with Kisame" },
-                            { name: "Pain", anime: "Naruto Shippuden", aliases: ["nagato", "yahiko"], pop: 95, note: "Leader of the Akatsuki" },
-                            { name: "Obito Uchiha", anime: "Naruto Shippuden", aliases: ["tobi", "obito", "madara"], pop: 94, note: "Masked mastermind Tobi" },
-                            { name: "Deidara", anime: "Naruto Shippuden", aliases: ["art is an explosion"], pop: 88, note: "Explosive clay artist" },
-                            { name: "Kisame Hoshigaki", anime: "Naruto Shippuden", aliases: ["kisame"], pop: 86, note: "Tailless Tailed Beast" },
-                            { name: "Konan", anime: "Naruto Shippuden", aliases: ["angel"], pop: 82, note: "Origami paper angel of Amegakure" },
-                            { name: "Sasori", anime: "Naruto Shippuden", aliases: ["sasori of the red sand"], pop: 80, note: "Puppet master of Sunagakure" },
-                            { name: "Hidan", anime: "Naruto Shippuden", aliases: ["jashin"], pop: 78, note: "Immortal Jashin worshipper" },
-                            { name: "Kakuzu", anime: "Naruto Shippuden", aliases: ["five hearts"], pop: 74, note: "Bounty hunter treasurer" },
-                            { name: "Zetsu", anime: "Naruto Shippuden", aliases: ["black zetsu", "white zetsu"], pop: 70, note: "Aloe vera spy" },
-                            { name: "Orochimaru", anime: "Naruto Shippuden", aliases: ["snake sannin"], pop: 66, note: "Former partner of Sasori" },
-                            { name: "Juzo Biwa", anime: "Naruto Shippuden", aliases: ["juzo"], pop: 14, note: "Itachi's original Seven Swordsmen partner" },
-                            { name: "Kyusuke", anime: "Naruto Shippuden", aliases: ["kyusuke akatsuki"], pop: 5, note: "Original Yahiko-era Akatsuki member" }
-                        ]
-                    },
-                    {
-                        id: "d1-shonenjump",
-                        sector: "JUMP ARCHIVE",
-                        prompt: "Name an anime adapted from Weekly Shonen Jump",
-                        hint: "Series serialized in Shueisha's Weekly Shonen Jump.",
-                        answers: [
-                            { name: "Dragon Ball Z", aliases: ["dragon ball", "dbz"], pop: 99, note: "Akira Toriyama's global icon" },
-                            { name: "One Piece", aliases: ["op"], pop: 99, note: "Eiichiro Oda's pirate epic" },
-                            { name: "Naruto", aliases: ["naruto shippuden"], pop: 98, note: "Masashi Kishimoto's ninja saga" },
-                            { name: "Bleach", aliases: ["bleach tybw"], pop: 94, note: "Tite Kubo's Soul Reapers" },
-                            { name: "Jujutsu Kaisen", aliases: ["jjk"], pop: 97, note: "Gege Akutami's sorcerers" },
-                            { name: "Demon Slayer", aliases: ["kimetsu no yaiba"], pop: 96, note: "Koyoharu Gotouge's Hashira" },
-                            { name: "My Hero Academia", aliases: ["boku no hero academia", "mha"], pop: 95, note: "Kohei Horikoshi's U.A. High" },
-                            { name: "Hunter x Hunter", aliases: ["hxh"], pop: 92, note: "Yoshihiro Togashi's Nen world" },
-                            { name: "Death Note", aliases: ["light yagami"], pop: 93, note: "Tsugumi Ohba & Takeshi Obata" },
-                            { name: "Chainsaw Man", aliases: ["csm"], pop: 91, note: "Tatsuki Fujimoto's Part 1" },
-                            { name: "Haikyuu!!", aliases: ["haikyu"], pop: 88, note: "Haruichi Furudate's volleyball" },
-                            { name: "JoJo's Bizarre Adventure", aliases: ["jojo"], pop: 89, note: "Parts 1–6 ran in WSJ" },
-                            { name: "Gintama", aliases: ["gin tama"], pop: 76, note: "Hideaki Sorachi's sci-fi Edo" },
-                            { name: "Black Clover", aliases: ["asta"], pop: 82, note: "Yuki Tabata's Clover Kingdom" },
-                            { name: "Dr. Stone", aliases: ["dr stone"], pop: 78, note: "Senku Ishigami's Kingdom of Science" },
-                            { name: "The Promised Neverland", aliases: ["tpn"], pop: 74, note: "Grace Field House escape" },
-                            { name: "Yu Yu Hakusho", aliases: ["yyh"], pop: 72, note: "Yusuke Urameshi Spirit Detective" },
-                            { name: "Slam Dunk", aliases: ["takehiko inoue"], pop: 68, note: "1990s basketball phenomenon" },
-                            { name: "Fist of the North Star", aliases: ["hokuto no ken"], pop: 58, note: "Kenshiro post-apocalyptic martial arts" },
-                            { name: "Assassination Classroom", aliases: ["ansatsu kyoushitsu"], pop: 80, note: "Koro-sensei's Class 3-E" },
-                            { name: "Mashle: Magic and Muscles", aliases: ["mashle"], pop: 70, note: "Cream puff muscle wizard" },
-                            { name: "Undead Unluck", aliases: ["andy and fuuko"], pop: 42, note: "Negator abilities" },
-                            { name: "Bakuman", aliases: ["bakuman 2010"], pop: 44, note: "Manga creators Ashirogi Muto" },
-                            { name: "Medaka Box", aliases: ["nisio isin"], pop: 24, note: "Hakoniwa Academy student council" },
-                            { name: "Bobobo-bo Bo-bobo", aliases: ["bobobo"], pop: 26, note: "Fist of the Nose Hair surrealism" },
-                            { name: "Psyren", aliases: ["ageha yoshina"], pop: 10, note: "Telephone card future survival" },
-                            { name: "Nura: Rise of the Yokai Clan", aliases: ["nurarihyon no mago"], pop: 18, note: "Rikuo Nura quarter-yokai" },
-                            { name: "Neuro: Supernatural Detective", aliases: ["majin tantei nougami neuro"], pop: 7, note: "Yusei Matsui's mystery-eating demon" }
-                        ]
-                    },
-                    {
-                        id: "d1-satoshikon",
-                        sector: "DREAMSCAPE CINEMA",
-                        prompt: "Name a film or series directed by Satoshi Kon",
-                        hint: "The legendary director of psychological anime cinema.",
-                        answers: [
-                            { name: "Perfect Blue", aliases: ["perfect blue 1997"], pop: 94, note: "1997 pop idol psychological thriller" },
-                            { name: "Paprika", aliases: ["paprika 2006"], pop: 92, note: "2006 DC Mini dream detective film" },
-                            { name: "Tokyo Godfathers", aliases: ["tokyo godfathers 2003"], pop: 76, note: "2003 Christmas Eve found-family classic" },
-                            { name: "Millennium Actress", aliases: ["sennen joyuu"], pop: 68, note: "2001 Chiyoko Fujiwara cinema life story" },
-                            { name: "Paranoia Agent", aliases: ["mousou dairinin"], pop: 72, note: "2004 13-episode TV mystery series" },
-                            { name: "Memories (Magnetic Rose)", aliases: ["magnetic rose", "memories 1995"], pop: 32, note: "1995 space opera anthology segment" },
-                            { name: "Ohayo (Good Morning)", aliases: ["ohayo", "ani kuri 15"], pop: 6, note: "2007 1-minute Ani*Kuri15 waking-up short" }
-                        ]
-                    },
-                    {
-                        id: "d1-dragonball",
-                        sector: "CAPSULE CORP",
-                        defaultAnime: "Dragon Ball",
-                        prompt: "Name a Saiyan or Half-Saiyan from Dragon Ball",
-                        hint: "Pure-blooded Saiyans or Earth-born Saiyan hybrids.",
-                        answers: [
-                            { name: "Goku", anime: "Dragon Ball", aliases: ["son goku", "kakarot"], pop: 99, note: "Earth's greatest defender" },
-                            { name: "Vegeta", anime: "Dragon Ball", aliases: ["prince vegeta"], pop: 98, note: "Prince of All Saiyans" },
-                            { name: "Gohan", anime: "Dragon Ball Z", aliases: ["son gohan", "great saiyaman"], pop: 94, note: "Unlocked Beast & Super Saiyan 2" },
-                            { name: "Trunks", anime: "Dragon Ball Z", aliases: ["future trunks", "kid trunks"], pop: 90, note: "Vegeta & Bulma's son" },
-                            { name: "Broly", anime: "Dragon Ball Super", aliases: ["legendary super saiyan"], pop: 88, note: "Wrathful powerhouse" },
-                            { name: "Goten", anime: "Dragon Ball Z", aliases: ["son goten"], pop: 80, note: "Youngest Super Saiyan" },
-                            { name: "Bardock", anime: "Dragon Ball Z", aliases: ["goku father"], pop: 72, note: "Low-class warrior who defied Frieza" },
-                            { name: "Raditz", anime: "Dragon Ball Z", aliases: ["goku brother"], pop: 68, note: "Arrived on Earth in Episode 1 of DBZ" },
-                            { name: "Nappa", anime: "Dragon Ball Z", aliases: ["vegeta partner"], pop: 66, note: "Saiyan elite general" },
-                            { name: "Pan", anime: "Dragon Ball Super", aliases: ["pan dragon ball"], pop: 58, note: "Gohan & Videl's daughter" },
-                            { name: "Caulifla", anime: "Dragon Ball Super", aliases: ["universe 6 saiyan"], pop: 54, note: "Universe 6 prodigy" },
-                            { name: "Kale", anime: "Dragon Ball Super", aliases: ["kale universe 6"], pop: 50, note: "Berserker Saiyan of Universe 6" },
-                            { name: "Cabba", anime: "Dragon Ball Super", aliases: ["kyabe"], pop: 46, note: "Vegeta's Universe 6 pupil" },
-                            { name: "Bulla", anime: "Dragon Ball Super", aliases: ["bra"], pop: 28, note: "Vegeta & Bulma's daughter" },
-                            { name: "Tarble", anime: "Dragon Ball", aliases: ["vegeta brother"], pop: 18, note: "Vegeta's exiled younger brother" },
-                            { name: "Gine", anime: "Dragon Ball Super: Broly", aliases: ["goku mother"], pop: 22, note: "Goku's gentle-hearted mother" },
-                            { name: "Turles", anime: "Dragon Ball Z: The Tree of Might", aliases: ["tullece"], pop: 32, note: "Tree of Might space pirate" },
-                            { name: "Paragus", anime: "Dragon Ball Super: Broly", aliases: ["broly father"], pop: 24, note: "Broly's vengeful father" },
-                            { name: "Shallot", anime: "Dragon Ball Legends", aliases: ["ancient saiyan"], pop: 14, note: "Ancient twin Saiyan" },
-                            { name: "Onio", anime: "Neko Majin Z", aliases: ["onion saiyan"], pop: 5, note: "Toriyama's parody Saiyan in Neko Majin Z" }
-                        ]
-                    },
-                    {
-                        id: "d1-greenhair",
-                        sector: "CHARACTER ARCHETYPE",
-                        prompt: "Name an iconic green-haired anime character",
-                        hint: "First name, last name, or full name works.",
-                        answers: [
-                            { name: "Roronoa Zoro", anime: "One Piece", aliases: ["zoro", "marimo"], pop: 99, note: "Moss-head swordsman" },
-                            { name: "Izuku Midoriya", anime: "My Hero Academia", aliases: ["deku", "midoriya"], pop: 97, note: "One For All successor" },
-                            { name: "Gon Freecss", anime: "Hunter x Hunter", aliases: ["gon"], pop: 92, note: "Whale Island Hunter" },
-                            { name: "Tatsumaki", anime: "One Punch Man", aliases: ["terrible tornado"], pop: 86, note: "S-Class Rank 2 Esper" },
-                            { name: "C.C.", anime: "Code Geass", aliases: ["cc", "c2"], pop: 80, note: "Immortal pizza-loving witch" },
-                            { name: "Broly", anime: "Dragon Ball Super", aliases: ["broly"], pop: 84, note: "Legendary Super Saiyan" },
-                            { name: "Spike Spiegel", anime: "Cowboy Bebop", aliases: ["spike"], pop: 82, note: "Dark green fluffy hair bounty hunter" },
-                            { name: "Sanemi Shinazugawa", anime: "Demon Slayer", aliases: ["sanemi"], pop: 74, note: "Scarred Wind Hashira" },
-                            { name: "Mitsuri Kanroji", anime: "Demon Slayer", aliases: ["mitsuri"], pop: 78, note: "Pink-to-green tipped Love Hashira" },
-                            { name: "Senku Ishigami", anime: "Dr. Stone", aliases: ["senku"], pop: 85, note: "Leek-haired genius scientist" },
-                            { name: "Ubel", anime: "Frieren: Beyond Journey's End", aliases: ["übel"], pop: 56, note: "Reelseiden cutting mage" },
-                            { name: "Enkidu", anime: "Fate/strange Fake", aliases: ["chains of heaven"], pop: 32, note: "Gilgamesh's only friend" },
-                            { name: "Shion Sonozaki", anime: "Higurashi: When They Cry", aliases: ["shion", "mion", "mion sonozaki"], pop: 36, note: "Hinamizawa twin sisters" },
-                            { name: "Lum", anime: "Urusei Yatsura", aliases: ["lum invader"], pop: 44, note: "Original 1981 oni alien heroine" },
-                            { name: "Lubbock", anime: "Akame ga Kill!", aliases: ["cross tail"], pop: 34, note: "Night Raid wire-user" },
-                            { name: "Maomao", anime: "The Apothecary Diaries", aliases: ["mao mao"], pop: 76, note: "Poison-testing apothecary" },
-                            { name: "Zatch Bell", anime: "Zatch Bell!", aliases: ["gash bell", "zatch"], pop: 28, note: "Lightning Mamodo kid" },
-                            { name: "Haku", anime: "Spirited Away", aliases: ["kohaku river"], pop: 62, note: "Spirit of the Kohaku River" },
-                            { name: "Phosphophyllite", anime: "Land of the Lustrous", aliases: ["phos"], pop: 24, note: "Mint-green 3.5 hardness gem" },
-                            { name: "Gumi", anime: "Vocaloid", aliases: ["megpoid"], pop: 26, note: "Iconic carrot-loving Vocaloid" },
-                            { name: "Balsa Yonsa", anime: "Moribito: Guardian of the Spirit", aliases: ["balsa"], pop: 7, note: "Spear-wielding bodyguard (dark green/blue)" }
-                        ]
-                    }
-                ]
             }
         };
 
-        // Sorted descending dates (Today first, then past 5 days)
-        let ORDERED_ARCHIVE_DATES = Object.keys(DAILY_ANIMILLION_SETS).sort((a, b) => b.localeCompare(a));
+        // Sorted descending dates
+        let ORDERED_ARCHIVE_DATES = Object.keys(DAILY_ANIMEILLION_SETS).sort((a, b) => b.localeCompare(a));
         let TODAY_DATE_KEY = ORDERED_ARCHIVE_DATES[0]; // "2026-12-03"
 
         function refreshDatasetIndices(newDataset) {
             if (!newDataset || typeof newDataset !== 'object' || Object.keys(newDataset).length === 0) return;
-            DAILY_ANIMILLION_SETS = newDataset;
-            ORDERED_ARCHIVE_DATES = Object.keys(DAILY_ANIMILLION_SETS).sort((a, b) => b.localeCompare(a));
+            DAILY_ANIMEILLION_SETS = newDataset;
+            ORDERED_ARCHIVE_DATES = Object.keys(DAILY_ANIMEILLION_SETS).sort((a, b) => b.localeCompare(a));
             TODAY_DATE_KEY = ORDERED_ARCHIVE_DATES[0];
             activeDateKey = TODAY_DATE_KEY;
         }
 
         async function loadExternalDailySets() {
             try {
-                const response = await fetch('./dailyanimillion.json', { cache: 'no-cache' });
+                const response = await fetch('./dailyanimeillion.json', { cache: 'no-cache' });
                 if (!response.ok) return;
                 const externalData = await response.json();
                 refreshDatasetIndices(externalData);
@@ -1666,14 +955,14 @@
                     renderArchiveGrid();
                 }
             } catch (err) {
-                // Gracefully falls back to embedded DAILY_ANIMILLION_SETS (e.g. when opened via file://)
+                // Gracefully falls back to embedded DAILY_ANIMEILLION_SETS (e.g. when opened via file://)
             }
         }
 
         /**
          * DAILY SEED & LOCALSTORAGE PERSISTENCE
          */
-        const STORAGE_KEY = 'animillion_fuji_archive_v1';
+        const STORAGE_KEY = 'animeillion_fuji_archive_v1';
 
         function getFormattedDateDisplay(dateKey = TODAY_DATE_KEY) {
             const [y, m, d] = dateKey.split('-').map(Number);
@@ -1738,7 +1027,7 @@
                 document.getElementById('play-btn-subtitle').textContent = `Peak: ${todayRecord.elevation.toLocaleString()}m • Tap to inspect & share report`;
             } else {
                 document.getElementById('play-btn-title').textContent = `PLAY`;
-                document.getElementById('play-btn-subtitle').textContent = `Ascend Daily Mt. Fuji #${dailyNum} (${dateLabel})`;
+                document.getElementById('play-btn-subtitle').textContent = `Daily Ascent #${dailyNum} - (${dateLabel})`;
             }
 
             if (saved.streak > 0 || saved.bestElevation > 0) {
@@ -1758,7 +1047,7 @@
         }
 
         function playDailyByDate(dateKey) {
-            const set = DAILY_ANIMILLION_SETS[dateKey];
+            const set = DAILY_ANIMEILLION_SETS[dateKey];
             if (!set) return;
             activeDateKey = dateKey;
             startGame('daily', set.stages);
@@ -1780,7 +1069,7 @@
         }
 
         /**
-         * ARCHIVE SCREEN RENDERER (TODAY + PAST 5 DAYS)
+         * ARCHIVE SCREEN RENDERER
          */
         function openArchiveScreen() {
             stopStageTimer();
@@ -1794,7 +1083,7 @@
             const saved = loadSavedData();
 
             grid.innerHTML = ORDERED_ARCHIVE_DATES.map((dateKey, idx) => {
-                const set = DAILY_ANIMILLION_SETS[dateKey];
+                const set = DAILY_ANIMEILLION_SETS[dateKey];
                 const dailyNum = getDailyNumber(dateKey);
                 const dateLabel = getFormattedDateDisplay(dateKey);
                 const isToday = dateKey === TODAY_DATE_KEY;
@@ -1815,7 +1104,7 @@
                             </div>
 
                             <div class="text-[10px] font-mono uppercase tracking-wider text-sky-400/80 mt-2.5">STAGE 1 OPENING PROMPT</div>
-                            <h3 class="font-display font-bold text-base sm:text-lg text-white mt-0.5 leading-snug">${firstPromptTitle}.</h3>
+                            <h3 class="font-display font-bold text-base sm:text-lg text-white mt-0.5 leading-snug">${firstPromptTitle}</h3>
                         </div>
 
                         <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between gap-2">
@@ -1867,7 +1156,7 @@
         // Build deduplicated pool across all archive days for Free Climb mode
         function getAllUniqueStagesPool() {
             const map = new Map();
-            Object.values(DAILY_ANIMILLION_SETS).forEach(set => {
+            Object.values(DAILY_ANIMEILLION_SETS).forEach(set => {
                 set.stages.forEach(stage => {
                     if (!map.has(stage.id)) {
                         map.set(stage.id, stage);
@@ -1881,61 +1170,20 @@
          * GEMINI LLM BACKEND JUDGE (Covers valid answers outside the local database)
          */
         async function verifyWithGeminiAI(userInput, category) {
-            const apiKey = "";
-            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+            const backendUrl = "https://animeillion.vercel.app/api/verify";
 
-            const promptText = `You are the anime trivia judge for "Animillion: Mt. Fuji Ascent".
-Determine if the player's answer is a factually valid match for the prompt and hint below.
-
-Rules:
-1. Be generous with spelling, single-word character mononyms, English/Romaji titles, or acronyms (e.g. "Isla" -> valid white/silver-haired character from Plastic Memories; "Kare Kano" or "His and Her Circumstances" -> valid 1990s anime).
-2. Be STRICT on factual accuracy (e.g. if the prompt asks for a 1990s anime, it must have premiered between 1990 and 1999; if Studio Ghibli, it must be produced by Studio Ghibli).
-3. Estimate mainstream anime fanbase popularity from 1 to 99 (95+ = mega-mainstream; 40-70 = well-known classic/seasonal; 15-39 = solid anime fan knowledge; 3-14 = obscure deep cut).
-4. Respond ONLY with a valid JSON object using this exact structure (no markdown fences):
-{"isValid": true, "canonicalName": "Official Title or Name", "animeTitle": "Source Anime Name", "popularity": 18, "triviaNote": "Short 1-line trivia note", "rejectionReason": "Reason if invalid"}
-
-Prompt: "${category.prompt}"
-Hint/Rules: "${category.hint}"
-Player's Answer: "${userInput}"`;
-
-            const payload = {
-                contents: [{ parts: [{ text: promptText }] }],
-                generationConfig: {
-                    responseMimeType: "application/json"
-                }
-            };
-
-            const delays = [800, 1600];
-            let lastError = "";
-            for (let attempt = 0; attempt <= delays.length; attempt++) {
-                try {
-                    const response = await fetch(apiUrl, {
-                        method: 'POST',
-                        headers: { 'Content-Type': 'application/json' },
-                        body: JSON.stringify(payload)
-                    });
-                    if (!response.ok) {
-                        lastError = `HTTP ${response.status}`;
-                        throw new Error(lastError);
-                    }
-                    const data = await response.json();
-                    const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-                    if (!rawText) {
-                        lastError = "Empty AI response";
-                        throw new Error(lastError);
-                    }
-                    const cleanedJson = rawText.replace(/^```json\s*/i, '').replace(/```\s*$/i, '').trim();
-                    return JSON.parse(cleanedJson);
-                } catch (err) {
-                    lastError = err.message || "Network error";
-                    if (attempt === delays.length) {
-                        return { _error: lastError };
-                    }
-                    await new Promise(res => setTimeout(res, delays[attempt]));
-                }
+            try {
+                const response = await fetch(backendUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ userInput, category })
+                });
+                return await response.json();
+            } catch (err) {
+                return { _error: err.message || "Network error" };
             }
-            return { _error: lastError };
         }
+
 
         function setSubmitLoadingState(loading) {
             isVerifyingAI = loading;
@@ -1992,30 +1240,46 @@ Player's Answer: "${userInput}"`;
             const cleanInput = normalizeText(userInput);
             if (!cleanInput || cleanInput.length < 2) return null;
 
-            let bestMatch = null;
-            let bestDistance = Infinity;
+            let closeMatches = [];
 
             for (const entry of category.answers) {
                 const candidates = [entry.name, ...(entry.aliases || [])];
+                let entryBestDist = Infinity;
+
                 for (const rawCandidate of candidates) {
                     const cleanCand = normalizeText(rawCandidate);
                     if (!cleanCand) continue;
 
+                    // 1. Exact match -> accept immediately
                     if (cleanInput === cleanCand) {
-                        return entry;
+                        return { exact: entry, suggestions: [] };
                     }
 
+                    // 2. Fuzzy match -> collect close typos
                     const maxTypos = cleanCand.length >= 9 ? 2 : (cleanCand.length >= 5 ? 1 : 0);
                     if (maxTypos > 0) {
                         const dist = levenshtein(cleanInput, cleanCand);
-                        if (dist <= maxTypos && dist < bestDistance) {
-                            bestDistance = dist;
-                            bestMatch = entry;
+                        if (dist <= maxTypos && dist < entryBestDist) {
+                            entryBestDist = dist;
                         }
                     }
                 }
+
+                if (entryBestDist < Infinity) {
+                    closeMatches.push({ entry, dist: entryBestDist });
+                }
             }
-            return bestMatch;
+
+            if (closeMatches.length > 0) {
+                // Sort by closest spelling first, then by popularity
+                closeMatches.sort((a, b) => a.dist - b.dist || b.entry.pop - a.entry.pop);
+                return {
+                    exact: null,
+                    suggestions: closeMatches.slice(0, 3).map(m => m.entry)
+                };
+            }
+
+            return null;
         }
 
         /**
@@ -2027,50 +1291,59 @@ Player's Answer: "${userInput}"`;
             const elevationGained = Math.min(1000, Math.round(100 + rarityCurve * 900));
             const pointsGained = Math.round(elevationGained * (1 + rarityFactor / 100));
 
-            if (popularity >= 70) {
+            if (popularity >= 90) {
                 return {
-                    tier: "BASE CAMP TRAIL",
+                    tier: "BASE CAMP",
                     badgeClass: "bg-slate-500/20 text-slate-300 border border-slate-400/30",
-                    glowClass: "glow-common",
+                    glowClass: "glow-basecamp",
                     elevation: elevationGained,
                     points: pointsGained,
                     sound: "common"
                 };
+            } else if (popularity >= 70) {
+                return {
+                    tier: "TOO CLEVER FOR FUJI?",
+                    badgeClass: "bg-emerald-500/20 text-emerald-300 border border-emerald-400/30",
+                    glowClass: "glow-clever",
+                    elevation: elevationGained,
+                    points: pointsGained,
+                    sound: "common"
+                };    
             } else if (popularity >= 40) {
                 return {
-                    tier: "5TH STATION ASCENT",
-                    badgeClass: "bg-emerald-500/20 text-emerald-300 border border-emerald-400/30",
-                    glowClass: "glow-uncommon",
+                    tier: "SOLID PULL",
+                    badgeClass: "bg-sky-500/20 text-sky-300 border border-sky-400/40",
+                    glowClass: "glow-solid",
                     elevation: elevationGained,
                     points: pointsGained,
                     sound: "common"
                 };
             } else if (popularity >= 20) {
                 return {
-                    tier: "7TH STATION RARE",
-                    badgeClass: "bg-sky-500/20 text-sky-300 border border-sky-400/40",
-                    glowClass: "glow-rare",
+                    tier: "HOLY NICHE",
+                    badgeClass: "bg-pink-500/20 text-pink-300 border border-pink-400/40",
+                    glowClass: "glow-niche",
                     elevation: elevationGained,
                     points: pointsGained,
                     sound: "rare"
                 };
-            } else if (popularity >= 8) {
+            } else if (popularity >= 2) {
                 return {
-                    tier: "8TH STATION EPIC",
-                    badgeClass: "bg-pink-500/20 text-pink-300 border border-pink-400/40",
-                    glowClass: "glow-epic",
+                    tier: "ELITE BALL KNOWLEDGE",
+                    badgeClass: "bg-purple-500/20 text-purple-300 border border-purple-400/40",
+                    glowClass: "glow-elite",
                     elevation: elevationGained,
                     points: pointsGained,
                     sound: "rare"
                 };
             } else {
                 return {
-                    tier: "ANIMILLION SUMMIT PUSH!",
+                    tier: "ONE IN AN ANIMEILLION",
                     badgeClass: "bg-amber-400/25 text-amber-300 border border-amber-400/60",
-                    glowClass: "glow-animillion",
+                    glowClass: "glow-animeillion",
                     elevation: elevationGained,
                     points: pointsGained,
-                    sound: "animillion"
+                    sound: "animeillion"
                 };
             }
         }
@@ -2222,7 +1495,7 @@ Player's Answer: "${userInput}"`;
             playSound('error');
 
             const cat = categoryDeck[roundIndex];
-            const animillionEntry = getAnimillionEntryForCategory(cat);
+            const animeillionEntry = getAnimeillionEntryForCategory(cat);
             roundSolved = true;
             ascentHistory.push({
                 prompt: cat.prompt,
@@ -2230,8 +1503,8 @@ Player's Answer: "${userInput}"`;
                 pop: 100,
                 elevation: 0,
                 tier: "TIME OUT",
-                animillionName: animillionEntry ? animillionEntry.name : "N/A",
-                animillionPop: animillionEntry ? animillionEntry.pop : 1,
+                animeillionName: animeillionEntry ? animeillionEntry.name : "N/A",
+                animeillionPop: animeillionEntry ? animeillionEntry.pop : 1,
                 status: 'fail'
             });
 
@@ -2263,7 +1536,7 @@ Player's Answer: "${userInput}"`;
             setTimeout(() => inputEl.focus(), 80);
         }
 
-        function getAnimillionEntryForCategory(cat) {
+        function getAnimeillionEntryForCategory(cat) {
             const sorted = [...cat.answers].sort((a, b) => a.pop - b.pop);
             return sorted[0];
         }
@@ -2272,7 +1545,7 @@ Player's Answer: "${userInput}"`;
             stopStageTimer();
             roundSolved = true;
             const result = calculateTierAndElevation(match.pop);
-            const animillionEntry = getAnimillionEntryForCategory(cat);
+            const animeillionEntry = getAnimeillionEntryForCategory(cat);
             playSound(result.sound);
 
             totalElevation += result.elevation;
@@ -2284,8 +1557,8 @@ Player's Answer: "${userInput}"`;
                 pop: match.pop,
                 elevation: result.elevation,
                 tier: result.tier,
-                animillionName: animillionEntry ? animillionEntry.name : "N/A",
-                animillionPop: animillionEntry ? animillionEntry.pop : 1,
+                animeillionName: animeillionEntry ? animeillionEntry.name : "N/A",
+                animeillionPop: animeillionEntry ? animeillionEntry.pop : 1,
                 status: 'success'
             });
 
@@ -2298,25 +1571,46 @@ Player's Answer: "${userInput}"`;
             }
         }
 
+        let isConfirmingTypo = false;
+
         async function handleGuessSubmit(e) {
             e.preventDefault();
-            if (roundSolved || isVerifyingAI) return;
+            if (roundSolved || isVerifyingAI || isConfirmingTypo) return;
 
             const inputEl = document.getElementById('guess-input');
             const rawVal = inputEl.value.trim();
             if (!rawVal) return;
 
             const cat = categoryDeck[roundIndex];
-            const localMatch = findMatchingAnswer(rawVal, cat);
+            const matchResult = findMatchingAnswer(rawVal, cat);
 
-            if (localMatch) {
-                applySuccessfulMatch(localMatch, cat, false);
+            // 1. Exact Match in Local DB -> Lock in immediately
+            if (matchResult && matchResult.exact) {
+                hideDidYouMean();
+                applySuccessfulMatch(matchResult.exact, cat, false);
                 return;
             }
 
-            // Fallback: Gemini LLM Backend Judge for answers not in the local database
+            // 2. Fuzzy Match (Typo) in Local DB -> Show "Did you mean?" screen
+            if (matchResult && matchResult.suggestions.length > 0) {
+                showDidYouMean(matchResult.suggestions, rawVal, cat);
+                return;
+            }
+
+            // 3. No local match -> Proceed directly to Gemini AI Judge
+            await runGeminiJudgeFallback(rawVal, cat);
+        }
+
+        /**
+         * Extracted Gemini LLM Judge Fallback
+         * Can be called either when no local match exists OR when the user rejects local typo suggestions.
+         */
+        async function runGeminiJudgeFallback(rawVal, cat) {
+            const inputEl = document.getElementById('guess-input');
             const banner = document.getElementById('feedback-banner');
             const text = document.getElementById('feedback-text');
+
+            hideDidYouMean();
             banner.classList.remove('hidden');
             banner.className = "rounded-xl px-4 py-2.5 text-xs sm:text-sm font-medium flex items-center justify-between bg-indigo-500/15 border border-indigo-400/40 text-indigo-200";
             text.innerHTML = `<i class="fa-solid fa-wand-magic-sparkles fa-spin mr-1.5 text-indigo-400"></i> Not in local DB — consulting Gemini AI Judge for <strong>"${escapeHtml(rawVal)}"</strong>...`;
@@ -2328,7 +1622,7 @@ Player's Answer: "${userInput}"`;
             if (roundSolved) return;
 
             if (aiVerdict && aiVerdict.isValid) {
-                const clampedPop = Math.max(2, Math.min(98, Number(aiVerdict.popularity) || 25));
+                const clampedPop = Math.max(0.5, Math.min(98, Number(aiVerdict.popularity) || 25));
                 const aiMatch = {
                     name: aiVerdict.canonicalName || rawVal,
                     anime: aiVerdict.animeTitle || "",
@@ -2360,13 +1654,68 @@ Player's Answer: "${userInput}"`;
             }
         }
 
+        /**
+         * Displays the "Did you mean?" confirmation card with 3 options:
+         * 1. Click a suggested local entry to accept it.
+         * 2. Click "Ask AI Judge anyway" in case they typed a different real character with a similar name.
+         * 3. Click "Retype" to edit their input.
+         */
+        function showDidYouMean(suggestions, rawVal, cat) {
+            isConfirmingTypo = true;
+            playSound('ping');
+
+            document.getElementById('feedback-banner').classList.add('hidden');
+            const box = document.getElementById('did-you-mean-box');
+            const btnContainer = document.getElementById('did-you-mean-buttons');
+
+            btnContainer.innerHTML = suggestions.map((entry, idx) => `
+                <button type="button" id="dym-btn-${idx}"
+                    class="px-4 py-2 rounded-xl bg-sky-500/20 hover:bg-sky-400 hover:text-slate-950 border border-sky-400/50 text-white font-display font-bold text-sm transition flex items-center gap-2">
+                    <span>${escapeHtml(entry.name)}</span>
+                    ${entry.anime ? `<span class="text-[11px] font-mono opacity-75">(${escapeHtml(entry.anime)})</span>` : ''}
+                </button>
+            `).join('') + `
+                <button type="button" id="dym-btn-ai"
+                    class="px-3.5 py-2 rounded-xl bg-indigo-500/20 hover:bg-indigo-500/40 border border-indigo-400/40 text-indigo-200 font-mono text-xs transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    <span>No, judge "${escapeHtml(rawVal)}" with AI</span>
+                </button>
+            `;
+
+            suggestions.forEach((entry, idx) => {
+                document.getElementById(`dym-btn-${idx}`).onclick = () => {
+                    hideDidYouMean();
+                    applySuccessfulMatch(entry, cat, false);
+                };
+            });
+
+            document.getElementById('dym-btn-ai').onclick = () => {
+                runGeminiJudgeFallback(rawVal, cat);
+            };
+
+            box.classList.remove('hidden');
+        }
+
+        function dismissDidYouMean() {
+            hideDidYouMean();
+            const inputEl = document.getElementById('guess-input');
+            inputEl.focus();
+            inputEl.select();
+        }
+
+        function hideDidYouMean() {
+            isConfirmingTypo = false;
+            const box = document.getElementById('did-you-mean-box');
+            if (box) box.classList.add('hidden');
+        }
+
         function skipPrompt() {
             if (roundSolved || isVerifyingAI) return;
             stopStageTimer();
             playSound('error');
 
             const cat = categoryDeck[roundIndex];
-            const animillionEntry = getAnimillionEntryForCategory(cat);
+            const animeillionEntry = getAnimeillionEntryForCategory(cat);
             roundSolved = true;
             ascentHistory.push({
                 prompt: cat.prompt,
@@ -2374,8 +1723,8 @@ Player's Answer: "${userInput}"`;
                 pop: 100,
                 elevation: 0,
                 tier: "PASSED",
-                animillionName: animillionEntry ? animillionEntry.name : "N/A",
-                animillionPop: animillionEntry ? animillionEntry.pop : 1,
+                animeillionName: animeillionEntry ? animeillionEntry.name : "N/A",
+                animeillionPop: animeillionEntry ? animeillionEntry.pop : 1,
                 status: 'fail'
             });
 
@@ -2442,33 +1791,33 @@ Player's Answer: "${userInput}"`;
                 barEl.style.width = "0%";
             }
 
-            // Always reveal the #1 Animillion Answer after every round
+            // Always reveal the #1 Animeillion Answer after every round
             const cat = categoryDeck[roundIndex];
             const allSortedRarest = [...cat.answers].sort((a, b) => a.pop - b.pop);
-            const animillionEntry = allSortedRarest[0];
+            const animeillionEntry = allSortedRarest[0];
 
-            const animillionEl = document.getElementById('animillion-spotlight');
-            if (animillionEntry) {
-                const kInfo = calculateTierAndElevation(animillionEntry.pop);
-                const kAnime = animillionEntry.anime || cat.defaultAnime || "";
-                const userHitAnimillion = isSuccess && match && match.name === animillionEntry.name;
+            const animeillionEl = document.getElementById('animeillion-spotlight');
+            if (animeillionEntry) {
+                const kInfo = calculateTierAndElevation(animeillionEntry.pop);
+                const kAnime = animeillionEntry.anime || cat.defaultAnime || "";
+                const userHitAnimeillion = isSuccess && match && match.name === animeillionEntry.name;
 
-                animillionEl.innerHTML = `
+                animeillionEl.innerHTML = `
                     <div class="min-w-0 flex-1">
                         <div class="flex flex-wrap items-center gap-2">
                             <span class="px-2 py-0.5 rounded bg-amber-400 text-slate-950 font-mono font-extrabold text-[10px] uppercase tracking-wider">
-                                #1 ANIMILLION ANSWER
+                                #1 ANIMEILLION ANSWER
                             </span>
-                            ${userHitAnimillion ? `<span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 font-mono font-bold text-[10px] uppercase">YOU NAILED IT!</span>` : ''}
+                            ${userHitAnimeillion ? `<span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 font-mono font-bold text-[10px] uppercase">YOU NAILED IT!</span>` : ''}
                             ${kAnime ? `<span class="text-xs font-mono text-rose-300">${kAnime}</span>` : ''}
                         </div>
-                        <div class="font-display font-bold text-base sm:text-lg text-amber-200 mt-1">${animillionEntry.name}</div>
-                        <div class="text-xs text-slate-300 mt-0.5">${animillionEntry.note || ''}</div>
+                        <div class="font-display font-bold text-base sm:text-lg text-amber-200 mt-1">${animeillionEntry.name}</div>
+                        <div class="text-xs text-slate-300 mt-0.5">${animeillionEntry.note || ''}</div>
                     </div>
                     <div class="flex items-center gap-3 bg-slate-950/80 px-3.5 py-2 rounded-xl border border-amber-400/30 font-mono text-xs shrink-0">
                         <div class="text-right">
                             <div class="text-[10px] text-slate-400">RARITY</div>
-                            <div class="text-amber-300 font-extrabold text-sm">${animillionEntry.pop}% Pop</div>
+                            <div class="text-amber-300 font-extrabold text-sm">${animeillionEntry.pop}% Pop</div>
                         </div>
                         <div class="h-6 w-[1px] bg-slate-800"></div>
                         <div class="text-right">
@@ -2480,7 +1829,7 @@ Player's Answer: "${userInput}"`;
             }
 
             const otherDeepCuts = allSortedRarest
-                .filter(a => (!animillionEntry || a.name !== animillionEntry.name) && (!match || a.name !== match.name))
+                .filter(a => (!animeillionEntry || a.name !== animeillionEntry.name) && (!match || a.name !== match.name))
                 .slice(0, 3);
 
             const deepListEl = document.getElementById('deep-cuts-list');
@@ -2673,7 +2022,7 @@ Player's Answer: "${userInput}"`;
                 zoneLabel.className = "text-xs font-mono text-pink-300";
                 bg.style.background = "radial-gradient(circle at 50% 10%, #4c1d95 0%, #0b0820 70%, #020208 100%)";
             } else {
-                zoneLabel.textContent = "STATION: ANIMILLION SUMMIT (3,776m+)";
+                zoneLabel.textContent = "STATION: ANIMEILLION SUMMIT (3,776m+)";
                 zoneLabel.className = "text-xs font-mono text-amber-300 font-bold";
                 bg.style.background = "radial-gradient(circle at 50% 10%, #78350f 0%, #170d2e 65%, #030208 100%)";
             }
@@ -2729,7 +2078,7 @@ Player's Answer: "${userInput}"`;
             let rankDesc = "You took your first steps up Mt. Fuji. Next climb, dig into deeper anime cuts to reach the summit!";
 
             if (totalElevation >= 3776) {
-                rankTitle = "Animillion Summit Conqueror";
+                rankTitle = "Animeillion Summit Conqueror";
                 rankDesc = "Legendary! You reached the 3,776m peak of Mt. Fuji with encyclopedic deep-cut anime knowledge.";
             } else if (totalElevation >= 3100) {
                 rankTitle = "8th Station Connoisseur";
@@ -2764,7 +2113,7 @@ Player's Answer: "${userInput}"`;
                             <div class="text-[11px] font-mono text-slate-400 truncate">0${idx + 1}. ${item.prompt}</div>
                             <div class="font-semibold ${isOk ? 'text-white' : 'text-slate-400'} mt-0.5">
                                 Your Pick: ${item.answer}
-                                <span class="text-xs font-mono text-amber-300/90 ml-2">• Animillion: ${item.animillionName || item.krillionName} (${item.animillionPop ?? item.krillionPop}%)</span>
+                                <span class="text-xs font-mono text-amber-300/90 ml-2">• Animeillion: ${item.animeillionName || item.krillionName} (${item.animeillionPop ?? item.krillionPop}%)</span>
                             </div>
                         </div>
                         <div class="flex items-center gap-3 font-mono text-xs shrink-0">
@@ -2904,8 +2253,8 @@ Player's Answer: "${userInput}"`;
             const rarest = document.getElementById('summary-rarest').textContent;
             const emojiGrid = getAscentEmojiGrid(ascentHistory);
             const titleLine = currentMode === 'daily'
-                ? `🗻 ANIMILLION: MT. FUJI — DAILY #${getDailyNumber(activeDateKey)} (${getFormattedDateDisplay(activeDateKey)})`
-                : `🗻 ANIMILLION: MT. FUJI — FREE CLIMB`;
+                ? `🗻 ANIMEILLION: MT. FUJI — DAILY #${getDailyNumber(activeDateKey)} (${getFormattedDateDisplay(activeDateKey)})`
+                : `🗻 ANIMEILLION: MT. FUJI — FREE CLIMB`;
 
             const text = `${titleLine}\n${emojiGrid}\nPeak Elevation: ${totalElevation.toLocaleString()}m | Score: ${totalScore.toLocaleString()} pts\nStation Rank: ${rank}\nRarest Pick: ${rarest}`;
 
@@ -2963,7 +2312,7 @@ Player's Answer: "${userInput}"`;
                     synth.triggerAttackRelease(["C4", "E4", "G4"], "8n", now);
                 } else if (type === 'rare') {
                     synth.triggerAttackRelease(["D4", "F#4", "A4", "D5"], "8n", now);
-                } else if (type === 'animillion') {
+                } else if (type === 'animeillion') {
                     synth.triggerAttackRelease("C4", "16n", now);
                     synth.triggerAttackRelease("G4", "16n", now + 0.08);
                     synth.triggerAttackRelease("B4", "16n", now + 0.16);
