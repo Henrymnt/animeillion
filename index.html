@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Animeillion: Mt. Fuji Ascent</title>
+    <link rel="icon" type="image/png" href="/favicon.png">
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Inter & Space Grotesk & JetBrains Mono -->
@@ -295,6 +296,19 @@
                     <div class="text-[11px] text-amber-200 font-mono">1000m</div>
                 </div>
             </div>
+
+            <!-- Terms of Service, Privacy Policy, and Credits -->
+            <div class="text-center text-xs text-slate-500 mt-6 ">
+                <p>&copy; 2026 Henry Trinh.
+                    This project is licensed under the 
+            <a href="https://gnu.org" rel="license">GNU General Public License v3.0</a>.
+                </p>
+                <p class="mt-1">
+                    <a href="/terms.html" class="text-amber-400 hover:text-amber-300">Terms of Service</a> | 
+                    <a href="/privacy.html" class="text-amber-400 hover:text-amber-300">Privacy Policy</a> | 
+                    <a href="/credits.html" class="text-amber-400 hover:text-amber-300">Credits</a>
+                </p>
+            </div>
         </section>
 
         <!-- ==========================================
@@ -474,7 +488,7 @@
                             <span class="text-xs font-mono uppercase tracking-wider text-amber-300 flex items-center gap-1.5">
                                 <i class="fa-solid fa-crown"></i> The Animeillion & other possible answers
                             </span>
-                            <span class="text-[11px] text-slate-400">Some answers for this prompt</span>
+                            <span class="text-[11px] text-slate-400">Some rarer answers for this prompt</span>
                         </div>
 
                         <!-- Highlighted #1 Animeillion Answer -->
@@ -750,7 +764,23 @@
             {
                 id: "tourist-check",
                 html: `Casual Tourist Or <br/><span class="bg-gradient-to-r from-sky-300 via-rose-300 to-amber-300 bg-clip-text text-transparent">Summit Connoisseur?</span>`
-            }
+            },
+            {
+                id: "constipation",
+                html: `<br/><span class="bg-gradient-to-r from-sky-300 via-rose-300 to-amber-300 bg-clip-text text-transparent">Constipated?</span>`
+            },
+            {
+                id: "other-name",
+                html: `Really Should Have Named It<br/><span class="bg-gradient-to-r from-sky-300 via-rose-300 to-amber-300 bg-clip-text text-transparent">Animellion</span>`
+            },
+            {
+                id: "weeb-check",
+                html: `<br/><span class="bg-gradient-to-r from-sky-300 via-rose-300 to-amber-300 bg-clip-text text-transparent">Weebed out?</span>`
+            },
+            {
+                id: "hoe-check",
+                html: `<br/><span class="bg-gradient-to-r from-sky-300 via-rose-300 to-amber-300 bg-clip-text text-transparent">Hoeless?</span>`
+            },
         ];
 
         function randomizeMenuIntroHeadline() {
@@ -768,7 +798,6 @@
          * with an automatic fallback to this embedded dataset when run offline.
          */
         let DAILY_ANIMEILLION_SETS = {
-            // TODAY: Daily #6 (2026-12-03)
             "2026-12-03": {
                 title: "Name an iconic white or silver-haired anime character",
                 stages: [
@@ -934,7 +963,7 @@
 
         // Sorted descending dates
         let ORDERED_ARCHIVE_DATES = Object.keys(DAILY_ANIMEILLION_SETS).sort((a, b) => b.localeCompare(a));
-        let TODAY_DATE_KEY = ORDERED_ARCHIVE_DATES[0]; // "2026-12-03"
+        let TODAY_DATE_KEY = ORDERED_ARCHIVE_DATES[0];
 
         function refreshDatasetIndices(newDataset) {
             if (!newDataset || typeof newDataset !== 'object' || Object.keys(newDataset).length === 0) return;
@@ -944,12 +973,39 @@
             activeDateKey = TODAY_DATE_KEY;
         }
 
+        // async function loadExternalDailySets() {
+        //     try {
+        //         const response = await fetch('./dailyanimeillion.json', { cache: 'no-cache' });
+        //         if (!response.ok) return;
+        //         const externalData = await response.json();
+        //         refreshDatasetIndices(externalData);
+        //         refreshStartScreenDailyUI();
+        //         if (!document.getElementById('screen-archive').classList.contains('hidden')) {
+        //             renderArchiveGrid();
+        //         }
+        //     } catch (err) {
+        //         // Gracefully falls back to embedded DAILY_ANIMEILLION_SETS (e.g. when opened via file://)
+        //     }
+        // }
         async function loadExternalDailySets() {
             try {
                 const response = await fetch('./dailyanimeillion.json', { cache: 'no-cache' });
                 if (!response.ok) return;
                 const externalData = await response.json();
-                refreshDatasetIndices(externalData);
+
+                // Get today's local date in "YYYY-MM-DD" format
+                const now = new Date();
+                const year = now.getFullYear();
+                const month = String(now.getMonth() + 1).padStart(2, '0');
+                const day = String(now.getDate()).padStart(2, '0');
+                const todayStr = `${year}-${month}-${day}`;
+
+                // Filter out any date keys later than today
+                const filteredData = Object.fromEntries(
+                    Object.entries(externalData).filter(([dateKey]) => dateKey <= todayStr)
+                );
+
+                refreshDatasetIndices(filteredData);
                 refreshStartScreenDailyUI();
                 if (!document.getElementById('screen-archive').classList.contains('hidden')) {
                     renderArchiveGrid();
@@ -958,6 +1014,8 @@
                 // Gracefully falls back to embedded DAILY_ANIMEILLION_SETS (e.g. when opened via file://)
             }
         }
+
+
 
         /**
          * DAILY SEED & LOCALSTORAGE PERSISTENCE
