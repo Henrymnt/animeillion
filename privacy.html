@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | Animillion: Mt. Fuji Ascent</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #050814;
+            color: #f8fafc;
+        }
+        #alpine-bg {
+            background: radial-gradient(circle at 50% 10%, #172554 0%, #0a1026 55%, #040610 100%);
+        }
+        .glass-panel {
+            background: rgba(15, 23, 52, 0.72);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(147, 197, 253, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col relative selection:bg-sky-400 selection:text-slate-950">
+    <div id="alpine-bg" class="fixed inset-0 z-0"></div>
+
+    <!-- Header -->
+    <header class="relative z-10 w-full max-w-4xl mx-auto px-4 pt-6 pb-4 flex flex-wrap items-center justify-between gap-4">
+        <a href="index.html" class="flex items-center gap-3 group">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-sky-400 via-indigo-500 to-rose-500 flex items-center justify-center shadow-lg shadow-sky-500/20 group-hover:scale-105 transition-transform">
+                <i class="fa-solid fa-mountain text-white text-lg"></i>
+            </div>
+            <div>
+                <h1 class="font-display font-bold text-xl tracking-tight bg-gradient-to-r from-sky-200 via-white to-amber-200 bg-clip-text text-transparent">
+                    ANIMILLION
+                </h1>
+                <p class="text-[11px] font-mono uppercase tracking-widest text-sky-300/80">Mt. Fuji Ascent</p>
+            </div>
+        </a>
+
+        <nav class="flex items-center gap-3 text-xs font-mono">
+            <a href="index.html" class="glass-panel px-3.5 py-2 rounded-xl text-sky-200 hover:bg-sky-500/20 transition">
+                <i class="fa-solid fa-gamepad mr-1.5 text-amber-300"></i>Play Game
+            </a>
+            <a href="terms.html" class="glass-panel px-3.5 py-2 rounded-xl text-slate-300 hover:text-white hover:bg-slate-800/60 transition">
+                Terms &amp; Conditions
+            </a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="relative z-10 flex-1 w-full max-w-4xl mx-auto px-4 py-6">
+        <article class="glass-panel rounded-3xl p-6 sm:p-10 space-y-8">
+            <div class="border-b border-slate-800 pb-6">
+                <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 font-mono text-xs uppercase tracking-wider mb-3">
+                    DATA &amp; PRIVACY
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+                    Privacy Policy
+                </h2>
+                <p class="text-xs font-mono text-slate-400 mt-2">
+                    Last Updated: December 4, 2026
+                </p>
+            </div>
+
+            <section class="space-y-3 text-sm sm:text-base text-slate-300 leading-relaxed">
+                <h3 class="font-display text-xl font-bold text-white">1. Overview</h3>
+                <p>
+                    <strong>Animillion: Mt. Fuji Ascent</strong> ("Animillion", "we", or "our") is designed with privacy in mind. You do not need to create an account, log in, or provide your name or email address to play the Game. This Privacy Policy explains what limited data is processed when you use the Service.
+                </p>
+            </section>
+
+            <section class="space-y-3 text-sm sm:text-base text-slate-300 leading-relaxed">
+                <h3 class="font-display text-xl font-bold text-white">2. Local Browser Storage (<code class="font-mono text-sky-300 text-xs">localStorage</code>)</h3>
+                <p>
+                    To save your progress without requiring an account, Animillion stores game statistics directly in your browser's local storage under the key <code class="font-mono text-amber-300 text-xs">animillion_fuji_archive_v1</code>. This locally stored data includes:
+                </p>
+                <ul class="list-disc pl-5 space-y-2">
+                    <li>Your Daily Ascent completion history and peak elevations.</li>
+                    <li>Your current daily play streak and last completed expedition date.</li>
+                    <li>Your stage-by-stage answers and scores for completed archive days.</li>
+                </ul>
+                <p>
+                    This data remains exclusively on your device and is not transmitted to an Animillion account server. You can clear it at any time by clearing your browser's site data or local storage.
+                </p>
+            </section>
+
+            <section class="space-y-3 text-sm sm:text-base text-slate-300 leading-relaxed">
+                <h3 class="font-display text-xl font-bold text-white">3. Information Sent to Third-Party Services</h3>
+                <p>
+                    While playing Animillion, certain technical requests are made to external services to power gameplay and styling:
+                </p>
+                <ul class="list-disc pl-5 space-y-2">
+                    <li>
+                        <strong>AI Answer Verification (Google Gemini API):</strong> If you submit an anime trivia answer that is not found in our built-in database, the text of your guess and the current stage prompt are sent to the Google Gemini API solely to evaluate whether the answer is valid. Please do not enter personal or sensitive information into the game input box.
+                    </li>
+                    <li>
+                        <strong>Content Delivery Networks (CDNs):</strong> The Game loads fonts and UI libraries from third-party CDNs (such as Google Fonts, Tailwind CSS, Font Awesome, and Cloudflare cdnjs). Like standard web requests, these providers may receive your IP address and browser user-agent string when serving static assets.
+                    </li>
+                </ul>
+            </section>
+
+            <section class="space-y-3 text-sm sm:text-base text-slate-300 leading-relaxed">
+                <h3 class="font-display text-xl font-bold text-white">4. Cookies &amp; Tracking</h3>
+                <p>
+                    Animillion does not use advertising cookies, behavioral profiling, or third-party ad trackers. Only browser <code class="font-mono text-sky-300 text-xs">localStorage</code> is used for essential gameplay state persistence.
+                </p>
+            </section>
+
+            <section class="space-y-3 text-sm sm:text-base text-slate-300 leading-relaxed">
+                <h3 class="font-display text-xl font-bold text-white">5. Children's Privacy</h3>
+                <p>
+                    Animillion does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction). Because no registration or personal profile data is collected, gameplay remains anonymous.
+                </p>
+            </section>
+
+            <section class="space-y-3 text-sm sm:text-base text-slate-300 leading-relaxed">
+                <h3 class="font-display text-xl font-bold text-white">6. Your Choices &amp; Data Control</h3>
+                <p>
+                    Because your gameplay history is stored locally on your device, you have full control over it. You may view, export via the Shareable Ascent Log button, or permanently erase your saved progress at any time through your web browser's privacy or site-data settings.
+                </p>
+            </section>
+
+            <section class="space-y-3 text-sm sm:text-base text-slate-300 leading-relaxed border-t border-slate-800 pt-6">
+                <h3 class="font-display text-xl font-bold text-white">7. Contact</h3>
+                <p>
+                    If you have questions about this Privacy Policy, please reach out to <span class="font-mono text-sky-300">privacy@animillion.example.com</span>.
+                </p>
+            </section>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-10 w-full max-w-4xl mx-auto px-4 py-6 text-center text-xs font-mono text-slate-500 flex flex-wrap items-center justify-between gap-2">
+        <span>&copy; 2026 Animillion: Mt. Fuji Ascent</span>
+        <div class="space-x-4">
+            <a href="terms.html" class="hover:text-sky-300 transition">Terms &amp; Conditions</a>
+            <a href="privacy.html" class="text-sky-300 underline">Privacy Policy</a>
+        </div>
+    </footer>
+</body>
+</html>
