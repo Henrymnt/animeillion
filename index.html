@@ -88,7 +88,7 @@
         }
 
         /* Rarity Glows */
-        .glow-larper { box-shadow: 0 0 20px rgba(148, 163, 184, 0.25); border-color: #94a3b8; }
+        .glow-tourist { box-shadow: 0 0 20px rgba(148, 163, 184, 0.25); border-color: #94a3b8; }
         .glow-clever { box-shadow: 0 0 25px rgba(52, 211, 153, 0.3); border-color: #34d399; }
         .glow-solid { box-shadow: 0 0 30px rgba(56, 189, 248, 0.4); border-color: #38bdf8; }
         .glow-niche { box-shadow: 0 0 35px rgba(244, 114, 182, 0.45); border-color: #f472b6; }
@@ -239,7 +239,7 @@
                 <!-- ARCHIVE BUTTON -->
                 <button onclick="openArchiveScreen()" class="group relative overflow-hidden rounded-2xl px-5 py-4 glass-panel border-amber-400/40 hover:border-amber-300 text-left hover:scale-[1.02] active:scale-[0.99] transition-all flex items-center justify-between gap-4">
                     <div class="min-w-0">
-                        <span class="inline-block px-2 py-0.5 rounded bg-amber-400/15 font-mono text-[10px] uppercase tracking-wider text-amber-300 mb-1">ARCHIVE</span>
+                        <span class="inline-block px-2 py-0.5 rounded bg-amber-400/15 font-mono text-[10px] uppercase tracking-wider text-amber-300 mb-1">PAST DAILY'S</span>
                         <div class="font-display font-extrabold text-xl sm:text-2xl text-amber-200 tracking-tight leading-none">ARCHIVE</div>
                         <p class="text-xs text-slate-300 mt-1 truncate">Play or replay an archive of expeditions.</p>
                     </div>
@@ -267,7 +267,7 @@
             <div class="grid grid-cols-2 sm:grid-cols-6 gap-2 max-w-2xl mx-auto pt-2">
                 <div class="glass-panel p-2.5 rounded-xl border-slate-500/30 text-center">
                     <div class="text-[11px] font-mono text-slate-400">90%–99% POP</div>
-                    <div class="font-bold text-xs text-slate-200 mt-0.5">LARPER</div>
+                    <div class="font-bold text-xs text-slate-200 mt-0.5">TOURIST</div>
                     <div class="text-[11px] text-sky-300 font-mono">+0m-100m</div>
                 </div>
                 <div class="glass-panel p-2.5 rounded-xl border-emerald-500/30 text-center">
@@ -995,6 +995,7 @@
         //         // Gracefully falls back to embedded DAILY_ANIMEILLION_SETS (e.g. when opened via file://)
         //     }
         // }
+
         async function loadExternalDailySets() {
             try {
                 const response = await fetch('./dailyanimeillion.json', { cache: 'no-cache' });
@@ -1359,9 +1360,9 @@
 
             if (popularity >= 90) {
                 return {
-                    tier: "LARPER",
+                    tier: "TOURIST",
                     badgeClass: "bg-slate-500/20 text-slate-300 border border-slate-400/30",
-                    glowClass: "glow-larper",
+                    glowClass: "glow-tourist",
                     elevation: elevationGained,
                     points: pointsGained,
                     sound: "common"
