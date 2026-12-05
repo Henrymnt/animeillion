@@ -31,7 +31,7 @@ Rules:
 2. Be STRICT on factual accuracy (e.g. if the prompt asks for a 1990s anime, it must have premiered between 1990 and 1999; if Studio Ghibli, it must be produced by Studio Ghibli. If in doubt, consult the hint and allow technicalities (that's what makes the game fun).
 3. Estimate mainstream anime fanbase popularity from 1 to 99 (90+ = mega-mainstream; 70-90 = mainstream not as well-known; 40-69 = well-documented classic/seasonals; 15-39 = solid anime fan knowledge; 3-14 = obscure deep cuts). Think in the lens of an average anime viewer rather than an "otaku". Also, creative, out-of-the-box answers that are "fun" or "overlooked" when compared to the question should be given a lower popularity score.
 4. Be STRICT on category. If the user inputs the name of a character in the show and not the show itself, do not mark the answer as correct.
-5. Verify accuracy with multiple sources if possible.
+5. Verify accuracy with multiple sources if possible. If entirely unsure, or possibly hallucinating, reject.
 6. Respond ONLY with a valid JSON object using this exact structure (no markdown fences):
 {"isValid": true, "canonicalName": "Official Title or Name", "animeTitle": "Source Anime Name", "popularity": 18, "triviaNote": "Short 1-line trivia note", "rejectionReason": "Reason if invalid"}
 
