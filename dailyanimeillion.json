@@ -219,7 +219,7 @@
         "id": "d3-1",
         "sector": "CHARACTER",
         "prompt": "Name a hero from One Punch Man.",
-        "hint": "Anyone in a hero registry.",
+        "hint": "Anyone in an official hero registry.",
         "answers": [
           { "name": "Saitama", "anime": "One Punch Man", "aliases": ["caped baldy", "one punch man"], "pop": 95, "note": "Bald guy." },
           { "name": "Genos", "anime": "One Punch Man", "aliases": ["demon cyborg"], "pop": 87, "note": "Highkey carried by Dr. Kuseno" },
@@ -293,13 +293,100 @@
         "id": "d3-5",
         "sector": "ANIME",
         "prompt": "Name an upcoming anime (accurate as of December 2026).",
-        "hint": "Any season of anime that has not premiered and has been announced to be in production.",
+        "hint": "Any season of anime that has not premiered and has been announced to be in production. Future seasons/specials of existing/completed series count as well.",
         "answers": [
             { "name": "Mashle: Magic and Muscles Season 3: The Tri-Magicathlon Divine Visionary Final Exam Arc", "aliases": ["mashle", "mashle season 3", "the trimagicathlon divine visionary final exam arc"], "pop": 73, "note": "It premieres on January 9, 2027." },
             { "name": "One-Punch Man Season 3 Part 2", "aliases": ["opm", "opm s3 p2", "opm season 3 part 2", "opm s4", "opm s3 part 2", "one punch man", "one punch man season 4"], "pop": 91, "note": "It premieres on January 9, 2027." },
             { "name": "Now That We Draw", "aliases": ["Kakunaru Ue wa"], "pop": 46, "note": "It premieres on January 8, 2027" },
             { "name": "The Guy She Was Interested in Wasn't a Guy at All", "aliases": ["TGSWIIWAGAA", "Green Yuri", "KiniOto", "Kininatteru Hito ga Otoko ja Nakatta"], "pop": 62, "note": "It premieres on January 8, 2027" },
             { "name": "There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her Season 2", "aliases": ["There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her", "There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her s2", "Yuusha party ni kawaii ko ga ita no de, kokuhaku shite mita 2nd season", "There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her 2nd Season", "Yuusha party ni kawaii ko ga ita no de, kokuhaku shite mita"], "pop": 1, "note": "No scheduled release date. Hope the animation is better because the story might be peak." }
+        ]
+      }
+    ]
+  },
+  "2026-12-06": {
+    "title": "Daily #4",
+    "stages": [
+      {
+        "id": "d4-1",
+        "sector": "CHARACTER",
+        "prompt": "Name a demon from Demon Slayer.",
+        "hint": "Pretty self-explanatory.",
+        "answers": [
+          { "name": "Muzan Kibutsuji", "anime": "Demon Slayer", "aliases": ["Muzan","kibutsuji"], "pop": 90, "note": "Michael Jackson look-alike - HEE HEE" },
+          { "name": "Nezuko Kamado", "anime": "Demon Slayer", "aliases": ["nezuko", "kamado"], "pop": 97, "note": "ouu shi" },
+          { "name": "Tanjiro Kamado", "anime": "Demon Slayer", "aliases": ["tanjiro"], "pop": 65, "note": "Muzan juiced up my boi." },
+          { "name": "Shizu Shinazugawa", "anime": "Demon Slayer", "aliases": ["shizu", "genyas mother", "sanemis mother", "shinazugawas mother"], "pop": 8, "note": "Sanemi and Genya's mother" },
+          { "name": "Chachamaru", "anime": "Demon Slayer", "aliases": ["lady tamayos cat", "tamayos cat", "tamayos demon cat"], "pop": 1, "note": "Lady Tamayo's cat-turned-demon-cat. #2 only to Chomusuke." }
+         ]
+      },
+      {
+        "id": "d4-2",
+        "sector": "ITEM",
+        "prompt": "Name a sword from an anime series.",
+        "hint": "Any blade.",
+        "answers": [
+          { "name": "Sword", "anime": "You Tell Me", "aliases": [], "pop": 100, "note": "Cheeky boy." },
+          { "name": "Tanjiro's Black Nichirin Sword", "anime": "Demon Slayer", "aliases": ["tanjiros sword", "nichirin sword", "nichirin blade", "color changing sword", "tanjiros nichirin sword"], "pop": 94, "note": "rip (x4)" },
+          { "name": "Dragon Sword Reid", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["reid", "reinhards sword", "reinhard van astreas sword", "astreas sword", "sword saints sword"], "pop": 48, "note": "Reinhard: (I'm gonna put my hand on the dragon sword so I look like a professional) | Sword: Subaru has been judged worthy. | Reinhard: " },
+          { "name": "Excalibur", "anime": "Fate Series", "aliases": ["sword of promised victory", "artoria pendragons sword", "artorias sword", "pendragons sword"], "pop": 88, "note": "Artoria Pendragon's sword" },
+          { "name": "Chunchunmaru", "anime": "KonoSuba", "aliases": ["kazumas sword", "kazuma satous sword"], "pop": 69, "note": "Kazuma Satou's sword - brought to you by Megumin (formerly Twitter)" },
+          { "name": "d", "anime": "Dandadan", "aliases": ["Okarun", "Takakura"], "pop": 1, "note": "Goofy ahh form" }
+         ]
+      },
+      {
+        "id": "d4-3",
+        "sector": "ANIME",
+        "prompt": "Name an isekai with a female protagonist.",
+        "hint": "An anime series where the main character is a female who is transported to another world or dimension.",
+        "answers": [
+          { "name": "Sword Art Online", "aliases": ["sao", "saol", "sword art"], "pop": 82, "note": "" },
+          { "name": "So I'm a Spider, So What?", "aliases": ["so im a spider so what", "spider isekai", "kumo desu ga nanika"], "pop": 87, "note": "" },
+          { "name": "Inuyasha", "aliases": ["so im a spider so what", "spider isekai", "kumo desu ga nanika"], "pop": 87, "note": "" },
+          { "name": "So I'm a Spider, So What?", "aliases": ["so im a spider so what", "spider isekai", "kumo desu ga nanika"], "pop": 87, "note": "" },
+          { "name": "Spirited Away", "aliases": ["sen to chihiro no kamikakushi"], "pop": 1, "note": "Spirited Away revolves around a girl who accidentally gets transported into a spirit world, so yes, it is an Isekai." }
+        ]
+      },
+      {
+        "id": "d4-4",
+        "sector": "ANIME",
+        "prompt": "Name an anime series with irregular episode times (Outside 20-25 minutes per episode, excluding movies and specials).",
+        "hint": "",
+        "answers": [
+          { "name": "Re:Zero - Starting Life in Another World - Director's Cut", "aliases": ["re zero", "rezero", "re zero starting life in another world", "rezero directors cut"], "pop": 82, "note": "get ready lets go" },
+          { "name": "Teekyu", "aliases": [], "pop": 1, "note": "HEROOO" },
+          { "name": "Rilakkuma", "aliases": ["rillakuma"], "pop": 1, "note": "HEROOO" },
+          { "name": "One Punch Man", "aliases": ["opm"], "pop": 1, "note": "HEROOO" },
+          { "name": "One Punch Man", "aliases": ["opm"], "pop": 1, "note": "HEROOO" }
+        ]
+      },
+      {
+        "id": "d4-5",
+        "sector": "CHARACTER",
+        "prompt": "Name a character (by name, not title) who represents one of the seven deadly sins in any anime series.",
+        "hint": "Pride, Wrath, Gluttony, Greed, Lust, Sloth, and Envy. Including all official spin-offs.",
+        "answers": [
+            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
+            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
+            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
+            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
+            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
+            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
+            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
+            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
+            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
+            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
+            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
+            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
+            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
+            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
+            { "name": "", "anime": "The Seven Deadly Sins", "aliases": [], "pop": 90, "note": "" },
+            { "name": "", "anime": "The Seven Deadly Sins", "aliases": [], "pop": 90, "note": "" },
+            { "name": "", "anime": "The Seven Deadly Sins", "aliases": [], "pop": 90, "note": "" },
+            { "name": "", "anime": "The Seven Deadly Sins", "aliases": [], "pop": 90, "note": "" },
+            { "name": "", "anime": "The Seven Deadly Sins", "aliases": [], "pop": 90, "note": "" },
+            { "name": "", "anime": "The Seven Deadly Sins", "aliases": [], "pop": 90, "note": "" },
+            { "name": "", "anime": "The Seven Deadly Sins", "aliases": [], "pop": 90, "note": "" }
         ]
       }
     ]
