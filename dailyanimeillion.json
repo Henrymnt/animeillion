@@ -148,7 +148,7 @@
         "id": "d2-1",
         "sector": "CHARACTER",
         "prompt": "Name a femboy from an anime series.",
-        "hint": "A male character who dresses like a female character.",
+        "hint": "A male character who dresses like a female character. Possibly, once.",
         "answers": [
           { "name": "Astolfo", "anime": "Fate Series", "aliases": [], "pop": 97, "note": "Yaammmmmms" },
           { "name": "Tan Otori", "anime": "Even the Student Council Has Its Holes!", "aliases": ["tan","otori"], "pop": 56, "note": "Sometimes it takes a man to be 'best girl'" },
@@ -260,7 +260,7 @@
           { "name": "Animepahe", "aliases": [], "pop": 29, "note": "w ball" },
           { "name": "animemusicquiz", "aliases": ["amq"], "pop": 18, "note": "You can watch clips, I guess." },
           { "name": "HIDIVE", "aliases": [], "pop": 51, "note": "Crunchyroll, but rarer" },
-          { "name": "GIF Library", "aliases": ["giphy", "tumblr", "tenor"], "pop": 1, "note": "You can watch the entirity of Spirited Away on a GIF." }
+          { "name": "GIF Libraries", "aliases": ["gif", "gif library", "giphy", "tumblr", "tenor"], "pop": 1, "note": "You can watch the entirity of Spirited Away on a GIF." }
          ]
       },
       {

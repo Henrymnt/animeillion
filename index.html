@@ -482,15 +482,21 @@
                         </div>
                     </div>
 
-                    <!-- Mandatory Post-Answer Animeillion Answer Spotlight + Deep Cuts -->
-                    <div class="rounded-2xl p-4 bg-slate-900/55 border border-slate-800/80 space-y-3">
-                        <div class="flex items-center justify-between">
-                            <span class="text-xs font-mono uppercase tracking-wider text-amber-300 flex items-center gap-1.5">
-                                <i class="fa-solid fa-crown"></i> The Animeillion & other possible answers
-                            </span>
-                            <span class="text-[11px] text-slate-400">Some rarer answers for this prompt</span>
-                        </div>
+                <!-- Optional Toggle for Possible / Rare Answers -->
+                <div class="rounded-2xl p-4 bg-slate-900/55 border border-slate-800/80 space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <span class="text-xs font-mono uppercase tracking-wider text-amber-300 flex items-center gap-1.5">
+                            <i class="fa-solid fa-crown"></i> One in an Animeillion Answer & Others
+                        </span>
+                        <button type="button" id="btn-toggle-answers" onclick="togglePossibleAnswers()"
+                            class="px-3 py-1.5 rounded-xl bg-amber-400/15 hover:bg-amber-400/25 border border-amber-400/40 text-amber-200 font-mono text-xs transition flex items-center gap-1.5">
+                            <i class="fa-solid fa-eye"></i>
+                            <span>Show Possible Answers</span>
+                        </button>
+                    </div>
 
+                    <!-- Hidden by default until the player clicks "Show Possible Answers" -->
+                    <div id="possible-answers-panel" class="hidden space-y-3 pt-1">
                         <!-- Highlighted #1 Animeillion Answer -->
                         <div id="animeillion-spotlight" class="rounded-xl p-3.5 bg-gradient-to-r from-amber-500/15 via-amber-400/5 to-slate-950/90 border border-amber-400/50 flex flex-wrap items-center justify-between gap-3">
                             <!-- Injected via JS -->
@@ -500,6 +506,7 @@
                             <!-- Injected via JS -->
                         </div>
                     </div>
+                </div>
 
                     <!-- Next Round Button -->
                     <div class="flex justify-end pt-1">
@@ -771,7 +778,7 @@
             },
             {
                 id: "other-name",
-                html: `Really Should Have Named It<br/><span class="bg-gradient-to-r from-sky-300 via-rose-300 to-amber-300 bg-clip-text text-transparent">Animillion</span>`
+                html: `Really Should Have Named It <span class="bg-gradient-to-r from-sky-300 via-rose-300 to-amber-300 bg-clip-text text-transparent">Animillion</span>`
             },
             {
                 id: "weeb-check",
@@ -800,174 +807,11 @@
 
         /**
          * =========================================================================
-         * FUTURE & ARCHIVED DAILY ANIMEILLION SETS
+         * DAILY & ARCHIVED ANIMEILLION SETS
          * =========================================================================
-         * Loaded dynamically from ./dailyanimeillion.json when hosted on a server,
-         * with an automatic fallback to this embedded dataset when run offline.
-         */
-        let DAILY_ANIMEILLION_SETS = {
-            "2026-12-03": {
-                title: "Name an iconic white or silver-haired anime character",
-                stages: [
-                    {
-                        id: "d6-whitehair",
-                        sector: "CHARACTER ARCHETYPE",
-                        prompt: "Name an iconic white or silver-haired anime character",
-                        hint: "First name, last name, or full name works.",
-                        answers: [
-                            { name: "Satoru Gojo", anime: "Jujutsu Kaisen", aliases: ["gojo", "gojo satoru"], pop: 98, note: "Jujutsu Kaisen's Strongest" },
-                            { name: "Kakashi Hatake", anime: "Naruto", aliases: ["kakashi", "hatake kakashi"], pop: 95, note: "Copy Ninja of the Hidden Leaf" },
-                            { name: "Killua Zoldyck", anime: "Hunter x Hunter", aliases: ["killua", "zoldyck"], pop: 92, note: "Godspeed Hunter x Hunter prodigy" },
-                            { name: "Kaneki Ken", anime: "Tokyo Ghoul", aliases: ["ken kaneki", "kaneki"], pop: 88, note: "Tokyo Ghoul's One-Eyed King" },
-                            { name: "Inuyasha", anime: "Inuyasha", aliases: ["inu yasha"], pop: 82, note: "Half-demon wielder of Tetsusaiga" },
-                            { name: "Frieren", anime: "Frieren: Beyond Journey's End", aliases: ["frieren the slayer"], pop: 80, note: "Thousand-year elven mage" },
-                            { name: "Asta", anime: "Black Clover", aliases: ["asta staria"], pop: 79, note: "Anti-Magic Black Bulls knight" },
-                            { name: "Jiraiya", anime: "Naruto", aliases: ["pervy sage", "erosenin"], pop: 76, note: "Toad Sage of Mount Myoboku" },
-                            { name: "Tengen Uzui", anime: "Demon Slayer", aliases: ["uzui", "tengen"], pop: 74, note: "Flashy Sound Hashira" },
-                            { name: "Gintoki Sakata", anime: "Gintama", aliases: ["gintoki", "gin san", "sakata gintoki"], pop: 72, note: "Yorozuya founder in Gintama" },
-                            { name: "Toshiro Hitsugaya", anime: "Bleach", aliases: ["hitsugaya", "toshiro"], pop: 68, note: "Squad 10 Ice Dragon Captain" },
-                            { name: "Sesshomaru", anime: "Inuyasha", aliases: ["sesshoumaru"], pop: 62, note: "Lord of the Western Lands" },
-                            { name: "Griffith", anime: "Berserk", aliases: ["femto"], pop: 58, note: "Band of the Hawk commander" },
-                            { name: "Nagi Seishiro", anime: "Blue Lock", aliases: ["nagi", "seishiro nagi"], pop: 56, note: "Lazy trapping prodigy" },
-                            { name: "Near", anime: "Death Note", aliases: ["nate river"], pop: 48, note: "L's successor in Death Note" },
-                            { name: "Soul Eater Evans", anime: "Soul Eater", aliases: ["soul", "soul evans"], pop: 47, note: "Demon Scythe weapon partner" },
-                            { name: "Norman", anime: "The Promised Neverland", aliases: ["22194"], pop: 44, note: "Grace Field House strategist" },
-                            { name: "Kaworu Nagisa", anime: "Neon Genesis Evangelion", aliases: ["kaworu", "nagisa kaworu", "tabris"], pop: 42, note: "Fifth Child in Evangelion" },
-                            { name: "Bell Cranel", anime: "DanMachi", aliases: ["bell"], pop: 38, note: "Little Rookie of Orario" },
-                            { name: "Accelerator", anime: "A Certain Magical Index", aliases: ["ibuki"], pop: 34, note: "Academy City's #1 Esper" },
-                            { name: "Tomoe", anime: "Kamisama Kiss", aliases: ["kamisama kiss"], pop: 27, note: "Fox familiar of Mikage Shrine" },
-                            { name: "Kite", anime: "Hunter x Hunter", aliases: ["kaito"], pop: 24, note: "Crazy Slots Hunter" },
-                            { name: "Allen Walker", anime: "D.Gray-man", aliases: ["allen"], pop: 19, note: "Crown Clown exorcist" },
-                            { name: "Isla", anime: "Plastic Memories", aliases: ["isla plastic memories", "giftia isla"], pop: 18, note: "Twin-tailed Giftia android" },
-                            { name: "Ginko", anime: "Mushishi", aliases: ["mushishi"], pop: 16, note: "Wandering Mushi Master" },
-                            { name: "Makishima Shogo", anime: "Psycho-Pass", aliases: ["shogo makishima", "makishima"], pop: 14, note: "Criminally asymptomatic mastermind" },
-                            { name: "Decim", anime: "Death Parade", aliases: ["quindecim"], pop: 11, note: "Stoic bartender arbiter" },
-                            { name: "Zen Wistalia", anime: "Snow White with the Red Hair", aliases: ["zen"], pop: 10, note: "Prince of Clarines" },
-                            { name: "Hei", anime: "Darker than Black", aliases: ["lee shengshun", "black reaper"], pop: 9, note: "Black Reaper contractor" },
-                            { name: "Koko Hekmatyar", anime: "Jormungand", aliases: ["koko"], pop: 7, note: "Arms dealer & squad leader" },
-                            { name: "Nui", anime: "Mushishi", aliases: ["nui mushishi", "mushishi nui"], pop: 3, note: "Silver-haired Mushi Master mentor" }
-                        ]
-                    },
-                    {
-                        id: "d6-ghibli",
-                        sector: "STUDIO ARCHIVE",
-                        prompt: "Name a Studio Ghibli film",
-                        hint: "Feature films produced by Studio Ghibli (English or Japanese titles accepted).",
-                        answers: [
-                            { name: "Spirited Away", aliases: ["sen to chihiro no kamikakushi"], pop: 98, note: "2001 Academy Award winner" },
-                            { name: "My Neighbor Totoro", aliases: ["totoro", "tonari no totoro"], pop: 96, note: "Ghibli's iconic mascot film" },
-                            { name: "Princess Mononoke", aliases: ["mononoke hime"], pop: 92, note: "1997 historical fantasy epic" },
-                            { name: "Howl's Moving Castle", aliases: ["howls moving castle", "hauru no ugoku shiro"], pop: 91, note: "2004 Diana Wynne Jones adaptation" },
-                            { name: "Kiki's Delivery Service", aliases: ["kikis delivery service", "majo no takkyubin"], pop: 85, note: "1989 coming-of-age witch tale" },
-                            { name: "Ponyo", aliases: ["ponyo on the cliff by the sea", "gake no ue no ponyo"], pop: 82, note: "2008 aquatic fairy tale" },
-                            { name: "Castle in the Sky", aliases: ["laputa", "tenku no shiro laputa"], pop: 76, note: "1986 debut feature as Studio Ghibli" },
-                            { name: "Grave of the Fireflies", aliases: ["hotaru no haka"], pop: 74, note: "1988 Isao Takahata wartime tragedy" },
-                            { name: "Nausicaä of the Valley of the Wind", aliases: ["nausicaa", "kaze no tani no nausicaa"], pop: 68, note: "1984 pre-Ghibli Miyazaki masterpiece" },
-                            { name: "The Boy and the Heron", aliases: ["how do you live", "kimitachi wa do ikiru ka"], pop: 66, note: "2023 Oscar-winning feature" },
-                            { name: "Porco Rosso", aliases: ["kurenai no buta"], pop: 54, note: "1992 Adriatic seaplane adventure" },
-                            { name: "The Wind Rises", aliases: ["kaze tachinu"], pop: 52, note: "2013 Jiro Horikoshi biopic" },
-                            { name: "Whisper of the Heart", aliases: ["mimi wo sumaseba"], pop: 46, note: "1995 Yoshifumi Kondo classic" },
-                            { name: "Arrietty", aliases: ["the secret world of arrietty", "karigurashi no arrietty"], pop: 45, note: "2010 Borrowers adaptation" },
-                            { name: "The Tale of the Princess Kaguya", aliases: ["kaguyahime no monogatari", "princess kaguya"], pop: 36, note: "2013 watercolor-style masterpiece" },
-                            { name: "When Marnie Was There", aliases: ["omoide no marnie"], pop: 31, note: "2014 Hiromasa Yonebayashi drama" },
-                            { name: "The Cat Returns", aliases: ["neko no ongaeshi"], pop: 29, note: "2002 spin-off of Whisper of the Heart" },
-                            { name: "From Up on Poppy Hill", aliases: ["kokurikozaka kara"], pop: 24, note: "2011 Goro Miyazaki Yokohama drama" },
-                            { name: "Pom Poko", aliases: ["heisei tanuki gassen pom poko"], pop: 18, note: "1994 shape-shifting tanuki eco-fable" },
-                            { name: "Only Yesterday", aliases: ["omoide poroporo"], pop: 14, note: "1991 Takahata rural nostalgia drama" },
-                            { name: "Tales from Earthsea", aliases: ["gedo senki"], pop: 12, note: "2006 Ursula K. Le Guin adaptation" },
-                            { name: "Ocean Waves", aliases: ["umi ga kikoeru", "i can hear the sea"], pop: 5, note: "1993 Ghibli TV film set in Kochi" }
-                        ]
-                    },
-                    {
-                        id: "d6-strawhats",
-                        sector: "GRAND LINE ROSTER",
-                        defaultAnime: "One Piece",
-                        prompt: "Name a member of the Straw Hat Pirates",
-                        hint: "Official crew members (including Vivi & Karoo!).",
-                        answers: [
-                            { name: "Monkey D. Luffy", anime: "One Piece", aliases: ["luffy", "straw hat luffy", "lucy"], pop: 99, note: "Captain & Sun God Nika" },
-                            { name: "Roronoa Zoro", anime: "One Piece", aliases: ["zoro", "zolo"], pop: 96, note: "Three-Sword Style Combatant" },
-                            { name: "Nami", anime: "One Piece", aliases: ["cat burglar nami"], pop: 92, note: "Navigator of the Thousand Sunny" },
-                            { name: "Sanji", anime: "One Piece", aliases: ["vinsmoke sanji", "black leg sanji"], pop: 90, note: "Crew Cook & Germa Prince" },
-                            { name: "Tony Tony Chopper", anime: "One Piece", aliases: ["chopper"], pop: 86, note: "Cotton Candy Loving Doctor" },
-                            { name: "Nico Robin", anime: "One Piece", aliases: ["robin", "miss all sunday"], pop: 80, note: "Ohara Archaeologist" },
-                            { name: "Usopp", anime: "One Piece", aliases: ["sogeking", "god usopp"], pop: 78, note: "Sniper & Brave Warrior of the Sea" },
-                            { name: "Franky", anime: "One Piece", aliases: ["cutty flam"], pop: 65, note: "Cyborg Shipwright" },
-                            { name: "Brook", anime: "One Piece", aliases: ["soul king", "dead bones brook"], pop: 62, note: "Musician & Revive-Revive User" },
-                            { name: "Jinbe", anime: "One Piece", aliases: ["jinbei", "jimbei", "knight of the sea"], pop: 52, note: "Helmsman & Former Warlord" },
-                            { name: "Nefertari Vivi", anime: "One Piece", aliases: ["vivi", "princess vivi", "miss wednesday"], pop: 18, note: "Honorary Straw Hat of Alabasta" },
-                            { name: "Karoo", anime: "One Piece", aliases: ["carue"], pop: 4, note: "Super Spot-Billed Duck Troop Captain" }
-                        ]
-                    },
-                    {
-                        id: "d6-90sanime",
-                        sector: "RETRO TIME CAPSULE",
-                        prompt: "Name an anime series that premiered in the 1990s",
-                        hint: "TV series or OVAs released between 1990 and 1999.",
-                        answers: [
-                            { name: "Cowboy Bebop", aliases: ["bebop"], pop: 96, note: "1998 Shinichiro Watanabe space western" },
-                            { name: "Neon Genesis Evangelion", aliases: ["evangelion", "nge", "eva"], pop: 95, note: "1995 Hideaki Anno mecha deconstruction" },
-                            { name: "Pokemon", aliases: ["pocket monsters"], pop: 98, note: "1997 Ash & Pikachu debut" },
-                            { name: "One Piece", aliases: ["op"], pop: 97, note: "Premiered October 1999" },
-                            { name: "Sailor Moon", aliases: ["bishoujo senshi sailor moon"], pop: 92, note: "1992 magical girl phenomenon" },
-                            { name: "Digimon Adventure", aliases: ["digimon"], pop: 85, note: "1999 Digital World debut" },
-                            { name: "Yu Yu Hakusho", aliases: ["ghost fighter"], pop: 84, note: "1992 Yoshihiro Togashi classic" },
-                            { name: "Berserk (1997)", aliases: ["berserk", "kenpuu denki berserk"], pop: 80, note: "1997 Golden Age arc adaptation" },
-                            { name: "Hunter x Hunter (1999)", aliases: ["hunter x hunter", "hxh"], pop: 76, note: "1999 Nippon Animation original run" },
-                            { name: "Rurouni Kenshin", aliases: ["samurai x"], pop: 74, note: "1996 Meiji-era wanderer" },
-                            { name: "Cardcaptor Sakura", aliases: ["ccs", "cardcaptors"], pop: 72, note: "1998 CLAMP magical girl jewel" },
-                            { name: "Trigun", aliases: ["trigun 1998"], pop: 68, note: "1998 Madhouse gunsmoke western" },
-                            { name: "Slam Dunk", aliases: ["slam dunk 1993"], pop: 66, note: "1993 Hanamichi Sakuragi basketball" },
-                            { name: "Initial D", aliases: ["initial d first stage"], pop: 64, note: "1998 Mount Akina touge drifting" },
-                            { name: "Great Teacher Onizuka", aliases: ["gto"], pop: 62, note: "1999 former biker gang teacher" },
-                            { name: "Mobile Suit Gundam Wing", aliases: ["gundam wing", "shin kidou senki gundam wing"], pop: 54, note: "1995 Operation Meteor" },
-                            { name: "Serial Experiments Lain", aliases: ["lain"], pop: 48, note: "1998 cyberpunk internet prophecy" },
-                            { name: "Revolutionary Girl Utena", aliases: ["utena", "shoujo kakumei utena"], pop: 36, note: "1997 Kunihiko Ikuhara surrealism" },
-                            { name: "Outlaw Star", aliases: ["seihou bukyou outlaw star"], pop: 32, note: "1998 Toonami space adventure" },
-                            { name: "Golden Boy", aliases: ["golden boy sasurai no obenkyou yarou"], pop: 28, note: "1995 Kintaro Oe study OVA" },
-                            { name: "The Vision of Escaflowne", aliases: ["escaflowne", "tenkuu no escaflowne"], pop: 26, note: "1996 Yoko Kanno fantasy mecha" },
-                            { name: "Slayers", aliases: ["the slayers"], pop: 22, note: "1995 Lina Inverse sword & sorcery" },
-                            { name: "Fushigi Yuugi", aliases: ["mysterious play"], pop: 18, note: "1995 iconic isekai shojo" },
-                            { name: "His and Her Circumstances", aliases: ["kare kano", "kareshi kanojo no jijou", "karekano"], pop: 15, note: "1998 Hideaki Anno & Gainax rom-com classic" },
-                            { name: "Now and Then, Here and There", aliases: ["ima soko ni iru boku"], pop: 11, note: "1999 bleak dystopian masterpiece" },
-                            { name: "Key the Metal Idol", aliases: ["key"], pop: 4, note: "1994 cyber-pop idol OVA" }
-                        ]
-                    },
-                    {
-                        id: "d6-isekai",
-                        sector: "ANOTHER WORLD PORTAL",
-                        prompt: "Name an Isekai anime series",
-                        hint: "Stories where characters are transported to, trapped in, or reincarnated in another world.",
-                        answers: [
-                            { name: "Sword Art Online", aliases: ["sao"], pop: 98, note: "2012 VRMMO phenomenon" },
-                            { name: "Re:Zero - Starting Life in Another World", aliases: ["rezero", "re zero"], pop: 94, note: "Subaru Natsuki's Return by Death" },
-                            { name: "KonoSuba", aliases: ["konosuba gods blessing on this wonderful world"], pop: 92, note: "Kazuma & Aqua's chaotic party" },
-                            { name: "That Time I Got Reincarnated as a Slime", aliases: ["tensura", "slime isekai"], pop: 90, note: "Rimuru Tempest's Jura Tempest Federation" },
-                            { name: "Mushoku Tensei: Jobless Reincarnation", aliases: ["mushoku tensei", "jobless reincarnation"], pop: 86, note: "Rudeus Greyrat's second chance" },
-                            { name: "Overlord", aliases: ["ainz ooal gown"], pop: 84, note: "Momonga & Great Tomb of Nazarick" },
-                            { name: "No Game No Life", aliases: ["ngnl"], pop: 82, note: "Sora & Shiro in Disboard" },
-                            { name: "The Rising of the Shield Hero", aliases: ["shield hero", "tate no yuusha"], pop: 80, note: "Naofumi Iwatani" },
-                            { name: "Spirited Away", aliases: ["sen to chihiro"], pop: 76, note: "Chihiro in the Spirit Realm" },
-                            { name: "The Eminence in Shadow", aliases: ["kage no jitsuryokusha"], pop: 74, note: "Cid Kagenou / Shadow Garden" },
-                            { name: "Inuyasha", aliases: ["inu yasha"], pop: 72, note: "Kagome falls down the Bone-Eater's Well" },
-                            { name: "Saga of Tanya the Evil", aliases: ["youjo senki"], pop: 60, note: "Tanya Degurechaff" },
-                            { name: "Log Horizon", aliases: ["elder tale"], pop: 54, note: "Shiroe's tactical MMO worldbuilding" },
-                            { name: "Shangri-La Frontier", aliases: ["slf"], pop: 46, note: "Sunraku's trash-game mastery" },
-                            { name: "Uncle from Another World", aliases: ["isekai ojisan"], pop: 34, note: "SEGA-obsessed uncle returns to Japan" },
-                            { name: "Grimgar: Ashes and Illusions", aliases: ["grimgar", "hai to gensou no grimgar"], pop: 32, note: "Gritty, realistic survival isekai" },
-                            { name: "Ascendance of a Bookworm", aliases: ["honzuki no gekokujou"], pop: 30, note: "Myne's quest to invent paper & books" },
-                            { name: "Drifters", aliases: ["drifters 2016"], pop: 24, note: "Historical warriors summoned by Kouta Hirano" },
-                            { name: "Sonny Boy", aliases: ["sonny boy 2021"], pop: 18, note: "Shingo Natsume surrealist adrift school" },
-                            { name: "Magic Knight Rayearth", aliases: ["rayearth"], pop: 16, note: "1994 CLAMP mecha magical girl isekai" },
-                            { name: "The Twelve Kingdoms", aliases: ["juuni kokuki"], pop: 14, note: "2002 epic fantasy political masterpiece" },
-                            { name: "Haibane Renmei", aliases: ["charcoal feather federation"], pop: 12, note: "Yoshitoshi ABe's Old Home purgatory" },
-                            { name: "Now and Then, Here and There", aliases: ["ima soko ni iru boku"], pop: 8, note: "1999 brutal anti-war isekai" },
-                            { name: "Aura Battler Dunbine", aliases: ["dunbine"], pop: 5, note: "1983 Yoshiyuki Tomino grandfather of isekai" }
-                        ]
-                    }
-                ]
-            }
-        };
+         **/
+
+        let DAILY_ANIMEILLION_SETS = {"2026-12-03":{}};
 
         // Sorted descending dates
         let ORDERED_ARCHIVE_DATES = Object.keys(DAILY_ANIMEILLION_SETS).sort((a, b) => b.localeCompare(a));
@@ -1798,10 +1642,33 @@
             showRevealCard(null, null, false, false, false);
         }
 
+        function togglePossibleAnswers() {
+            const panel = document.getElementById('possible-answers-panel');
+            const btn = document.getElementById('btn-toggle-answers');
+            if (!panel || !btn) return;
+
+            const isHidden = panel.classList.contains('hidden');
+            if (isHidden) {
+                panel.classList.remove('hidden');
+                btn.innerHTML = `<i class="fa-solid fa-eye-slash"></i><span>Hide Possible Answers</span>`;
+            } else {
+                panel.classList.add('hidden');
+                btn.innerHTML = `<i class="fa-solid fa-eye"></i><span>Show Possible Answers</span>`;
+            }
+        }
+
         function showRevealCard(match, result, isSuccess, isAiVerified, isTimeout = false) {
             document.getElementById('input-container').classList.add('hidden');
             document.getElementById('input-footer').classList.add('hidden');
             document.getElementById('reveal-container').classList.remove('hidden');
+
+            // Reset possible answers panel to hidden on every reveal
+            const possiblePanel = document.getElementById('possible-answers-panel');
+            const toggleBtn = document.getElementById('btn-toggle-answers');
+            if (possiblePanel) possiblePanel.classList.add('hidden');
+            if (toggleBtn) {
+                toggleBtn.innerHTML = `<i class="fa-solid fa-eye"></i><span>Show Possible Answers</span>`;
+            }
 
             const card = document.getElementById('reveal-card');
             const badge = document.getElementById('reveal-tier-badge');
@@ -1858,7 +1725,7 @@
                 barEl.style.width = "0%";
             }
 
-            // Always reveal the #1 Animeillion Answer after every round
+            // Prepare the #1 Animeillion Answer & Deep Cuts inside the hidden panel
             const cat = categoryDeck[roundIndex];
             const allSortedRarest = [...cat.answers].sort((a, b) => a.pop - b.pop);
             const animeillionEntry = allSortedRarest[0];
