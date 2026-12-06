@@ -173,7 +173,7 @@
       {
         "id": "d1-3",
         "sector": "ANIME",
-        "prompt": "Name an anime where the protagonist is not able to use magic in a world with magic.",
+        "prompt": "Name an anime where the protagonist is unable to use magic in a magical world.",
         "hint": "Pretty awesome trope.",
         "answers": [
           { "name": "Mashle", "aliases": ["mash", "masshuru"], "pop": 92, "note": "You never had an original thought." },
@@ -260,7 +260,7 @@
           { "name": "Animepahe", "aliases": [], "pop": 29, "note": "w ball" },
           { "name": "animemusicquiz", "aliases": ["amq"], "pop": 18, "note": "You can watch clips, I guess." },
           { "name": "HIDIVE", "aliases": [], "pop": 51, "note": "Crunchyroll, but rarer" },
-          { "name": "GIF Libraries", "aliases": ["gif", "gif library", "giphy", "tumblr", "tenor"], "pop": 1, "note": "You can watch the entirity of Spirited Away on a GIF." }
+          { "name": "GIF Libraries", "aliases": ["gif", "gif library", "giphy", "tenor"], "pop": 1, "note": "You can watch the entirity of Spirited Away on a GIF. GIPHY and Tenor are examples of these sites." }
          ]
       },
       {
@@ -293,12 +293,13 @@
         "id": "d3-5",
         "sector": "ANIME",
         "prompt": "Name an upcoming anime (accurate as of December 2026).",
-        "hint": "Any season of anime that has not premiered and has been announced to be in production. Future seasons/specials of existing/completed series count as well.",
+        "hint": "Any season of anime that has not premiered and has been announced to be in production according to MyAnimeList (with exceptions). Future seasons/specials of existing/completed series count as well.",
         "answers": [
             { "name": "Mashle: Magic and Muscles Season 3: The Tri-Magicathlon Divine Visionary Final Exam Arc", "aliases": ["mashle", "mashle season 3", "the trimagicathlon divine visionary final exam arc"], "pop": 73, "note": "It premieres on January 9, 2027." },
             { "name": "One-Punch Man Season 3 Part 2", "aliases": ["opm", "opm s3 p2", "opm season 3 part 2", "opm s4", "opm s3 part 2", "one punch man", "one punch man season 4"], "pop": 91, "note": "It premieres on January 9, 2027." },
             { "name": "Now That We Draw", "aliases": ["Kakunaru Ue wa"], "pop": 46, "note": "It premieres on January 8, 2027" },
             { "name": "The Guy She Was Interested in Wasn't a Guy at All", "aliases": ["TGSWIIWAGAA", "Green Yuri", "KiniOto", "Kininatteru Hito ga Otoko ja Nakatta"], "pop": 62, "note": "It premieres on January 8, 2027" },
+            { "name": "Untitled Evangelion Project", "aliases": ["untitled evangelion", "evangelion","nge", "neon genesis evangelion"], "pop": 12, "note": "Didn't even know this existed." },
             { "name": "There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her Season 2", "aliases": ["There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her", "There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her s2", "Yuusha party ni kawaii ko ga ita no de, kokuhaku shite mita 2nd season", "There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her 2nd Season", "Yuusha party ni kawaii ko ga ita no de, kokuhaku shite mita"], "pop": 1, "note": "No scheduled release date. Hope the animation is better because the story might be peak." }
         ]
       }
@@ -311,7 +312,7 @@
         "id": "d4-1",
         "sector": "CHARACTER",
         "prompt": "Name a demon from Demon Slayer.",
-        "hint": "Pretty self-explanatory.",
+        "hint": "A demon.",
         "answers": [
           { "name": "Muzan Kibutsuji", "anime": "Demon Slayer", "aliases": ["Muzan","kibutsuji"], "pop": 90, "note": "Michael Jackson look-alike - HEE HEE" },
           { "name": "Nezuko Kamado", "anime": "Demon Slayer", "aliases": ["nezuko", "kamado"], "pop": 97, "note": "ouu shi" },
@@ -326,7 +327,7 @@
         "prompt": "Name a sword from an anime series.",
         "hint": "Any blade.",
         "answers": [
-          { "name": "Sword", "anime": "You Tell Me", "aliases": [], "pop": 100, "note": "Cheeky boy." },
+          { "name": "Sword", "anime": "You Tell Me", "aliases": [], "pop": 100, "note": "An arbitrary sword, located somewhere in some anime." },
           { "name": "Tanjiro's Black Nichirin Sword", "anime": "Demon Slayer", "aliases": ["tanjiros sword", "nichirin sword", "nichirin blade", "color changing sword", "tanjiros nichirin sword"], "pop": 94, "note": "rip (x4)" },
           { "name": "Dragon Sword Reid", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["reid", "reinhards sword", "reinhard van astreas sword", "astreas sword", "sword saints sword"], "pop": 48, "note": "Reinhard: (I'm gonna put my hand on the dragon sword so I look like a professional) | Sword: Subaru has been judged worthy. | Reinhard: " },
           { "name": "Excalibur", "anime": "Fate Series", "aliases": ["sword of promised victory", "artoria pendragons sword", "artorias sword", "pendragons sword"], "pop": 88, "note": "Artoria Pendragon's sword" },
@@ -350,43 +351,53 @@
       {
         "id": "d4-4",
         "sector": "ANIME",
-        "prompt": "Name an anime series with irregular episode times (Outside 20-25 minutes per episode, excluding movies and specials).",
+        "prompt": "Name an anime series with irregular episode times (outside 20-30 minutes per episode, excluding movies, one-shots, and specials).",
         "hint": "",
         "answers": [
-          { "name": "Re:Zero - Starting Life in Another World - Director's Cut", "aliases": ["re zero", "rezero", "re zero starting life in another world", "rezero directors cut"], "pop": 82, "note": "get ready lets go" },
           { "name": "Teekyu", "aliases": [], "pop": 1, "note": "HEROOO" },
           { "name": "Rilakkuma", "aliases": ["rillakuma"], "pop": 1, "note": "HEROOO" },
-          { "name": "One Punch Man", "aliases": ["opm"], "pop": 1, "note": "HEROOO" },
-          { "name": "One Punch Man", "aliases": ["opm"], "pop": 1, "note": "HEROOO" }
+          { "name": "Isekai Quartet", "aliases": ["opm"], "pop": 1, "note": "HEROOO" },
+          { "name": "The Disastrous Life of Saiki K.", "aliases": ["opm"], "pop": 1, "note": "HEROOO" },
+          { "name": "Re:Zero - Starting Life in Another World - Director's Cut", "aliases": ["re zero", "rezero", "re zero starting life in another world", "rezero directors cut"], "pop": 82, "note": "get ready lets go" }
         ]
       },
       {
         "id": "d4-5",
         "sector": "CHARACTER",
-        "prompt": "Name a character (by name, not title) who represents one of the seven deadly sins in any anime series.",
-        "hint": "Pride, Wrath, Gluttony, Greed, Lust, Sloth, and Envy. Including all official spin-offs.",
+        "prompt": "Name a character (by name, not title) who explicitly represents one of the seven deadly sins in an anime series.",
+        "hint": "The character must hold a title corresponding to a sin: pride, wrath, gluttony, greed, lust, sloth, and envy. Including all official spin-offs. ",
         "answers": [
-            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
-            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
-            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
-            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
-            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
-            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
-            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
-            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
-            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
-            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
-            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
-            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
-            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
-            { "name": "", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
-            { "name": "", "anime": "The Seven Deadly Sins", "aliases": [], "pop": 90, "note": "" },
-            { "name": "", "anime": "The Seven Deadly Sins", "aliases": [], "pop": 90, "note": "" },
-            { "name": "", "anime": "The Seven Deadly Sins", "aliases": [], "pop": 90, "note": "" },
-            { "name": "", "anime": "The Seven Deadly Sins", "aliases": [], "pop": 90, "note": "" },
-            { "name": "", "anime": "The Seven Deadly Sins", "aliases": [], "pop": 90, "note": "" },
-            { "name": "", "anime": "The Seven Deadly Sins", "aliases": [], "pop": 90, "note": "" },
-            { "name": "", "anime": "The Seven Deadly Sins", "aliases": [], "pop": 90, "note": "" }
+            { "name": "Typhon", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "Yet another victim of Subaru, the lolimancer" },
+            { "name": "Minerva", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
+            { "name": "Daphne", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
+            { "name": "Echidna", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
+            { "name": "Carmilla", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
+            { "name": "Sekhmet", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 90, "note": "" },
+            { "name": "Satella", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["tella"], "pop": 90, "note": "" },
+            { "name": "Stride Vollachia", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["stride", "vollachia"], "pop": 90, "note": "" },
+            { "name": "Sirius Romanee-Conti", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["sirius"], "pop": 90, "note": "" },
+            { "name": "Lye Batenkaitos", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["lye"], "pop": 90, "note": "" },
+            { "name": "Roy Alphard", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["roy"], "pop": 90, "note": "" },
+            { "name": "Rui Arneb", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["rui"], "pop": 90, "note": "" },
+            { "name": "Regulus Corneas", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["regulus"], "pop": 90, "note": "" },
+            { "name": "Capella Emerada Lugunica", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["capella"], "pop": 90, "note": "" },
+            { "name": "Petelgeuse Romanee-Conte", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["petelgeuse","geuse"], "pop": 90, "note": "" },
+            { "name": "Natsuki Subaru", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["subaru", "subaru natsuki", "natsuki"], "pop": 90, "note": "" },
+            { "name": "Natsuki Subaru (Pride IF)", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["natsuki subaru pride if", "subaru pride if", "pride if subaru", "pride if natsuki subaru"], "pop": 90, "note": "" },
+            { "name": "Natsuki Subaru (Wrath IF)", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["natsuki subaru wrath if", "subaru wrath if", "wrath if subaru", "wrath if natsuki subaru"], "pop": 90, "note": "" },
+            { "name": "Natsuki Subaru (Gluttony IF)", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["natsuki subaru gluttony if", "subaru gluttony if", "gluttony if subaru", "gluttony if natsuki subaru"], "pop": 90, "note": "" },
+            { "name": "Natsuki Subaru (Greed IF)", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["natsuki subaru greed if", "subaru greed if", "greed if subaru", "greed if natsuki subaru"], "pop": 90, "note": "" },
+            { "name": "Natsuki Subaru (Sloth IF)", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["natsuki subaru sloth if", "subaru sloth if", "sloth if subaru", "sloth if natsuki subaru"], "pop": 90, "note": "" },
+            { "name": "Meliodas", "anime": "The Seven Deadly Sins", "aliases": ["dragon sin meliodas"], "pop": 90, "note": "" },
+            { "name": "Diane", "anime": "The Seven Deadly Sins", "aliases": ["serpent sin diane"], "pop": 90, "note": "" },
+            { "name": "Ban", "anime": "The Seven Deadly Sins", "aliases": ["fox sin ban"], "pop": 90, "note": "" },
+            { "name": "King", "anime": "The Seven Deadly Sins", "aliases": ["Harlequin", "grizzly sin king"], "pop": 90, "note": "" },
+            { "name": "Gowther", "anime": "The Seven Deadly Sins", "aliases": ["goat sin gowther"], "pop": 90, "note": "" },
+            { "name": "Merlin", "anime": "The Seven Deadly Sins", "aliases": ["boar sin merlin"], "pop": 90, "note": "" },
+            { "name": "Escanor", "anime": "The Seven Deadly Sins", "aliases": ["lion sin escanor"], "pop": 90, "note": "" },
+            { "name": "Escanor", "anime": "The Seven Deadly Sins", "aliases": ["lion sin escanor"], "pop": 90, "note": "" },
+            { "name": "Escanor", "anime": "The Seven Deadly Sins", "aliases": ["lion sin escanor"], "pop": 90, "note": "" },
+            { "name": "Natsuki Subaru (Lust IF)", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["natsuki subaru lust if", "subaru lust if", "lust if subaru", "lust if natsuki subaru"], "pop": 1, "note": "" }
         ]
       }
     ]
