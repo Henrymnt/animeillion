@@ -360,7 +360,7 @@
           { "name": "Rilakkuma", "aliases": ["rillakuma"], "pop": 12, "note": "~1 minutes per episode. baer." },
           { "name": "Isekai Quartet", "aliases": [], "pop": 77, "note": "~12 minutes per episode. Enjoyable garbo, per Heralen" },
           { "name": "The Disastrous Life of Saiki K.", "aliases": ["saiki k", "saiki", "saiki kusuo no psinan"], "pop": 94, "note": "~5 minutes per episode. Strange." },
-          { "name": "Re:Zero - Starting Life in Another World - Director's Cut", "aliases": ["re zero", "rezero", "re zero starting life in another world", "rezero directors cut"], "pop": 1, "note": "woah. another re:zero reference - this guy must like re:zero." }
+          { "name": "Re:Zero - Starting Life in Another World - Director's Cut", "aliases": ["rezero directors cut", "re zero directors cut"], "pop": 1, "note": "woah. another re:zero reference - this guy must like re:zero." }
         ]
       },
       {
