@@ -1982,7 +1982,7 @@
         function getAscentEmojiGrid(history) {
             return history.map(item => {
                 if (item.status !== 'success') return '⬛';
-                if (item.pop === 0) return '🟨';
+                if (item.pop === 0 || item.pop === 1) return '🟨';
                 if (item.pop <= 20) return '🟪';
                 if (item.pop <= 40) return '🟥';
                 if (item.pop <= 70) return '🟦';
