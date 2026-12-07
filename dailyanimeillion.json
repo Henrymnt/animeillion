@@ -442,10 +442,10 @@
         "prompt": "Name a company that has partnered with My Hero Academia.",
         "hint": "Official licensed partners, that is.",
         "answers": [
-          { "name": "Fortnite", "aliases": ["epic games"], "pop": 90, "note": "Yeah, no shi. They partner with everyone." },
+          { "name": "Fortnite / Epic Games", "aliases": ["epic games", "fortnite"], "pop": 90, "note": "Yeah, no shi. They partner with everyone." },
           { "name": "The NBA", "aliases": ["nba", "the national basketball association", "national basketball association"], "pop": 61, "note": "Lebron James + Katsuki Bakugo finna be lit" },
-          { "name": "Brawl Stars", "aliases": ["supercell"], "pop": 69, "note": "The trailer for ts was actually so peak. Go check it out." },
-          { "name": "Asphalt 9: Legends", "aliases": ["gameloft", "asphalt 9"], "pop": 30, "note": "Who invited Tsu to this collab? (I did)" },
+          { "name": "Brawl Stars / Supercell", "aliases": ["supercell", "brawl stars"], "pop": 69, "note": "The trailer for ts was actually so peak. Go check it out." },
+          { "name": "Asphalt 9: Legends / Gameloft", "aliases": ["gameloft", "asphalt 9", "asphalt 9: legend"], "pop": 30, "note": "Who invited Tsu to this collab? (I did)" },
           { "name": "Trill Burgers", "aliases": [], "pop": 0, "note": "Trill Burgers is a popular Houston smashburger restaurant co-founded by hip-hop artist Bun B. I have no idea how they got the My Hero Academia collab, but it's pretty cool ig." }
          ]
       },
