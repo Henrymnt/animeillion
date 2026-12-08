@@ -1155,7 +1155,7 @@
             for (const entry of category.answers) {
                 const candidates = [entry.name, ...(entry.aliases || [])];
                 if (candidates.some(c => normalizeText(c) === cleanInput)) {
-                    return entry;
+                    return { exact: entry, suggestions: [] };
                 }
             }
 
