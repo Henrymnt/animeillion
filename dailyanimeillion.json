@@ -19,7 +19,7 @@
           { "name": "Alice Nakiri", "anime": "Food Wars! Shokugeki no Soma", "aliases": ["alice", "nakiri"], "pop": 43, "note": "We are ALL watching this show for the (food) culture." },
           { "name": "Kasane Randall", "anime": "Scarlet Nexus", "aliases": ["kasane", "randall"], "pop": 15, "note": "That is a craaazy pull" },
           { "name": "Soul Eater Evans", "anime": "Soul Eater", "aliases": ["Soul eater", "evans"], "pop": 73, "note": "spiky" },
-          { "name": "Bell Cranel", "anime": "Is It Wrong to Try to Pick Up Girls in a Dungeon?", "aliases": ["bell", "cranel"], "pop": 69, "note": "a.k.a. the danmachi guy" },
+          { "name": "Bell Cranel", "anime": "Is It Wrong to Try to Pick Up Girls in a Dungeon?", "aliases": ["bell", "cranel"], "pop": 68, "note": "a.k.a. the danmachi guy" },
           { "name": "Scar", "anime": "Fullmetal Alchemist: Brotherhood", "aliases": [], "pop": 44, "note": "I didn't even notice this at first." },
           { "name": "Accelerator", "anime": "A Certain Magical Index", "aliases": [], "pop": 54, "note": "acelorate." },
           { "name": "Juzo Suzuya", "anime": "Tokyo Ghoul", "aliases": ["Juuzou Suzuya", "Suzuya"], "pop": 44, "note": "Picked the more niche Tokyo Ghoul character, I see" },
@@ -241,7 +241,7 @@
       },
       {
         "id": "d3-2",
-        "sector": "COMPANY",
+        "sector": "SITE",
         "prompt": "Name an anime streaming service.",
         "hint": "A platform for watching anime online.",
         "answers": [
@@ -329,8 +329,9 @@
           { "name": "Tanjiro's Black Nichirin Sword", "anime": "Demon Slayer", "aliases": ["tanjiros sword", "nichirin sword", "nichirin blade", "color changing sword", "tanjiros nichirin sword", "nichirin"], "pop": 94, "note": "rip (x4)" },
           { "name": "Dragon Sword Reid", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["reid", "reinhards sword", "reinhard van astreas sword", "astreas sword", "sword saints sword"], "pop": 48, "note": "Reinhard: (I'm gonna put my hand on the dragon sword so I look like a professional) | Sword: Subaru has been judged worthy. | Reinhard: " },
           { "name": "Excalibur", "anime": "Fate Series", "aliases": ["sword of promised victory", "artoria pendragons sword", "artorias sword", "pendragons sword"], "pop": 88, "note": "Artoria Pendragon's sword" },
-          { "name": "Chunchunmaru", "anime": "KonoSuba", "aliases": ["kazumas sword", "kazuma satous sword"], "pop": 69, "note": "Kazuma Satou's sword - brought to you by Megumin (formerly Twitter)" },
-          { "name": "Kensuke", "anime": "Dungeon Meshi", "aliases": ["Laios's sword"], "pop": 0, "note": "Laios's sword is actually a living colony of mollusk monsters mimicking a blade." }
+          { "name": "Chunchunmaru", "anime": "KonoSuba", "aliases": ["kazumas sword", "kazuma satous sword"], "pop": 61, "note": "Kazuma Satou's sword - brought to you by Megumin the exploder" },
+          { "name": "Kensuke", "anime": "Dungeon Meshi", "aliases": ["Laios's sword"], "pop": 46, "note": "Laios's sword is actually a living colony of mollusk monsters mimicking a blade." },
+          { "name": "Jugan Sword", "anime": "Mob Psycho 100", "aliases": ["Yusuke Sakurais sword", "sakurais sword"], "pop": 0, "note": "A plastic sword wielded by Yusuke Sakurai during the 7th Division arc. A mere illusion of superiority." }
          ]
       },
       {
@@ -371,7 +372,7 @@
             { "name": "Minerva", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 70, "note": "" },
             { "name": "Daphne", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 43, "note": "" },
             { "name": "Echidna", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 92, "note": "yaaams" },
-            { "name": "Carmilla", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 69, "note": "" },
+            { "name": "Carmilla", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 68, "note": "" },
             { "name": "Sekhmet", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 65, "note": "mommy satella, kashira" },
             { "name": "Satella", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["tella"], "pop": 90, "note": "" },
             { "name": "Stride Vollachia", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["stride", "vollachia"], "pop": 25, "note": "" },
@@ -414,7 +415,7 @@
             { "name": "Sirzechs Lucifer", "anime": "High School DxD", "aliases": ["Sirzechs", "Sirzechs Gremory"], "pop": 8, "note": "Highschool DxD but no yams? :p" },
             { "name": "Arata Kasuga", "anime": "Trinity Seven", "aliases": ["Superbia"], "pop": 36, "note": "" },
             { "name": "Lucifero", "anime": "Black Clover", "aliases": [], "pop": 42, "note": "" },
-            { "name": "Natsuki Subaru (Lust IF)", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["natsuki subaru lust if", "subaru lust if", "lust if subaru", "lust if natsuki subaru"], "pop": 3, "note": "This is OUR favorite IF route. Tappei gifted us a banger for April Fool's." },
+            { "name": "Natsuki Subaru (Lust IF)", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["natsuki subaru lust if", "subaru lust if", "lust if subaru", "lust if natsuki subaru"], "pop": 2, "note": "This is OUR favorite IF route. Tappei gifted us a banger for April Fool's." },
             { "name": "Pot of Greed", "anime": "Yu-Gi-Oh!", "aliases": [], "pop": 0, "note": "I SUMMON POT OF GREED TO DRAW THREE ADDITIONAL CARDS FROM MY DECK" }
         ]
       }
@@ -444,7 +445,7 @@
         "answers": [
           { "name": "Fortnite / Epic Games", "aliases": ["epic games", "fortnite"], "pop": 90, "note": "Yeah, no shi. They partner with everyone." },
           { "name": "The NBA", "aliases": ["nba", "the national basketball association", "national basketball association"], "pop": 61, "note": "Lebron James + Katsuki Bakugo finna be lit" },
-          { "name": "Brawl Stars / Supercell", "aliases": ["supercell", "brawl stars"], "pop": 69, "note": "The trailer for ts was actually so peak. Go check it out." },
+          { "name": "Brawl Stars / Supercell", "aliases": ["supercell", "brawl stars"], "pop": 68, "note": "The trailer for ts was actually so peak. Go check it out." },
           { "name": "Asphalt 9: Legends / Gameloft", "aliases": ["gameloft", "asphalt 9", "asphalt 9: legend"], "pop": 30, "note": "Who invited Tsu to this collab? (I did)" },
           { "name": "Trill Burgers", "aliases": [], "pop": 0, "note": "Trill Burgers is a popular Houston smashburger restaurant co-founded by hip-hop artist Bun B. I have no idea how they got the My Hero Academia collab, but it's pretty cool ig." }
          ]
@@ -479,7 +480,7 @@
         "id": "d5-5",
         "sector": "CATEGORY",
         "prompt": "Name a genre or tag on AniList.",
-        "hint": "There are exactly 381, as of December 2026. I have every last one listed in the database - you won't have to worry about the AI check.",
+        "hint": "Tags/genres are used to categorize anime. There are exactly 381, as of December 2026. I have every last one listed in the database - you won't have to worry about the AI check.",
         "answers": [
           { "name": "Action", "aliases": [], "pop": 98, "note": "Focuses on physical combat, fast-paced sequences, and high-stakes conflict." },
           { "name": "Adventure", "aliases": [], "pop": 95, "note": "Centers on journeys, exploration, and discovering new or unknown worlds." },
@@ -519,7 +520,7 @@
           { "name": "Amnesia", "aliases": ["Memory Loss"], "pop": 75, "note": "A major plot point involves a character losing their past memories." },
           { "name": "Anachronism", "aliases": [], "pop": 34, "note": "Deliberately places modern technology, slang, or concepts into a historical setting." },
           { "name": "Ancient China", "aliases": [], "pop": 62, "note": "Set in historical or mythological imperial China." },
-          { "name": "Angels", "aliases": [], "pop": 69, "note": "Features celestial, winged spiritual beings often serving divine forces." },
+          { "name": "Angels", "aliases": [], "pop": 68, "note": "Features celestial, winged spiritual beings often serving divine forces." },
           { "name": "Animals", "aliases": [], "pop": 78, "note": "Features non-human animals playing prominent roles alongside or without humans." },
           { "name": "Anthology", "aliases": ["Omnibus"], "pop": 64, "note": "A collection of distinct, standalone short stories united by a theme or creator." },
           { "name": "Anthropomorphism", "aliases": ["Personification"], "pop": 65, "note": "Assigns human traits, speech, or forms to animals, objects, or abstract concepts." },
@@ -558,7 +559,7 @@
           { "name": "Butler", "aliases": [], "pop": 56, "note": "Features a dedicated household attendant serving a wealthy master or family." },
           { "name": "Calligraphy", "aliases": ["Shodo"], "pop": 31, "note": "Focuses on the traditional art of stylized brush writing." },
           { "name": "Camping", "aliases": [], "pop": 55, "note": "Centers on outdoor overnight stays in tents, campfire cooking, and nature appreciation." },
-          { "name": "Card Battle", "aliases": ["TCG", "Card Game"], "pop": 69, "note": "Focuses on competitive trading or collectible card games with strategic duels." },
+          { "name": "Card Battle", "aliases": ["TCG", "Card Game"], "pop": 68, "note": "Focuses on competitive trading or collectible card games with strategic duels." },
           { "name": "Cars", "aliases": ["Automobiles", "Street Racing"], "pop": 64, "note": "Centers on automobiles, mechanics, driving techniques, and racing." },
           { "name": "Centaur", "aliases": [], "pop": 33, "note": "Features mythological creatures with the upper body of a human and lower body of a horse." },
           { "name": "CGI", "aliases": ["3DCG"], "pop": 71, "note": "Utilizes noticeable 3D computer-generated imagery alongside or within 2D animation." },
@@ -592,7 +593,7 @@
           { "name": "Cute Boys Doing Cute Things", "aliases": ["CBDCT"], "pop": 64, "note": "Lighthearted stories following endearing male characters in wholesome daily activities." },
           { "name": "Cute Girls Doing Cute Things", "aliases": ["CGDCT"], "pop": 85, "note": "Lighthearted slice-of-life stories centering on endearing female characters and hobbies." },
           { "name": "Cyberpunk", "aliases": [], "pop": 75, "note": "Set in high-tech, low-life futures dominated by corporations, cybernetics, and hackers." },
-          { "name": "Cyborg", "aliases": [], "pop": 69, "note": "Features characters with both organic and biomechanical body parts." },
+          { "name": "Cyborg", "aliases": [], "pop": 68, "note": "Features characters with both organic and biomechanical body parts." },
           { "name": "Cycling", "aliases": ["Bicycling"], "pop": 48, "note": "Focuses on road racing, mountain biking, or long-distance bicycle touring." },
           { "name": "Dancing", "aliases": [], "pop": 57, "note": "Centers on choreographed movement, dance competitions, or rhythmic performance." },
           { "name": "Death Game", "aliases": ["Killing Game"], "pop": 79, "note": "Forces participants to compete in lethal challenges where failure means death." },
@@ -666,7 +667,7 @@
           { "name": "Historical", "aliases": ["Period Piece"], "pop": 85, "note": "Set in a recognizable past era, reflecting historical events or period culture." },
           { "name": "Homeless", "aliases": [], "pop": 39, "note": "Depicts characters living without permanent housing and navigating life on the streets." },
           { "name": "Horticulture", "aliases": ["Gardening", "Botany"], "pop": 35, "note": "Focuses on cultivating flowers, gardens, and decorative plants." },
-          { "name": "Human Experimentation", "aliases": [], "pop": 69, "note": "Involves unethical scientific or magical testing performed on human subjects." },
+          { "name": "Human Experimentation", "aliases": [], "pop": 68, "note": "Involves unethical scientific or magical testing performed on human subjects." },
           { "name": "Ice Sports", "aliases": ["Figure Skating", "Ice Hockey"], "pop": 52, "note": "Centers on competitive sports played on ice, such as figure skating or hockey." },
           { "name": "Idol", "aliases": [], "pop": 78, "note": "Follows pop singers and performers striving for fame, concerts, and fan adoration." },
           { "name": "Incest", "aliases": [], "pop": 64, "note": "Features romantic or sexual relationships between closely related blood relatives." },
@@ -743,7 +744,7 @@
           { "name": "Parenthood", "aliases": ["Parenting"], "pop": 64, "note": "Focuses on the responsibilities, joys, and struggles of raising children." },
           { "name": "Parkour", "aliases": ["Freerunning"], "pop": 35, "note": "Features athletic urban obstacle traversal via running, jumping, and vaulting." },
           { "name": "Parody", "aliases": ["Spoof"], "pop": 77, "note": "Humorously imitates, exaggerates, or satirizes other works and genre conventions." },
-          { "name": "Philosophy", "aliases": ["Existentialism"], "pop": 69, "note": "Explores fundamental questions about existence, morality, consciousness, and meaning." },
+          { "name": "Philosophy", "aliases": ["Existentialism"], "pop": 68, "note": "Explores fundamental questions about existence, morality, consciousness, and meaning." },
           { "name": "Photography", "aliases": [], "pop": 52, "note": "Centers on cameras, capturing images, and the art of photography." },
           { "name": "Pirates", "aliases": [], "pop": 75, "note": "Features seafaring outlaws, treasure hunting, and naval battles." },
           { "name": "Poker", "aliases": [], "pop": 37, "note": "Focuses on the card game of poker, odds calculation, and high-stakes bluffing." },
@@ -771,7 +772,7 @@
           { "name": "Reincarnation", "aliases": ["Rebirth"], "pop": 87, "note": "A character dies and is reborn into a new body or life, often retaining past memories." },
           { "name": "Religion", "aliases": ["Church"], "pop": 68, "note": "Explores organized faith, clergy, religious dogma, and spiritual devotion." },
           { "name": "Rescue", "aliases": [], "pop": 47, "note": "Centers on emergency search-and-rescue operations saving people from peril." },
-          { "name": "Restaurant", "aliases": ["Cafe"], "pop": 69, "note": "Set in an eatery, cafe, or diner, focusing on staff and regular customers." },
+          { "name": "Restaurant", "aliases": ["Cafe"], "pop": 68, "note": "Set in an eatery, cafe, or diner, focusing on staff and regular customers." },
           { "name": "Revenge", "aliases": ["Vengeance"], "pop": 85, "note": "Driven by a protagonist's quest to retaliate against those who wronged them." },
           { "name": "Reverse Isekai", "aliases": [], "pop": 67, "note": "Characters from a fantasy or alternate world are transported into modern Earth." },
           { "name": "Robots", "aliases": ["Androids"], "pop": 76, "note": "Features human-sized autonomous machines, androids, and robotic companions." },
@@ -834,7 +835,7 @@
           { "name": "Travel", "aliases": ["Road Trip"], "pop": 75, "note": "Focuses on journeying across different regions, experiencing varied cultures and sights." },
           { "name": "Triads", "aliases": [], "pop": 36, "note": "Features Chinese transnational organized crime syndicates." },
           { "name": "Tsundere", "aliases": [], "pop": 85, "note": "Features a character who is initially cold, hostile, or prickly before showing affection." },
-          { "name": "Twins", "aliases": [], "pop": 69, "note": "Features twin siblings whose shared bond or mistaken identity drives the story." },
+          { "name": "Twins", "aliases": [], "pop": 68, "note": "Features twin siblings whose shared bond or mistaken identity drives the story." },
           { "name": "Unrequited Love", "aliases": ["One-Sided Love"], "pop": 78, "note": "Explores the heartbreak of loving someone who does not return those feelings." },
           { "name": "Urban", "aliases": ["City"], "pop": 76, "note": "Set primarily in bustling modern metropolises and city environments." },
           { "name": "Urban Fantasy", "aliases": [], "pop": 81, "note": "Blends magical, mythological, or supernatural elements into a modern city setting." },
@@ -862,6 +863,433 @@
           { "name": "Yuri", "aliases": ["Girls' Love", "GL", "Shoujo Ai"], "pop": 81, "note": "Centers on romantic and sexual relationships between female characters." },
           { "name": "Zombie", "aliases": ["Undead"], "pop": 74, "note": "Features reanimated corpses and survivors fighting off zombie outbreaks." },
           { "name": "Cannibalism", "aliases": [], "pop": 0, "note": " w h a t " }
+        ]
+      }
+    ]
+  },
+  "2026-12-08": {
+    "title": "Daily #6",
+    "stages": [
+      {
+        "id": "d6-1",
+        "sector": "ITEM",
+        "prompt": "Name something a weeb might buy at an anime convention.",
+        "hint": "A good or service. It must be a general term, not specific to any specific anime. For example, 'Rem body pillow' would just default to 'body pillow.'",
+        "answers": [
+          { "name": "Body Pillow", "aliases": [], "pop": 70, "note": "We are ALL getting the Saitama body pillow. Rem is peak too i guess" },
+          { "name": "Oppai Mouse Pad", "aliases": ["anime mouse pad", "boob mouse pad"], "pop": 39, "note": "craaaazy pull" },
+          { "name": "Keychain", "aliases": [], "pop": 93, "note": "Couldn't you have picked a even slightly nicher option?" },
+          { "name": "Mystery Bag", "aliases": ["mystery grab bag", "Fukubukuro"], "pop": 53, "note": "99% of gamblers quit before they win big -  PIRATE TOKEN TIME" },
+          { "name": "Doujinshi", "aliases": ["self published manga", "fan made comics"], "pop": 18, "note": "Either wholesome or the most vile shi you will ever read" },
+          { "name": "Parking Pass", "aliases": ["parking", "parking spot", "parking ticket", "convention parking", "garage parking", "valet"], "pop": 0, "note": "I'd be surprised if some of the people attending anime conventions can ever get our of their car." }     
+        ]
+      },
+      {
+        "id": "d6-2",
+        "sector": "CHARACTER",
+        "prompt": "Name a survivor of Truck-kun.",
+        "hint": "Those who have achieved the impossible - getting hit by a truck and surviving (without having to be resurrected or reincarnated).",
+        "answers": [
+          { "name": "Nasa Yuzaki", "anime": "Tonikaku Kawaii", "aliases": ["nasa"], "pop": 68, "note": "TONIKAKU KAWAII REFERENCE OH MY GAWWWWWWD" },
+          { "name": "Rikka Sakuragawa", "anime": "In/Spectre", "aliases": ["rikka", "sakuragawa"], "pop": 35, "note": "The cane is mega tuff" },
+          { "name": "Fuuka Akitsuki", "anime": "Fuuka", "aliases": ["fuuka"], "pop": 18, "note": "Almost gave us the Clannad treatment" },
+          { "name": "'Mob' Shigeo Kageyama ", "anime": "Mob Psycho 100", "aliases": ["mob", "shigeo", "shigeo kageyama"], "pop": 57, "note": "No one ever thinks of this. Also that truck-kun is responsible for like 500 million dollars worth of damage." },
+          { "name": "Yousuke Shibazaki", "anime": "Uncle from Another World", "aliases": ["yousuke", "shibazaki", "uncle from another world", "ojisan"], "pop": 45, "note": "goated chud" },
+          { "name": "Gintoki Sakata", "anime": "Gintama", "aliases": ["gintoki"], "pop": 65, "note": "freaky friday / your name ahh plotline" },
+          { "name": "Toshiro Hijikata", "anime": "Gintama", "aliases": ["toshiro", "hijikata"], "pop": 55, "note": "freaky friday / your name ahh plotline" },
+          { "name": "Mai Sakurajima", "anime": "Bunny Girl Senpai", "aliases": ["mai"], "pop": 33, "note": "Technically speaking, yeah so ill let it slide. also top ten sad moments in history" },
+          { "name": "Pickle", "anime": "Baki", "aliases": [], "pop": 0, "note": "Absolutely demolished Truck-kun. Pickle is who Tsukasa (from the big Stone) thinks he is." }
+         ]
+      },
+      {
+        "id": "d6-3",
+        "sector": "ANIME",
+        "prompt": "Name an an anime with only one word in its title.",
+        "hint": "Either the English or Japanese title. Japanese abbreviations (like KonoSuba or ToniKawa) do not count. Think short, very short.",
+        "answers": [
+          { "name": "Erased", "aliases": [], "pop": 81, "note": "ts so peak. Also, I don't know how they managed to shorten 'Boku dake ga Inai Machi' to 'Erased'" }, 
+          { "name": "86", "aliases": ["Eighty-six"], "pop": 76, "note": "Numbers count too." },
+          { "name": "Mushishi", "aliases": [], "pop": 67, "note": "Socrates level pull" },
+          { "name": "Mononoke", "aliases": [], "pop": 32, "note": "Not Princess Mononoke, LSD Mononoke" },
+          { "name": "X", "aliases": [], "pop": 0, "note": "(formerly known as Twitter)" }    
+        ]
+      },
+      {
+        "id": "d6-4",
+        "sector": "SITE",
+        "prompt": "Name an site where you can rank anime.",
+        "hint": "Any site where you can (or could) assign ratings to anime series through intentional features (so no Excel).",
+        "answers": [
+          { "name": "TierMaker", "aliases": ["tierlist", "tierlist maker"], "pop": 45, "note": "S, A, B, C, D, and F tiers and all that jazz" },
+          { "name": "AniList", "aliases": [], "pop": 87, "note": "MyAnimeList with better UI and customizability and a whole bunch of other things but worse everything else imo" },
+          { "name": "MyAnimeList", "aliases": [], "pop": 93, "note": "Can't go wrong with good ol' MyAnimeList." },
+          { "name": "IMDb", "aliases": [], "pop": 75, "note": "The Internet Movie Database (as that is what it stands for)" },
+          { "name": "Crunchyroll", "aliases": [], "pop": 17, "note": "You can rate anime on a five-star scale on Crunchyroll." },
+          { "name": "Google", "aliases": [], "pop": 0, "note": "Although discontinued after September 12, 2026, Google once allowed you to assign a thumbs-up or thumbs-down rating to shows if you searched them up." }
+        ]
+      },
+      {
+        "id": "d6-5",
+        "sector": "CHARACTER",
+        "prompt": "Name anime protagonist.",
+        "hint": "Any protagonist from any anime listed on MyAnimeList.",
+        "answers": [
+          { "name": "Naruto Uzumaki", "aliases": ["naruto"], "pop": 99, "note": "You never had an original thought." },  
+          { "name": "Nasa Yuzaki", "aliases": ["nasa"], "pop": 68, "note": "TONIKAKU KAWAII REFERENCE RAAAAAAAAAAAAAAAAAAH" },
+          { "name": "Anne Frank", "anime": "The Diary of Anne Frank", "aliases": [], "pop": 2, "note": "*spoiler* sad ending :(" },
+          { "name": "Morty Smith", "anime": "Rick and Morty: The Anime", "aliases": ["morty"], "pop": 2, "note": "Super duper mega tuff (also did mitosis a whole bunch)" },
+          { "name": "Rick Sanchez", "anime": "Rick and Morty: The Anime", "aliases": ["rick"], "pop": 0, "note": "Even more super duper mega tuff" }
+        ]
+      }
+    ]
+  },
+  "2026-12-09": {
+    "title": "Daily #7",
+    "stages": [
+      {
+        "id": "d7-1",
+        "sector": "CHARACTER",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "", "anime": "", "aliases": [], "pop": 95, "note": "" },
+          { "name": "", "anime": "", "aliases": [], "pop": 95, "note": "" }         
+        ]
+      },
+      {
+        "id": "d7-2",
+        "sector": "CHARACTER",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "Nasa Yuzaki", "anime": "Tonikaku Kawaii", "aliases": ["nasa"], "pop": 95, "note": "" }
+         ]
+      },
+      {
+        "id": "d7-3",
+        "sector": "ANIME",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "Erased", "aliases": [], "pop": 82, "note": "" }  
+        ]
+      },
+      {
+        "id": "d7-4",
+        "sector": "SITE",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "", "aliases": [""], "pop": 82, "note": "" }
+        ]
+      },
+      {
+        "id": "d7-5",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+            { "name": "", "aliases": [""], "pop": 82, "note": "" }
+          ]
+      }
+    ]
+  },
+  "2026-12-10": {
+    "title": "Daily #8",
+    "stages": [
+      {
+        "id": "d8-1",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "Body Pillow", "aliases": [], "pop": 95, "note": "" }         
+        ]
+      },
+      {
+        "id": "d8-2",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "Pickle", "anime": "Baki", "aliases": [], "pop": 95, "note": "" }
+         ]
+      },
+      {
+        "id": "d8-3",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "Erased", "aliases": [], "pop": 82, "note": "" }
+        ]
+      },
+      {
+        "id": "d8-4",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "animemusicquiz", "aliases": [], "pop": 1, "note": "" }
+        ]
+      },
+      {
+        "id": "d8-5",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+            { "name": "", "aliases": [""], "pop": 82, "note": "" }
+        ]
+      }
+    ]
+  },
+  "2026-12-11": {
+    "title": "Daily #9",
+    "stages": [
+      {
+        "id": "d9-1",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "Body Pillow", "aliases": [], "pop": 95, "note": "" }         
+        ]
+      },
+      {
+        "id": "d9-2",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "Pickle", "anime": "Baki", "aliases": [], "pop": 95, "note": "" }
+         ]
+      },
+      {
+        "id": "d9-3",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "Erased", "aliases": [], "pop": 82, "note": "" }
+        ]
+      },
+      {
+        "id": "d9-4",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "animemusicquiz", "aliases": [], "pop": 1, "note": "" }
+        ]
+      },
+      {
+        "id": "d9-5",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+            { "name": "", "aliases": [""], "pop": 82, "note": "" }
+        ]
+      }
+    ]
+  },
+  "2026-12-12": {
+    "title": "Daily #10",
+    "stages": [
+      {
+        "id": "d10-1",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "Body Pillow", "aliases": [], "pop": 95, "note": "" }         
+        ]
+      },
+      {
+        "id": "d10-2",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "Pickle", "anime": "Baki", "aliases": [], "pop": 95, "note": "" }
+         ]
+      },
+      {
+        "id": "d10-3",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "Erased", "aliases": [], "pop": 82, "note": "" }
+        ]
+      },
+      {
+        "id": "d10-4",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "animemusicquiz", "aliases": [], "pop": 1, "note": "" }
+        ]
+      },
+      {
+        "id": "d10-5",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+            { "name": "", "aliases": [""], "pop": 82, "note": "" }
+        ]
+      }
+    ]
+  },
+  "2026-12-13": {
+    "title": "Daily #11",
+    "stages": [
+      {
+        "id": "d11-1",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "Body Pillow", "aliases": [], "pop": 95, "note": "" }         
+        ]
+      },
+      {
+        "id": "d11-2",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "Pickle", "anime": "Baki", "aliases": [], "pop": 95, "note": "" }
+         ]
+      },
+      {
+        "id": "d11-3",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "Erased", "aliases": [], "pop": 82, "note": "" }
+        ]
+      },
+      {
+        "id": "d11-4",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "animemusicquiz", "aliases": [], "pop": 1, "note": "" }
+        ]
+      },
+      {
+        "id": "d11-5",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+            { "name": "", "aliases": [""], "pop": 82, "note": "" }
+        ]
+      }
+    ]
+  },
+  "2026-12-14": {
+    "title": "Daily #12",
+    "stages": [
+      {
+        "id": "d12-1",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "Body Pillow", "aliases": [], "pop": 95, "note": "" }         
+        ]
+      },
+      {
+        "id": "d12-2",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "Pickle", "anime": "Baki", "aliases": [], "pop": 95, "note": "" }
+         ]
+      },
+      {
+        "id": "d12-3",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "Erased", "aliases": [], "pop": 82, "note": "" }
+        ]
+      },
+      {
+        "id": "d12-4",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "animemusicquiz", "aliases": [], "pop": 1, "note": "" }
+        ]
+      },
+      {
+        "id": "d12-5",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+            { "name": "", "aliases": [""], "pop": 82, "note": "" }
+        ]
+      }
+    ]
+  },
+  "2026-12-15": {
+    "title": "Daily #13",
+    "stages": [
+      {
+        "id": "d13-1",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "Body Pillow", "aliases": [], "pop": 95, "note": "" }         
+        ]
+      },
+      {
+        "id": "d13-2",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "Pickle", "anime": "Baki", "aliases": [], "pop": 95, "note": "" }
+         ]
+      },
+      {
+        "id": "d13-3",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "Erased", "aliases": [], "pop": 82, "note": "" }
+        ]
+      },
+      {
+        "id": "d13-4",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+          { "name": "animemusicquiz", "aliases": [], "pop": 1, "note": "" }
+        ]
+      },
+      {
+        "id": "d13-5",
+        "sector": "",
+        "prompt": "",
+        "hint": "",
+        "answers": [
+            { "name": "", "aliases": [""], "pop": 82, "note": "" }
         ]
       }
     ]

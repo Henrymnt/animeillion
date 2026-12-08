@@ -89,7 +89,7 @@
 
         /* Rarity Glows */
         .glow-tourist { box-shadow: 0 0 20px rgba(148, 163, 184, 0.25); border-color: #94a3b8; }
-        .glow-clever { box-shadow: 0 0 25px rgba(52, 211, 153, 0.3); border-color: #34d399; }
+        .glow-common { box-shadow: 0 0 25px rgba(52, 211, 153, 0.3); border-color: #34d399; }
         .glow-solid { box-shadow: 0 0 30px rgba(56, 189, 248, 0.4); border-color: #38bdf8; }
         .glow-niche { box-shadow: 0 0 35px rgba(244, 114, 182, 0.45); border-color: #f472b6; }
         .glow-elite { box-shadow: 0 0 35px rgba(244, 114, 182, 0.45); border-color: purple; }
@@ -272,7 +272,7 @@
                 </div>
                 <div class="glass-panel p-2.5 rounded-xl border-emerald-500/30 text-center">
                     <div class="text-[11px] font-mono text-emerald-400">70%–89% POP</div>
-                    <div class="font-bold text-xs text-emerald-300 mt-0.5">TOO CLEVER FOR FUJI?</div>
+                    <div class="font-bold text-xs text-emerald-300 mt-0.5">COMMON BALL</div>
                     <div class="text-[11px] text-sky-300 font-mono">+100m–300m</div>
                 </div>
                 <div class="glass-panel p-2.5 rounded-xl border-sky-500/30 text-center">
@@ -1213,9 +1213,9 @@
                 };
             } else if (popularity >= 70) {
                 return {
-                    tier: "TOO CLEVER FOR FUJI?",
+                    tier: "COMMON BALL",
                     badgeClass: "bg-emerald-500/20 text-emerald-300 border border-emerald-400/30",
-                    glowClass: "glow-clever",
+                    glowClass: "glow-common",
                     elevation: elevationGained,
                     points: pointsGained,
                     sound: "common"
