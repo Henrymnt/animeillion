@@ -1149,7 +1149,18 @@
 
         function findMatchingAnswer(userInput, category) {
             const cleanInput = normalizeText(userInput);
-            if (!cleanInput || cleanInput.length < 2) return null;
+            if (!cleanInput) return null;
+
+            // 1. Run exact match FIRST so 1-letter answers like "X" or "K" work
+            for (const entry of category.answers) {
+                const candidates = [entry.name, ...(entry.aliases || [])];
+                if (candidates.some(c => normalizeText(c) === cleanInput)) {
+                    return entry;
+                }
+            }
+
+            // 2. Keep the length guard only for fuzzy/partial matching below
+            if (cleanInput.length < 2) return null;
 
             let closeMatches = [];
 
