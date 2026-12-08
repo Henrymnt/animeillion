@@ -874,7 +874,7 @@
         "id": "d6-1",
         "sector": "ITEM",
         "prompt": "Name something a weeb might buy at an anime convention.",
-        "hint": "A good or service. It must be a general term, not specific to any anime. For example, the entry 'Rem keychain' would just default to 'keychain'.",
+        "hint": "A good or service. It must be a general term, not specific to any anime. For example, the entry 'Rem Keychain' would just default to 'Keychain'.",
         "answers": [
           { "name": "Body Pillow", "aliases": [], "pop": 70, "note": "We are ALL getting the Saitama body pillow. Rem is peak too i guess" },
           { "name": "Oppai Mouse Pad", "aliases": ["anime mouse pad", "boob mouse pad"], "pop": 39, "note": "craaaazy pull" },
