@@ -881,7 +881,7 @@
           { "name": "Keychain", "aliases": [], "pop": 93, "note": "Couldn't you have picked a even slightly nicher option?" },
           { "name": "Mystery Bag", "aliases": ["mystery grab bag", "Fukubukuro"], "pop": 53, "note": "99% of gamblers quit before they win big -  PIRATE TOKEN TIME" },
           { "name": "Doujinshi", "aliases": ["self published manga", "fan made comics"], "pop": 18, "note": "Either wholesome or the most vile shi you will ever read" },
-          { "name": "Parking Pass", "aliases": ["parking", "parking spot", "parking ticket", "convention parking", "garage parking", "valet"], "pop": 0, "note": "I'd be surprised if some of the people attending anime conventions can ever get our of their car." }     
+          { "name": "Parking Pass", "aliases": ["parking", "parking spot", "parking ticket", "convention parking", "garage parking", "valet"], "pop": 0, "note": "I'd be surprised if some of the people attending anime conventions can ever get out of their car." }     
         ]
       },
       {
@@ -934,8 +934,8 @@
         "prompt": "Name anime protagonist.",
         "hint": "Any protagonist from any anime listed on MyAnimeList.",
         "answers": [
-          { "name": "Naruto Uzumaki", "aliases": ["naruto"], "pop": 99, "note": "You never had an original thought." },  
-          { "name": "Nasa Yuzaki", "aliases": ["nasa"], "pop": 68, "note": "TONIKAKU KAWAII REFERENCE RAAAAAAAAAAAAAAAAAAH" },
+          { "name": "Naruto Uzumaki", "anime": "Naruto", "aliases": ["naruto"], "pop": 99, "note": "You never had an original thought." },  
+          { "name": "Nasa Yuzaki", "anime": "Tonikaku Kawaii", "aliases": ["nasa"], "pop": 68, "note": "TONIKAKU KAWAII REFERENCE RAAAAAAAAAAAAAAAAAAH" },
           { "name": "Anne Frank", "anime": "The Diary of Anne Frank", "aliases": [], "pop": 2, "note": "*spoiler* sad ending :(" },
           { "name": "Morty Smith", "anime": "Rick and Morty: The Anime", "aliases": ["morty"], "pop": 2, "note": "Super duper mega tuff (also did mitosis a whole bunch)" },
           { "name": "Rick Sanchez", "anime": "Rick and Morty: The Anime", "aliases": ["rick"], "pop": 0, "note": "Even more super duper mega tuff" }
