@@ -967,7 +967,7 @@
         "prompt": "Name a magical spell in an anime series",
         "hint": "Name a magical spell or incantation used to trigger a magical or supernatural effect.",
         "answers": [
-          { "name": "Explosion", "anime": "KonoSuba", "aliases": ["Megumins explosion", "Ekusupuroshon", "Darkness blacker than black and darker than dark, I beseech thee, combine with my deep crimson. The time of awakening cometh... ...EXPLOSION"], "pop": 94, "note": "Darkness blacker than black and darker than dark, I beseech thee, combine with my deep crimson. The time of awakening cometh... ...EKUSOPUROSHON!"},
+          { "name": "Explosion", "anime": "KonoSuba", "aliases": ["Megumins explosion", "Ekusupuroshon", "Darkness blacker than black and darker than dark, I beseech thee, combine with my deep crimson. The time of awakening cometh... ...EXPLOSION"], "pop": 96, "note": "Darkness blacker than black and darker than dark, I beseech thee, combine with my deep crimson. The time of awakening cometh... ...EKUSOPUROSHON!"},
           { "name": "Steal", "anime": "KonoSuba", "aliases": [], "pop": 83, "note": "STEEEEARRUU" },
           { "name": "E.M.T.", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["EMT", "Emilia-tan Maji Tenshi", "Emilia tan is seriously an angel"], "pop": 70, "note": "subaru to beako no mahou, kashira" },
           { "name": "Field of Flowers", "anime": "Frieren: Beyond Journey's End", "aliases": [], "pop": 39, "note": "Ts beautiful :teary-eyes:" },
@@ -980,7 +980,7 @@
         "id": "d7-2",
         "sector": "ANIME",
         "prompt": "Name an anime that has collaborated with McDonalds",
-        "hint": "Name an anime franchise that has done some sort of collaboration with McDonalds (US, Japan, etc.). This does not include McDonald'",
+        "hint": "Name an anime franchise that has done some sort of collaboration with McDonalds (US, Japan, etc.). This does not include commericials or original net animations that are fully funded by McDonald.",
         "answers": [
           { "name": "Pokémon", "aliases": ["pocket monsters"], "pop": 98, "note": "More times than I can count..." },
           { "name": "My Hero Academia", "aliases": ["mha", "my hero", "boku no hero", "boku no hero academia"], "pop": 75, "note": "You too can enjoy this product..." },
@@ -1009,11 +1009,11 @@
         "prompt": "Name an artist of a song used for either the opening or ending theme for any anime series",
         "hint": "No descriptions or just naming the opening itself. It has to be just the artist.",
         "answers": [
-          { "name": "Yoasobi", "anime": "Oshi No Ko OP 1, etc.", "aliases": [""], "pop": 96, "note": "You never had an original thought." },
-          { "name": "Yorushika", "anime": "Liar Gaem OP 1, etc.", "aliases": [""], "pop": 79, "note": "Yoasobi but more niche and raspy" },
-          { "name": "Paledusk", "anime": "Gachiakuta OP 1, etc.", "aliases": [""], "pop": 55, "note": "Enjoyable 'akuta'" },
-          { "name": "Yuki Chiba", "anime": "JoJo's Bizarre Adventure: Steel Ball Run ED 1, etc.", "aliases": [""], "pop": 18, "note": "Possibly the worst artist of all time." },
-          { "name": "TOOBOE", "anime": "Scum of the Brave OP 1, etc.", "aliases": [""], "pop": 15, "note": "Kenshi Yonezu but more unhinged" },
+          { "name": "Yoasobi", "anime": "Oshi No Ko OP 1", "aliases": [""], "pop": 96, "note": "You never had an original thought." },
+          { "name": "Yorushika", "anime": "Liar Gaem OP 1", "aliases": [""], "pop": 79, "note": "Yoasobi but more niche and raspy" },
+          { "name": "Paledusk", "anime": "Gachiakuta OP 1", "aliases": [""], "pop": 55, "note": "Enjoyable 'akuta'" },
+          { "name": "Yuki Chiba", "anime": "JoJo's Bizarre Adventure: Steel Ball Run ED 1", "aliases": [""], "pop": 18, "note": "Possibly the worst artist of all time." },
+          { "name": "TOOBOE", "anime": "Scum of the Brave OP 1", "aliases": [""], "pop": 15, "note": "Kenshi Yonezu but more unhinged" },
           { "name": "Freddy Mercury", "anime": "The Great Pretender ED 1", "aliases": ["mercury"], "pop": 0, "note": "This ending always hits." }
         ]
       },
