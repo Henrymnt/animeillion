@@ -5,7 +5,7 @@
       {
         "id": "d1-1",
         "sector": "CHARACTER",
-        "prompt": "Name an anime character with white hair and red eyes.",
+        "prompt": "Name an anime character with white hair and red eyes",
         "hint": "The first name, last name, or full name works.",
         "answers": [
           { "name": "Ken Kaneki", "anime": "Tokyo Ghoul", "aliases": ["ken", "kaneki"], "pop": 95, "note": "My condolences, man" },
@@ -40,13 +40,14 @@
           { "name": "Hakudoshi", "anime": "Inuyasha", "aliases": [], "pop": 27, "note": "I would say 'yaaaams' but hes actually a femboy - and also a child" },
           { "name": "Irisviel von Einzbern", "anime": "Fate/Stay Night", "aliases": ["Irisviel"], "pop": 21, "note": "yaaaaams" },
           { "name": "Isla", "anime": "Plastic Memories", "aliases": [], "pop": 15, "note": "SON IM CRINE :sob:" },
+          { "name": "Mob", "anime": "Mob Psycho 100", "aliases": [], "pop": 13, "note": "Only at 100% though" },
           { "name": "Ken Takakura", "anime": "Dandadan", "aliases": ["Okarun", "Takakura"], "pop": 0, "note": "Goofy ahh form, but also mega tuff, I don't know where to stand." }
          ]
       },
       {
         "id": "d1-2",
         "sector": "ANIME",
-        "prompt": "Name a Studio Ghibli film.",
+        "prompt": "Name a Studio Ghibli film",
         "hint": "Films produced by Studio Ghibli (English or Japanese titles accepted).",
         "answers": [
           { "name": "Spirited Away", "aliases": ["sen to chihiro no kamikakushi"], "pop": 98, "note": "2001 Academy Award winner. Top ten emotional" },
@@ -73,6 +74,7 @@
           { "name": "Ocean Waves", "aliases": ["umi ga kikoeru", "i can hear the sea"], "pop": 5, "note": "1993 Ghibli TV film set in Kochi" },
           { "name": "My Neighbor the Yamadas", "aliases": ["houhokekyo tonari no yamada kun"], "pop": 8, "note": "Doodle-y Ghibli classic" },
           { "name": "The Red Turtle", "aliases": ["reddo tatoru aru shima no monogatari"], "pop": 2, "note": "maybe or maybe not ghibli, idk" },
+          { "name": "Lupin III: The Castle of Cagliostro", "aliases": ["lupin", "lupin iii", "the castle of cagliostro"], "pop": 67, "note": "This is not Ghibli, unfortunately." },
           { "name": "Earwig and the Witch", "aliases": ["aya to majou"], "pop": 0, "note": "why does this even exist" }
         ]
       },
@@ -80,7 +82,7 @@
         "id": "d1-3",
         "sector": "CHARACTER",
         "defaultAnime": "Re:Zero − Starting Life in Another World",
-        "prompt": "Name a Re:Zero character.",
+        "prompt": "Name a Re:Zero character",
         "hint": "Anybody with a name.",
         "answers": [
           { "name": "Rem", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 95, "note": "ZERO KARA... subaru-kun" },
@@ -100,30 +102,31 @@
           { "name": "Otto Suwen", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["otto"], "pop": 74, "note": "Pride IF otto is mega tuff" },
           { "name": "Al", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["aldebaran"], "pop": 56, "note": "Subaru, is that you?" },
           { "name": "Natsuki Naoko", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["naoko", "subarus mom"], "pop": 18, "note": "Top ten moms in fiction..." },
+          { "name": "'Character' in Re:Zero", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["R", "e", ":", "Z", "e", "r", "o"], "pop": 67, "note": "Nice try..." },
           { "name": "Natsumi Schwartz", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["natsumi"], "pop": 0, "note": "ouu shi - Also Natsumi Schwartz is a character Natsuki Subaru plays, so by technicality, they are a character in the series." }
         ]
       },
       {
         "id": "d1-4",
         "sector": "ANIME",
-        "prompt": "Name an anime series that contains English lyrics in its opening theme.",
+        "prompt": "Name an anime series that contains English lyrics in its opening theme",
         "hint": "If must contain English lyrics, not just a loanword in Japanese that sounds like an English word. Any season of the show may apply. English covers or any English-ified song that was not part of the official release of the anime are not valid.",
         "answers": [
           { "name": "Cowboy Bebop", "aliases": ["bebop"], "pop": 82, "note": "The bass sounds SOO good" },
           { "name": "Cyberpunk Edgerunners", "aliases": ["Cyberpunk","cp"], "pop": 87, "note": "david" },
           { "name": "Mob Psycho 100", "aliases": ["mob", "mob pyscho"], "pop": 76, "note": "English numbers." },
-          { "name": "Serial Experiments Lain", "aliases": ["lain"], "pop": 94, "note": "and you dont seem to understand" },
           { "name": "Kaiju No. 8", "aliases": ["kaiju no 8"], "pop": 92, "note": "ive seen hell rise" },
           { "name": "One Punch Man", "aliases": ["opm", "wan pan man", "one punch"], "pop": 48, "note": "The first opening has three words: 'One','Punch', and 'HEROOO'" },
           { "name": "Nichijou", "aliases": [], "pop": 19, "note": "Sokuyoku sanjuu percent mainasu / Dakedo (I don't care!) kankei nai sa / Pika pika hikaru I do fall in love! / Kimi wa best best friend! / (Yattaa! Osshaa! You're my friend!) / Sasuga saikyou friend! Hey!" },
           { "name": "KonoSuba", "aliases": ["kono subarashii sekai wo shukufuku wo", "KonoSuba: God's Blessing on This Wonderful World!"], "pop": 8, "note": "We are fantastic dreamer!" },
+          { "name": "Serial Experiments Lain", "aliases": ["lain"], "pop": 67, "note": "And you don't seem to understand... that this isn't niche" },
           { "name": "Onimai: I'm Now Your Sister!", "aliases": ["onimai", "onimai im now your sister", "onimai im your sister now"], "pop": 0, "note": "A sense of wonder..." }
         ]
       },
       {
         "id": "d1-5",
         "sector": "CHARACTER",
-        "prompt": "Name an dog from an anime series.",
+        "prompt": "Name an dog from an anime series",
         "hint": "Any dog, real or anthropomorphic, from any anime series.",
         "answers": [
             { "name": "Bond", "anime": "Spy x Family", "aliases": [], "pop": 92, "note": "borf." },
@@ -134,6 +137,7 @@
             { "name": "Akamaru", "anime": "Naruto", "aliases": [], "pop": 64, "note": "Kiba Inuzuka's dog" },
             { "name": "Shiro", "anime": "Crayon Shin-chan", "aliases": [], "pop": 50, "note": "lmao what is this character design" },
             { "name": "Koro-sensei's Dog Form", "anime": "Assassination Classroom", "aliases": ["Koro-sensei", "koro sensei", "koro"], "pop": 19, "note": "YAAAAAAAAAAAAAAAAAAAAAAMS" },
+            { "name": "Unnamed Dog", "anime": "You Tell Me", "aliases": ["dog", "random dog", "some dog"], "pop": 67, "note": "It could literally have been any dog." },
             { "name": "The Dog from Petting a Dog", "anime": "Petting a Dog", "aliases": ["petting a dog", "petting a dog dog"], "pop": 0, "note": "This show is the only 11/10 in existence, per Heralen. I agree; I am now the Buddha." }
           ]
       }
@@ -145,20 +149,21 @@
       {
         "id": "d2-1",
         "sector": "CHARACTER",
-        "prompt": "Name a femboy from an anime series.",
+        "prompt": "Name a femboy from an anime series",
         "hint": "A male character who dresses like a female character. Possibly, once.",
         "answers": [
           { "name": "Astolfo", "anime": "Fate Series", "aliases": [], "pop": 97, "note": "Yaammmmmms" },
           { "name": "Tan Otori", "anime": "Even the Student Council Has Its Holes!", "aliases": ["tan","otori"], "pop": 56, "note": "Sometimes it takes a man to be 'best girl'" },
           { "name": "Jinta Yadomi", "anime": "Anohana: The Flower We Saw That Day", "aliases": ["jintan", "jinta","yadomi"], "pop": 18, "note": "It happened once, I think..." },
           { "name": "Yu Ishigami", "anime": "Kaguya-sama: Love is War", "aliases": ["yu","ishigami"], "pop": 8, "note": "Holy tuff" },
+          { "name": "Osana Najimi", "anime": "Komi Can't Communicate", "aliases": ["osana", "najimi"], "pop": 67, "note": "Not confirmed to be a boy or a girl- and you thought" },
           { "name": "Subaru Natsuki", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["Natsuki Subaru", "Natsumi Schwartz","Natsumi","Schwartz","Subaru","Natsuki"], "pop": 0, "note": "Best girl." }
          ]
       },
       {
-        "id": "d1-2",
+        "id": "d2-2",
         "sector": "ABILITY",
-        "prompt": "Name a stand in JoJo's Bizarre Adventure.",
+        "prompt": "Name a stand in JoJo's Bizarre Adventure",
         "hint": "A supernatural ability possessed by a character in the series- including all spin-offs, side stories, or adaptations.",
         "answers": [
           { "name": "Star Platinum", "aliases": [], "pop": 91, "note": "Super iconic" },
@@ -169,9 +174,9 @@
          ]
       },
       {
-        "id": "d1-3",
+        "id": "d2-3",
         "sector": "ANIME",
-        "prompt": "Name an anime where the protagonist is unable to use magic in a magical world.",
+        "prompt": "Name an anime where the protagonist is unable to use magic in a magical world",
         "hint": "Pretty awesome trope.",
         "answers": [
           { "name": "Mashle", "aliases": ["mash", "masshuru"], "pop": 92, "note": "You never had an original thought." },
@@ -182,22 +187,24 @@
         ]
       },
       {
-        "id": "d1-4",
+        "id": "d2-4",
         "sector": "ANIME",
-        "prompt": "Name an idol anime series.",
+        "prompt": "Name an idol anime series",
         "hint": "Japanese animated shows centered on characters who perform as pop idols through singing, dancing, or public appearances.",
         "answers": [
-          { "name": "'Oshi No Ko'", "aliases": ["oshi"], "pop": 94, "note": "'It's only good when they're blood related!' - Yuki Suou" },
-          { "name": "Umamusume: Pretty Derby", "aliases": ["umamusu", "umamusume","pretty derby"], "pop": 78, "note": "'Special Week looks r******' - Gavin" },
-          { "name": "Love Live!", "aliases": ["rabu raibu"], "pop": 86, "note": "Idol anime classic" },
+          { "name": "'Oshi No Ko'", "aliases": ["oshi"], "pop": 93, "note": "'It's only good when they're blood related!' - Yuki Suou" },
+          { "name": "Umamusume: Pretty Derby", "aliases": ["umamusu", "umamusume","pretty derby"], "pop": 76, "note": "'Special Week looks r*****d' - Gavin" },
+          { "name": "Umamusume: Cinderlla Gray", "aliases": ["cinderella gray"], "pop": 62, "note": "umamusume with a less silly looking character" },
+          { "name": "Love Live!", "aliases": ["rabu raibu"], "pop": 83, "note": "Idol anime classic" },
           { "name": "Aikatsu Stars!", "aliases": ["aikatsu", "aidoru katsudou stars", "aidoru katsudou"], "pop": 35, "note": "'Fire' moment-" },
+          { "name": "Idol", "aliases": ["bocchi"], "pop": 67, "note": "Not an idol show." },
           { "name": "Cosmic Princess Kaguya!", "aliases": ["cpk", "chou kaguya hime"], "pop": 0, "note": "Genuinely so peak" }
         ]
       },
       {
-        "id": "d1-5",
+        "id": "d2-5",
         "sector": "PERSON",
-        "prompt": "Name an anime YouTube channel or streamer with more than 10k followers.",
+        "prompt": "Name an anime YouTube channel or streamer with more than 10k followers",
         "hint": "Anyone with a account on YouTube, Tiktok, Twitch, or Instagram.",
         "answers": [
             { "name": "TheAnimeMen", "aliases": ["the anime men"], "pop": 92, "note": "Peak music videos :D" },
@@ -216,7 +223,7 @@
       {
         "id": "d3-1",
         "sector": "CHARACTER",
-        "prompt": "Name a hero from One Punch Man.",
+        "prompt": "Name a hero from One Punch Man",
         "hint": "Anyone in an official hero registry.",
         "answers": [
           { "name": "Saitama", "anime": "One Punch Man", "aliases": ["caped baldy", "one punch man"], "pop": 95, "note": "Bald guy." },
@@ -242,7 +249,7 @@
       {
         "id": "d3-2",
         "sector": "SITE",
-        "prompt": "Name an anime streaming service.",
+        "prompt": "Name an anime streaming service",
         "hint": "A platform for watching anime online.",
         "answers": [
           { "name": "Crunchyroll", "aliases": [], "pop": 97, "note": "You never had an original thought." },
@@ -264,7 +271,7 @@
       {
         "id": "d3-3",
         "sector": "CHARACTER",
-        "prompt": "Name a Pokémon.",
+        "prompt": "Name a Pokémon",
         "hint": "Any Pokémon from any generation or media (as listed in the Pokedex). Think of unknown ones.",
         "answers": [
           { "name": "Pikachu", "anime": "Pokémon", "aliases": ["pika"], "pop": 100, "note": "I also have an electronic mouse." },
@@ -277,7 +284,7 @@
       {
         "id": "d3-4",
         "sector": "GROUP",
-        "prompt": "Name a terrorist or criminal organization in an anime series.",
+        "prompt": "Name a terrorist or criminal organization in an anime series",
         "hint": "Any group or organization in an anime that can be classified as a terrorist or criminal organization.",
         "answers": [
           { "name": "Akatsuki", "anime": "Naruto", "aliases": [], "pop": 92, "note": "Tourist answer." },
@@ -290,7 +297,7 @@
       {
         "id": "d3-5",
         "sector": "ANIME",
-        "prompt": "Name an upcoming anime (accurate as of December 2026).",
+        "prompt": "Name an upcoming anime (accurate as of December 2026)",
         "hint": "Any season of anime that has not premiered and has been announced to be in production according to MyAnimeList (with exceptions). Future seasons/specials of existing/completed series count as well.",
         "answers": [
             { "name": "Mashle: Magic and Muscles Season 3: The Tri-Magicathlon Divine Visionary Final Exam Arc", "aliases": ["mashle", "mashle season 3", "the trimagicathlon divine visionary final exam arc"], "pop": 73, "note": "It premieres on January 9, 2027." },
@@ -309,49 +316,51 @@
       {
         "id": "d4-1",
         "sector": "CHARACTER",
-        "prompt": "Name a demon from Demon Slayer.",
+        "prompt": "Name a demon from Demon Slayer",
         "hint": "A demon.",
         "answers": [
           { "name": "Muzan Kibutsuji", "anime": "Demon Slayer", "aliases": ["Muzan","kibutsuji"], "pop": 90, "note": "Michael Jackson look-alike - HEE HEE" },
           { "name": "Nezuko Kamado", "anime": "Demon Slayer", "aliases": ["nezuko", "kamado"], "pop": 97, "note": "ouu shi" },
-          { "name": "Tanjiro Kamado", "anime": "Demon Slayer", "aliases": ["tanjiro"], "pop": 65, "note": "Muzan juiced up my boi." },
+          { "name": "Yushiro", "anime": "Demon Slayer", "aliases": [], "pop": 49, "note": "Fellow simper for Lady Tamayo" },
           { "name": "Shizu Shinazugawa", "anime": "Demon Slayer", "aliases": ["shizu", "genyas mother", "sanemis mother", "shinazugawas mother"], "pop": 8, "note": "Sanemi and Genya's mother" },
+           { "name": "Tanjiro Kamado", "anime": "Demon Slayer", "aliases": ["tanjiro"], "pop": 67, "note": "Muzan juiced up my boi." },
           { "name": "Chachamaru", "anime": "Demon Slayer", "aliases": ["lady tamayos cat", "tamayos cat", "tamayos demon cat"], "pop": 0, "note": "Lady Tamayo's cat-turned-demon-cat, the only known 'non-humanoid' demon. #2 only to Chomusuke." }
          ]
       },
       {
         "id": "d4-2",
         "sector": "ITEM",
-        "prompt": "Name a sword from an anime series.",
+        "prompt": "Name a sword from an anime series",
         "hint": "Any item treated as a blade canonically.",
         "answers": [
-          { "name": "Sword", "anime": "You Tell Me", "aliases": [], "pop": 100, "note": "An arbitrary sword, located somewhere in some anime." },
           { "name": "Tanjiro's Black Nichirin Sword", "anime": "Demon Slayer", "aliases": ["tanjiros sword", "nichirin sword", "nichirin blade", "color changing sword", "tanjiros nichirin sword", "nichirin"], "pop": 94, "note": "rip (x4)" },
           { "name": "Dragon Sword Reid", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["reid", "reinhards sword", "reinhard van astreas sword", "astreas sword", "sword saints sword"], "pop": 48, "note": "Reinhard: (I'm gonna put my hand on the dragon sword so I look like a professional) | Sword: Subaru has been judged worthy. | Reinhard: " },
           { "name": "Excalibur", "anime": "Fate Series", "aliases": ["sword of promised victory", "artoria pendragons sword", "artorias sword", "pendragons sword"], "pop": 88, "note": "Artoria Pendragon's sword" },
           { "name": "Chunchunmaru", "anime": "KonoSuba", "aliases": ["kazumas sword", "kazuma satous sword"], "pop": 61, "note": "Kazuma Satou's sword - brought to you by Megumin the exploder" },
           { "name": "Kensuke", "anime": "Dungeon Meshi", "aliases": ["Laios's sword"], "pop": 46, "note": "Laios's sword is actually a living colony of mollusk monsters mimicking a blade." },
+          { "name": "Sword", "anime": "You Tell Me", "aliases": [], "pop": 67, "note": "An arbitrary sword, located somewhere in some anime." },
           { "name": "Jugan Sword", "anime": "Mob Psycho 100", "aliases": ["Yusuke Sakurais sword", "sakurais sword"], "pop": 0, "note": "A plastic sword wielded by Yusuke Sakurai during the 7th Division arc. A mere illusion of superiority." }
          ]
       },
       {
         "id": "d4-3",
         "sector": "ANIME",
-        "prompt": "Name an isekai with a female protagonist.",
-        "hint": "An anime series where the main character is a female who is transported to another world or dimension.",
+        "prompt": "Name an isekai with a female protagonist",
+        "hint": "An anime series where (one of) the main character is a female who is transported to another world or dimension.",
         "answers": [
           { "name": "Sword Art Online", "aliases": ["sao", "saol", "sword art"], "pop": 89, "note": "You never had an original thought." },
           { "name": "So I'm a Spider, So What?", "aliases": ["so im a spider so what", "spider isekai", "kumo desu ga nanika"], "pop": 55, "note": "spider go brrrr" },
           { "name": "Inuyasha", "aliases": [], "pop": 74, "note": "Yeah, it's an isekai." },
           { "name": "Ascendance of a Bookworm", "aliases": ["honzuki no gekokujou", "honzuki no gekokujouL shisho ni naru tame ni wa shudan o erandeiraremasen"], "pop": 68, "note": "This show's opening theme is better than sex." },
           { "name": "Saving 80,000 Gold in Another World for My Retirement", "aliases": ["rougo ni sonaete isekai de 8-manmai no kinka wo tamemasu", "rougo 8-man"], "pop": 10, "note": "Not, not enjoyable, I guess." },
+          { "name": "That Time I got Reincarnated as a Slime", "aliases": ["ttigraas", "tensura"], "pop": 67, "note": "I guess Rimuru inhabits a female body, but this one is too borderline." },
           { "name": "Spirited Away", "aliases": ["sen to chihiro no kamikakushi"], "pop": 0, "note": "Spirited Away revolves around a girl who accidentally gets transported into a spirit world, so yes, it is an isekai." }
         ]
       },
       {
         "id": "d4-4",
         "sector": "ANIME",
-        "prompt": "Name an anime series with irregular episode times (outside 20-30 minutes per episode, excluding movies, one-shots, and specials).",
+        "prompt": "Name an anime series with irregular episode times (outside 20-30 minutes per episode, excluding movies, one-shots, and specials)",
         "hint": "Any anime series that has episodes that are shorter than 20 minutes or longer than 30 minutes, as stated above (according to MyAnimeList).",
         "answers": [
           { "name": "Hellsing Ultimate", "aliases": [], "pop": 75, "note": "~50 minutes per episode, unlike the original series." },
@@ -359,13 +368,14 @@
           { "name": "Rilakkuma", "aliases": ["rillakuma"], "pop": 12, "note": "~1 minutes per episode. baer." },
           { "name": "Isekai Quartet", "aliases": [], "pop": 77, "note": "~12 minutes per episode. Enjoyable garbo, per Heralen" },
           { "name": "The Disastrous Life of Saiki K.", "aliases": ["saiki k", "saiki", "saiki kusuo no psinan"], "pop": 94, "note": "~5 minutes per episode. Strange." },
+          { "name": "Re:Zero - Starting Life in Another World", "aliases": ["rezero"], "pop": 67, "note": "I mean, they go over 30 minutes sometimes." },
           { "name": "Re:Zero - Starting Life in Another World - Director's Cut", "aliases": ["rezero directors cut", "re zero directors cut"], "pop": 0, "note": "woah. another re:zero reference - this guy must like re:zero." }
         ]
       },
       {
         "id": "d4-5",
         "sector": "CHARACTER",
-        "prompt": "Name a being (by name, not title) who explicitly represents one of the seven deadly sins in an anime franchise.",
+        "prompt": "Name a being (by name, not title) who explicitly represents one of the seven deadly sins in an anime franchise",
         "hint": "The character must hold a title corresponding to a sin: pride, wrath, gluttony, greed, lust, sloth, and envy. Including all official spin-offs. ",
         "answers": [
             { "name": "Typhon", "anime": "Re:Zero − Starting Life in Another World", "aliases": [], "pop": 61, "note": "Yet another victim of Subaru, the lolimancer" },
@@ -396,13 +406,13 @@
             { "name": "Gowther", "anime": "The Seven Deadly Sins", "aliases": ["goat sin gowther"], "pop": 75, "note": "" },
             { "name": "Merlin", "anime": "The Seven Deadly Sins", "aliases": ["boar sin merlin"], "pop": 80, "note": "" },
             { "name": "Escanor", "anime": "The Seven Deadly Sins", "aliases": ["lion sin escanor"], "pop": 86, "note": "Top ten tuff" },
-            { "name": "Wrath", "anime": "Fullmetal Alchemist / Full Metal Alchemist Brotherhood", "aliases": ["king bradley", "the furious"], "pop": 78, "note": "You might have just typed the sin, for all I know." },
-            { "name": "Pride", "anime": "Fullmetal Alchemist / Full Metal Alchemist Brotherhood", "aliases": ["selim bradley"], "pop": 77, "note": "You might have just typed the sin, for all I know." },
-            { "name": "Lust", "anime": "Fullmetal Alchemist / Full Metal Alchemist Brotherhood", "aliases": ["the lascivious"], "pop": 77, "note": "You might have just typed the sin, for all I know." },
-            { "name": "Gluttony", "anime": "Fullmetal Alchemist / Full Metal Alchemist Brotherhood", "aliases": [], "pop": 75, "note": "You might have just typed the sin, for all I know." },
-            { "name": "Sloth", "anime": "Fullmetal Alchemist / Full Metal Alchemist Brotherhood", "aliases": [], "pop": 75, "note": "You might have just typed the sin, for all I know." },
-            { "name": "Envy", "anime": "Fullmetal Alchemist / Full Metal Alchemist Brotherhood", "aliases": [], "pop": 75, "note": "You might have just typed the sin, for all I know." },
-            { "name": "Greed", "anime": "Fullmetal Alchemist / Full Metal Alchemist Brotherhood", "aliases": ["greeling"], "pop": 76, "note": "You might have just typed the sin, for all I know." },
+            { "name": "Wrath", "anime": "Fullmetal Alchemist / Full Metal Alchemist Brotherhood", "aliases": ["king bradley", "the furious"], "pop": 67, "note": "You might have just typed the sin, for all I know." },
+            { "name": "Pride", "anime": "Fullmetal Alchemist / Full Metal Alchemist Brotherhood", "aliases": ["selim bradley"], "pop": 67, "note": "You might have just typed the sin, for all I know." },
+            { "name": "Lust", "anime": "Fullmetal Alchemist / Full Metal Alchemist Brotherhood", "aliases": ["the lascivious"], "pop": 67, "note": "You might have just typed the sin, for all I know." },
+            { "name": "Gluttony", "anime": "Fullmetal Alchemist / Full Metal Alchemist Brotherhood", "aliases": [], "pop": 67, "note": "You might have just typed the sin, for all I know." },
+            { "name": "Sloth", "anime": "Fullmetal Alchemist / Full Metal Alchemist Brotherhood", "aliases": [], "pop": 67, "note": "You might have just typed the sin, for all I know." },
+            { "name": "Envy", "anime": "Fullmetal Alchemist / Full Metal Alchemist Brotherhood", "aliases": [], "pop": 67, "note": "You might have just typed the sin, for all I know." },
+            { "name": "Greed", "anime": "Fullmetal Alchemist / Full Metal Alchemist Brotherhood", "aliases": ["greeling"], "pop": 67, "note": "You might have just typed the sin, for all I know." },
             { "name": "Lucemon", "anime": "Digimon", "aliases": ["Lucemon falldown mode"], "pop": 14, "note": "" },
             { "name": "Fate Graphite", "anime": "Berserk of Gluttony", "aliases": [], "pop": 31, "note": "" },
             { "name": "Lawless", "anime": "Servamp", "aliases": ["hyde"], "pop": 18, "note": "" },
@@ -427,20 +437,21 @@
       {
         "id": "d5-1",
         "sector": "ANIME",
-        "prompt": "Name an anime.",
+        "prompt": "Name an anime",
         "hint": "Any show listed on MyAnimeList.",
         "answers": [
           { "name": "The Apothecary Diaries", "aliases": ["apothecary diaries", "kusuriya no hitorigoto"], "pop": 92, "note": "Maomao is awesome." },
           { "name": "World Trigger", "aliases": [], "pop": 76, "note": "Batman, is that you?" },
           { "name": "Armed Girl's Machiavellianism", "aliases": ["armed girls", "machiavellianism", "busou shoujo machiavellianism"], "pop": 55, "note": "I LOVE THIS SHOW its so goofy" },
           { "name": "Sakurada Reset", "aliases": ["sagrada reset"], "pop": 32, "note": "11d chess ahh anime" },
+          { "name": "Petting a Dog", "aliases": [], "pop": 4, "note": "This show is the only 11/10 in existence, per Heralen. I agree; I am now the Buddha." },
           { "name": "Big Mac to, Susume", "aliases": ["big mac", "big mac anime", "big mac to susume", "suzume big mac", "suzume big mac ad", "suzume no tokimari x mcdonald's", "suzume mcdonalds ad"], "pop": 0, "note": "The indisputable greatest anime of all time. ba bum bum bam bum" }
          ]
       },
       {
         "id": "d5-2",
         "sector": "COMPANY",
-        "prompt": "Name a company that has partnered with My Hero Academia.",
+        "prompt": "Name a company that has partnered with My Hero Academia",
         "hint": "Official licensed partners, that is.",
         "answers": [
           { "name": "Fortnite / Epic Games", "aliases": ["epic games", "fortnite"], "pop": 90, "note": "Yeah, no shi. They partner with everyone." },
@@ -453,7 +464,7 @@
       {
         "id": "d5-3",
         "sector": "CHARACTER",
-        "prompt": "Name a black anime character.",
+        "prompt": "Name a black anime character",
         "hint": "Must have a dark skin complexion (no fur, unfortunately).",
         "answers": [
           { "name": "Yoruichi Shihoin", "anime": "Bleach", "aliases": ["yoruichi", "shihoin"], "pop": 88, "note": "yaaaams" },
@@ -466,12 +477,12 @@
       {
         "id": "d5-4",
         "sector": "CHARACTER",
-        "prompt": "Name an high school teacher or mentor in an anime series.",
+        "prompt": "Name an high school teacher or mentor in an anime series",
         "hint": "Anyone who works at a high school or mentors high school students in any anime.",
         "answers": [
           { "name": "Koro-sensei", "anime": "Assassination Classroom", "aliases": [], "pop": 92, "note": "1-ball, is that you?" },
           { "name": "Shota Aizawa", "anime": "My Hero Academia", "aliases": ["aizawa", "eraser head","aizawa sensei"], "pop": 83, "note": "nomu cooked his dry-eyed russell brand looking ahh" },
-          { "name": "Mr. Kimura", "anime": "Azumanga Daioh", "aliases": ["kimura", "kimura sensei"], "pop": 67, "note": "he likes high school girls, thats why" },
+          { "name": "Mr. Kimura", "anime": "Azumanga Daioh", "aliases": ["kimura", "kimura sensei"], "pop": 68, "note": "he likes high school girls, thats why" },
           { "name": "Shin Yasuda", "anime": "Horimiya", "aliases": ["yasuda sensei"], "pop": 31, "note": "another funny pdf (for legal reasons thats a joke)" },
           { "name": "Nasa Yuzaki", "anime": "Tonikaku Kawaii", "aliases": ["nasa", "mr yuzaki", "yuzaki sensei"], "pop": 0, "note": "TONIKAKU KAWAII REFERENCE OH MY GAWWWWWWD" }
         ]
@@ -479,7 +490,7 @@
       {
         "id": "d5-5",
         "sector": "CATEGORY",
-        "prompt": "Name a genre or tag on AniList.",
+        "prompt": "Name a genre or tag on AniList",
         "hint": "Tags/genres are used to categorize anime. There are exactly 381, as of December 2026. I have every last one listed in the database - you won't have to worry about the AI check.",
         "answers": [
           { "name": "Action", "aliases": [], "pop": 98, "note": "Focuses on physical combat, fast-paced sequences, and high-stakes conflict." },
@@ -527,7 +538,7 @@
           { "name": "Anti-Hero", "aliases": [], "pop": 83, "note": "Led by a protagonist who lacks conventional heroic traits like idealism or morality." },
           { "name": "Archery", "aliases": ["Kyudo"], "pop": 44, "note": "Focuses on the sport or martial discipline of shooting arrows with a bow." },
           { "name": "Aromantic", "aliases": ["Aro"], "pop": 26, "note": "Features characters who experience little to no romantic attraction." },
-          { "name": "Arranged Marriage", "aliases": ["Betrothed"], "pop": 67, "note": "Centers on a marriage planned by families or political entities rather than personal choice." },
+          { "name": "Arranged Marriage", "aliases": ["Betrothed"], "pop": 68, "note": "Centers on a marriage planned by families or political entities rather than personal choice." },
           { "name": "Artificial Intelligence", "aliases": ["AI"], "pop": 73, "note": "Explores sentient software, autonomous machines, and machine consciousness." },
           { "name": "Asexual", "aliases": ["Ace"], "pop": 27, "note": "Features characters who experience little to no sexual attraction." },
           { "name": "Assassins", "aliases": ["Hitmen"], "pop": 79, "note": "Focuses on professional killers contracted to eliminate specific targets." },
@@ -582,7 +593,7 @@
           { "name": "Cosplay", "aliases": [], "pop": 63, "note": "Centers on dressing up and crafting costumes to portray fictional characters." },
           { "name": "Cowboys", "aliases": ["Western"], "pop": 44, "note": "Features frontier themes, gunslingers, cattle herders, or space-western aesthetics." },
           { "name": "Crafts", "aliases": ["DIY", "Handicrafts"], "pop": 37, "note": "Focuses on making items by hand, such as woodworking, sewing, or pottery." },
-          { "name": "Creature Taming", "aliases": ["Monster Catching"], "pop": 67, "note": "Involves befriending, capturing, or raising monsters and wild creatures." },
+          { "name": "Creature Taming", "aliases": ["Monster Catching"], "pop": 68, "note": "Involves befriending, capturing, or raising monsters and wild creatures." },
           { "name": "Crime", "aliases": [], "pop": 82, "note": "Focuses on illegal acts, criminal investigations, heists, or the criminal underworld." },
           { "name": "Criminal Organization", "aliases": ["Syndicate"], "pop": 74, "note": "Centers on structured groups engaged in large-scale illegal enterprises." },
           { "name": "Crossdressing", "aliases": ["Gender Bender"], "pop": 73, "note": "Features characters wearing clothing traditionally associated with a different gender." },
@@ -627,7 +638,7 @@
           { "name": "Exorcism", "aliases": [], "pop": 72, "note": "Focuses on specialists banishing evil spirits or demons from people and places." },
           { "name": "Fairy", "aliases": ["Fae"], "pop": 55, "note": "Features small, magical nature spirits from folklore and fantasy." },
           { "name": "Fairy Tale", "aliases": ["Folktale"], "pop": 59, "note": "Adapts or draws heavily from classic folklore, fables, and bedtime stories." },
-          { "name": "Fake Relationship", "aliases": ["Fake Dating"], "pop": 67, "note": "Two characters pretend to be a romantic couple for mutual benefit before catching real feelings." },
+          { "name": "Fake Relationship", "aliases": ["Fake Dating"], "pop": 68, "note": "Two characters pretend to be a romantic couple for mutual benefit before catching real feelings." },
           { "name": "Family Life", "aliases": [], "pop": 78, "note": "Centers on daily dynamics, bonds, and responsibilities within a household." },
           { "name": "Fashion", "aliases": [], "pop": 49, "note": "Focuses on clothing design, styling, modeling, and personal expression through dress." },
           { "name": "Female Harem", "aliases": ["Harem"], "pop": 85, "note": "Features a protagonist surrounded by three or more female romantic interests." },
@@ -685,7 +696,7 @@
           { "name": "Karuta", "aliases": [], "pop": 46, "note": "Centers on the competitive Japanese poetry card-slapping game." },
           { "name": "Kemonomimi", "aliases": ["Animal Ears"], "pop": 79, "note": "Features human characters with animal ears and tails." },
           { "name": "Kids", "aliases": ["Kodomo"], "pop": 72, "note": "Aimed primarily at young children with simple, accessible morals and humor." },
-          { "name": "Kingdom Management", "aliases": ["Nation Building"], "pop": 67, "note": "Focuses on governing a territory, managing resources, diplomacy, and infrastructure." },
+          { "name": "Kingdom Management", "aliases": ["Nation Building"], "pop": 68, "note": "Focuses on governing a territory, managing resources, diplomacy, and infrastructure." },
           { "name": "Konbini", "aliases": ["Convenience Store"], "pop": 35, "note": "Centers around working at or frequenting a Japanese convenience store." },
           { "name": "Kuudere", "aliases": [], "pop": 74, "note": "Features a character who appears cool, blunt, and emotionless on the outside, yet caring inside." },
           { "name": "Lacrosse", "aliases": [], "pop": 18, "note": "Centers on the team sport of lacrosse." },
@@ -710,7 +721,7 @@
           { "name": "Medieval", "aliases": ["Middle Ages"], "pop": 83, "note": "Set in an era resembling the European Middle Ages with knights, castles, and feudalism." },
           { "name": "Memory Manipulation", "aliases": ["Memory Wipe"], "pop": 63, "note": "Characters have their memories artificially erased, altered, or implanted." },
           { "name": "Mermaid", "aliases": ["Merman"], "pop": 48, "note": "Features aquatic mythical beings with human upper bodies and fish tails." },
-          { "name": "Meta", "aliases": ["Fourth Wall"], "pop": 67, "note": "Self-referential storytelling that breaks the fourth wall or mocks medium tropes." },
+          { "name": "Meta", "aliases": ["Fourth Wall"], "pop": 68, "note": "Self-referential storytelling that breaks the fourth wall or mocks medium tropes." },
           { "name": "Metal Music", "aliases": ["Heavy Metal"], "pop": 40, "note": "Features heavy metal bands, loud guitar riffs, and metalhead culture." },
           { "name": "Middle East", "aliases": [], "pop": 33, "note": "Set in or heavily inspired by Middle Eastern geography, history, and culture." },
           { "name": "Military", "aliases": ["Army", "Warfare"], "pop": 82, "note": "Focuses on armed forces, soldiers, rank structures, and tactical operations." },
@@ -774,7 +785,7 @@
           { "name": "Rescue", "aliases": [], "pop": 47, "note": "Centers on emergency search-and-rescue operations saving people from peril." },
           { "name": "Restaurant", "aliases": ["Cafe"], "pop": 68, "note": "Set in an eatery, cafe, or diner, focusing on staff and regular customers." },
           { "name": "Revenge", "aliases": ["Vengeance"], "pop": 85, "note": "Driven by a protagonist's quest to retaliate against those who wronged them." },
-          { "name": "Reverse Isekai", "aliases": [], "pop": 67, "note": "Characters from a fantasy or alternate world are transported into modern Earth." },
+          { "name": "Reverse Isekai", "aliases": [], "pop": 68, "note": "Characters from a fantasy or alternate world are transported into modern Earth." },
           { "name": "Robots", "aliases": ["Androids"], "pop": 76, "note": "Features human-sized autonomous machines, androids, and robotic companions." },
           { "name": "Rock Music", "aliases": [], "pop": 68, "note": "Centers on rock bands, electric guitars, live gigs, and rock-and-roll culture." },
           { "name": "Rotoscoping", "aliases": [], "pop": 38, "note": "Animation created by tracing over live-action film footage frame by frame." },
@@ -793,7 +804,7 @@
           { "name": "Short-Form Chapter", "aliases": [], "pop": 54, "note": "Manga or comics released in brief, bite-sized chapters." },
           { "name": "Shoujo", "aliases": [], "pop": 88, "note": "Targeted primarily at young and adolescent girls, often emphasizing romance and emotion." },
           { "name": "Shounen", "aliases": [], "pop": 96, "note": "Targeted primarily at young and adolescent boys, often emphasizing action and friendship." },
-          { "name": "Shrine Maiden", "aliases": ["Miko"], "pop": 67, "note": "Features traditional Japanese Shinto shrine attendants in red-and-white attire." },
+          { "name": "Shrine Maiden", "aliases": ["Miko"], "pop": 68, "note": "Features traditional Japanese Shinto shrine attendants in red-and-white attire." },
           { "name": "Skateboarding", "aliases": [], "pop": 37, "note": "Centers on street skating, skateparks, tricks, and skateboarding culture." },
           { "name": "Skeleton", "aliases": ["Undead"], "pop": 55, "note": "Features animated skeletal beings or undead protagonists." },
           { "name": "Slapstick", "aliases": ["Physical Comedy"], "pop": 76, "note": "Relies on exaggerated physical humor, pratfalls, and cartoon violence." },
@@ -873,7 +884,7 @@
       {
         "id": "d6-1",
         "sector": "ITEM",
-        "prompt": "Name something a weeb might buy at an anime convention.",
+        "prompt": "Name something a weeb might buy at an anime convention",
         "hint": "A good or service. It must be a general term, not specific to any anime. For example, the entry 'Rem Keychain' would just default to 'Keychain'.",
         "answers": [
           { "name": "Body Pillow", "aliases": [], "pop": 70, "note": "We are ALL getting the Saitama body pillow. Rem is peak too i guess" },
@@ -881,35 +892,37 @@
           { "name": "Keychain", "aliases": [], "pop": 93, "note": "Couldn't you have picked a even slightly nicher option?" },
           { "name": "Mystery Bag", "aliases": ["mystery grab bag", "Fukubukuro"], "pop": 53, "note": "99% of gamblers quit before they win big -  PIRATE TOKEN TIME" },
           { "name": "Doujinshi", "aliases": ["self published manga", "fan made comics"], "pop": 18, "note": "Either wholesome or the most vile shi you will ever read" },
+          { "name": "Deodorant", "aliases": [""], "pop": 67, "note": "They probably need it." },
+          { "name": "Shower", "aliases": ["bath"], "pop": 67, "note": "They probably need it." },
           { "name": "Parking Pass", "aliases": ["parking", "parking spot", "parking ticket", "convention parking", "garage parking", "valet"], "pop": 0, "note": "I'd be surprised if some of the people attending anime conventions can ever get out of their car." }     
         ]
       },
       {
         "id": "d6-2",
         "sector": "CHARACTER",
-        "prompt": "Name a survivor of Truck-kun.",
+        "prompt": "Name a survivor of Truck-kun",
         "hint": "Those who have achieved the impossible - getting hit by a truck and surviving (without having to be resurrected or reincarnated).",
         "answers": [
-          { "name": "Nasa Yuzaki", "anime": "Tonikaku Kawaii", "aliases": ["nasa"], "pop": 68, "note": "TONIKAKU KAWAII REFERENCE OH MY GAWWWWWWD" },
           { "name": "Rikka Sakuragawa", "anime": "In/Spectre", "aliases": ["rikka", "sakuragawa"], "pop": 35, "note": "The cane is mega tuff" },
           { "name": "Fuuka Akitsuki", "anime": "Fuuka", "aliases": ["fuuka"], "pop": 18, "note": "Almost gave us the Clannad treatment" },
           { "name": "'Mob' Shigeo Kageyama ", "anime": "Mob Psycho 100", "aliases": ["mob", "shigeo", "shigeo kageyama"], "pop": 57, "note": "No one ever thinks of this. Also that truck-kun is responsible for like 500 million dollars worth of damage." },
           { "name": "Yousuke Shibazaki", "anime": "Uncle from Another World", "aliases": ["yousuke", "shibazaki", "uncle from another world", "ojisan"], "pop": 45, "note": "goated chud" },
           { "name": "Gintoki Sakata", "anime": "Gintama", "aliases": ["gintoki"], "pop": 65, "note": "freaky friday / your name ahh plotline" },
           { "name": "Toshiro Hijikata", "anime": "Gintama", "aliases": ["toshiro", "hijikata"], "pop": 55, "note": "freaky friday / your name ahh plotline" },
-          { "name": "Mai Sakurajima", "anime": "Bunny Girl Senpai", "aliases": ["mai"], "pop": 33, "note": "Technically speaking yes, so ill let it slide. also top ten sad moments in history" },
+          { "name": "Nasa Yuzaki", "anime": "Tonikaku Kawaii", "aliases": ["nasa"], "pop": 67, "note": "TONIKAKU KAWAII REFERENCE OH MY GAWWWWWWD" },
+          { "name": "Mai Sakurajima", "anime": "Bunny Girl Senpai", "aliases": ["mai"], "pop": 67, "note": "Technically speaking yes, but she actually dies in that timeline. also top ten sad moments in history" },
           { "name": "Pickle", "anime": "Baki", "aliases": [], "pop": 0, "note": "Absolutely demolished Truck-kun. Pickle is who Tsukasa (from the big Stone) thinks he is." }
          ]
       },
       {
         "id": "d6-3",
         "sector": "ANIME",
-        "prompt": "Name an an anime with only one word in its title.",
+        "prompt": "Name an anime with only one word in its title",
         "hint": "Either the English or Japanese title. Japanese abbreviations (like KonoSuba or ToniKawa) do not count. Think short, very short.",
         "answers": [
           { "name": "Erased", "aliases": [], "pop": 81, "note": "ts so peak. Also, I don't know how they managed to shorten 'Boku dake ga Inai Machi' to 'Erased'" }, 
           { "name": "86", "aliases": ["Eighty-six"], "pop": 76, "note": "Numbers count too." },
-          { "name": "Mushishi", "aliases": [], "pop": 67, "note": "Socrates level pull" },
+          { "name": "Mushishi", "aliases": [], "pop": 68, "note": "Socrates level pull" },
           { "name": "Mononoke", "aliases": [], "pop": 32, "note": "Not Princess Mononoke, LSD Mononoke" },
           { "name": "X", "aliases": ["x"], "pop": 0, "note": "(formerly known as Twitter)" }    
         ]
@@ -917,7 +930,7 @@
       {
         "id": "d6-4",
         "sector": "SITE",
-        "prompt": "Name an site where you can rank anime.",
+        "prompt": "Name a site where you can rank anime",
         "hint": "Any site where you can (or could) assign ratings to anime series through intentional features (so no Excel).",
         "answers": [
           { "name": "TierMaker", "aliases": ["tierlist", "tierlist maker"], "pop": 45, "note": "S, A, B, C, D, and F tiers and all that jazz" },
@@ -925,6 +938,8 @@
           { "name": "MyAnimeList", "aliases": [], "pop": 93, "note": "Can't go wrong with good ol' MyAnimeList." },
           { "name": "IMDb", "aliases": [], "pop": 75, "note": "The Internet Movie Database (as that is what it stands for)" },
           { "name": "Crunchyroll", "aliases": [], "pop": 17, "note": "You can rate anime on a five-star scale on Crunchyroll." },
+          { "name": "Animepahe", "aliases": [], "pop": 8, "note": "shhhhhhhhh" },
+          { "name": "Excel", "aliases": [], "pop": 67, "note": "I SAID NO EXCEL" },
           { "name": "Google", "aliases": [], "pop": 0, "note": "Although discontinued after September 12, 2026, Google once allowed you to assign a thumbs-up or thumbs-down rating to shows if you searched them up." }
         ]
       },
@@ -932,10 +947,10 @@
         "id": "d6-5",
         "sector": "CHARACTER",
         "prompt": "Name anime protagonist.",
-        "hint": "Any protagonist from any anime listed on MyAnimeList.",
+        "hint": "Any protagonist from any anime listed on MyAnimeList",
         "answers": [
           { "name": "Naruto Uzumaki", "anime": "Naruto", "aliases": ["naruto"], "pop": 99, "note": "You never had an original thought." },  
-          { "name": "Nasa Yuzaki", "anime": "Tonikaku Kawaii", "aliases": ["nasa"], "pop": 68, "note": "TONIKAKU KAWAII REFERENCE RAAAAAAAAAAAAAAAAAAH" },
+          { "name": "Nasa Yuzaki", "anime": "Tonikaku Kawaii", "aliases": ["nasa"], "pop": 67, "note": "TONIKAKU KAWAII REFERENCE RAAAAAAAAAAAAAAAAAAH" },
           { "name": "Anne Frank", "anime": "The Diary of Anne Frank", "aliases": [], "pop": 2, "note": "*spoiler* sad ending :(" },
           { "name": "Morty Smith", "anime": "Rick and Morty: The Anime", "aliases": ["morty"], "pop": 2, "note": "Super duper mega tuff (also did mitosis a whole bunch)" },
           { "name": "Rick Sanchez", "anime": "Rick and Morty: The Anime", "aliases": ["rick"], "pop": 0, "note": "Even more super duper mega tuff" }
@@ -948,348 +963,73 @@
     "stages": [
       {
         "id": "d7-1",
-        "sector": "CHARACTER",
-        "prompt": "",
-        "hint": "",
+        "sector": "ABILITY",
+        "prompt": "Name a magical spell in an anime series",
+        "hint": "Name a magical spell or incantation used to trigger a magical or supernatural effect.",
         "answers": [
-          { "name": "", "anime": "", "aliases": [], "pop": 95, "note": "" },
-          { "name": "", "anime": "", "aliases": [], "pop": 95, "note": "" }         
+          { "name": "Explosion", "anime": "KonoSuba", "aliases": ["Megumins explosion", "Ekusupuroshon", "Darkness blacker than black and darker than dark, I beseech thee, combine with my deep crimson. The time of awakening cometh... ...EXPLOSION"], "pop": 94, "note": "Darkness blacker than black and darker than dark, I beseech thee, combine with my deep crimson. The time of awakening cometh... ...EKUSOPUROSHON!"},
+          { "name": "Steal", "anime": "KonoSuba", "aliases": [], "pop": 83, "note": "STEEEEARRUU" },
+          { "name": "E.M.T.", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["EMT", "Emilia-tan Maji Tenshi", "Emilia tan is seriously an angel"], "pop": 70, "note": "subaru to beako no mahou, kashira" },
+          { "name": "Field of Flowers", "anime": "Frieren: Beyond Journey's End", "aliases": [], "pop": 39, "note": "Ts beautiful :teary-eyes:" },
+          { "name": "Angelic Transformation Chant from Panty & Stocking", "anime": "Panty & Stocking", "aliases": ["Angelic Transformation Chant from Panty and Stocking", "Panty and Stockings Angelic Transformation Chant", "panty and stocking spell", "panty and stocking", "panty and stocking incantation", "Backlace", "Stripes I", "Stripes II"], "pop": 8, "note": "O pitiful shadow lost in the darkness. O evil spirit born of those drifting between Heaven and Earth. May the thunderous power from the garments of these holy delicate maidens strike down upon you with great vengeance and furious anger. Shattering your loathsome impurity and returning you from whence you came. Repent, motherf*****!" },
+          { "name": "Appraisal", "anime": "Every Isekai Ever", "aliases": [], "pop": 67, "note": "Literally every single isekai anime has this specific spell." },
+          { "name": "Heal", "anime": "Redo of a Healer", "aliases": ["Heal from Redo of a Healer, Redo of a Healer Heal"], "pop": 0, "note": "The MOST vile spell of all time" }
         ]
       },
       {
         "id": "d7-2",
-        "sector": "CHARACTER",
-        "prompt": "",
-        "hint": "",
+        "sector": "ANIME",
+        "prompt": "Name an anime that has collaborated with McDonalds",
+        "hint": "Name an anime franchise that has done some sort of collaboration with McDonalds (US, Japan, etc.). This does not include McDonald'",
         "answers": [
-          { "name": "Nasa Yuzaki", "anime": "Tonikaku Kawaii", "aliases": ["nasa"], "pop": 95, "note": "" }
+          { "name": "Pokémon", "aliases": ["pocket monsters"], "pop": 98, "note": "More times than I can count..." },
+          { "name": "My Hero Academia", "aliases": ["mha", "my hero", "boku no hero", "boku no hero academia"], "pop": 75, "note": "You too can enjoy this product..." },
+          { "name": "Neon Genesis Evangelion", "aliases": ["nge","evangelion"], "pop": 38, "note": "This is what Evangelion warned us about" },
+          { "name": "Suzume", "aliases": ["big mac to, susume"], "pop": 11, "note": "[Guy reading from a golden book]" },
+          { "name": "The Devil Is a Part-Timer!", "aliases": ["Hataraku Maou-sama!"], "pop": 18, "note": "This show might have singlehandedly saved McDonald's PR in Japan" },
+          { "name": "Kiki's Delivery Service", "aliases": ["kikis", "majo no takkyubin"], "pop": 0, "note": "Kiki (and Jiji) deadass built like a MHA Season 8 character here" }
          ]
       },
       {
         "id": "d7-3",
-        "sector": "ANIME",
-        "prompt": "",
-        "hint": "",
+        "sector": "CHARACTER",
+        "prompt": "Name a tomboy from an anime series",
+        "hint": "Name a female charater from an anime series who exhibits behaviors or dresses like a male character.",
         "answers": [
-          { "name": "Erased", "aliases": [], "pop": 82, "note": "" }  
+          { "name": "Tomo Aizawa", "anime": "Tomo-chan is a Girl!", "aliases": ["tomo", "tomo chan"], "pop": 92, "note": "Mad yams" },
+          { "name": "Casca", "anime": "Berserk", "aliases": [], "pop": 77, "note": "why did this have to happen to her" },
+          { "name": "Lemon Yakishio", "anime": "Makeine: Too Many Losing Heroines!", "aliases": ["lemon", "yakishio"], "pop": 45, "note": "We are ALL salivating" },
+          { "name": "Ed", "anime": "Cowboy Bebop", "aliases": ["Radical Edward", "Edward Wong Hau Pepelu Tivrusky IV"], "pop": 26, "note": "ts me fr fr" },
+          { "name": "Ryuunosuke Fujinami", "anime": "Urusei Yatsura", "aliases": ["Ryuunosuke", "Fujinami"], "pop": 0, "note": "Her fiance is Nagisa Shiowatari, who is a femboy - so they're straight, but in a gay way." }
         ]
       },
       {
         "id": "d7-4",
-        "sector": "SITE",
-        "prompt": "",
-        "hint": "",
+        "sector": "PERSON",
+        "prompt": "Name an artist of a song used for either the opening or ending theme for any anime series",
+        "hint": "No descriptions or just naming the opening itself. It has to be just the artist.",
         "answers": [
-          { "name": "", "aliases": [""], "pop": 82, "note": "" }
+          { "name": "Yoasobi", "anime": "Oshi No Ko OP 1, etc.", "aliases": [""], "pop": 96, "note": "You never had an original thought." },
+          { "name": "Yorushika", "anime": "Liar Gaem OP 1, etc.", "aliases": [""], "pop": 79, "note": "Yoasobi but more niche and raspy" },
+          { "name": "Paledusk", "anime": "Gachiakuta OP 1, etc.", "aliases": [""], "pop": 55, "note": "Enjoyable 'akuta'" },
+          { "name": "Yuki Chiba", "anime": "JoJo's Bizarre Adventure: Steel Ball Run ED 1, etc.", "aliases": [""], "pop": 18, "note": "Possibly the worst artist of all time." },
+          { "name": "TOOBOE", "anime": "Scum of the Brave OP 1, etc.", "aliases": [""], "pop": 15, "note": "Kenshi Yonezu but more unhinged" },
+          { "name": "Freddy Mercury", "anime": "The Great Pretender ED 1", "aliases": ["mercury"], "pop": 0, "note": "This ending always hits." }
         ]
       },
       {
         "id": "d7-5",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
+        "sector": "SITE",
+        "prompt": "Name a site where you can play anime-inspired games",
+        "hint": "Including sites where there are anime games, perhaps among other things.",
         "answers": [
-            { "name": "", "aliases": [""], "pop": 82, "note": "" }
-          ]
-      }
-    ]
-  },
-  "2026-12-10": {
-    "title": "Daily #8",
-    "stages": [
-      {
-        "id": "d8-1",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "Body Pillow", "aliases": [], "pop": 95, "note": "" }         
-        ]
-      },
-      {
-        "id": "d8-2",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "Pickle", "anime": "Baki", "aliases": [], "pop": 95, "note": "" }
-         ]
-      },
-      {
-        "id": "d8-3",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "Erased", "aliases": [], "pop": 82, "note": "" }
-        ]
-      },
-      {
-        "id": "d8-4",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "animemusicquiz", "aliases": [], "pop": 1, "note": "" }
-        ]
-      },
-      {
-        "id": "d8-5",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-            { "name": "", "aliases": [""], "pop": 82, "note": "" }
-        ]
-      }
-    ]
-  },
-  "2026-12-11": {
-    "title": "Daily #9",
-    "stages": [
-      {
-        "id": "d9-1",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "Body Pillow", "aliases": [], "pop": 95, "note": "" }         
-        ]
-      },
-      {
-        "id": "d9-2",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "Pickle", "anime": "Baki", "aliases": [], "pop": 95, "note": "" }
-         ]
-      },
-      {
-        "id": "d9-3",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "Erased", "aliases": [], "pop": 82, "note": "" }
-        ]
-      },
-      {
-        "id": "d9-4",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "animemusicquiz", "aliases": [], "pop": 1, "note": "" }
-        ]
-      },
-      {
-        "id": "d9-5",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-            { "name": "", "aliases": [""], "pop": 82, "note": "" }
-        ]
-      }
-    ]
-  },
-  "2026-12-12": {
-    "title": "Daily #10",
-    "stages": [
-      {
-        "id": "d10-1",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "Body Pillow", "aliases": [], "pop": 95, "note": "" }         
-        ]
-      },
-      {
-        "id": "d10-2",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "Pickle", "anime": "Baki", "aliases": [], "pop": 95, "note": "" }
-         ]
-      },
-      {
-        "id": "d10-3",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "Erased", "aliases": [], "pop": 82, "note": "" }
-        ]
-      },
-      {
-        "id": "d10-4",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "animemusicquiz", "aliases": [], "pop": 1, "note": "" }
-        ]
-      },
-      {
-        "id": "d10-5",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-            { "name": "", "aliases": [""], "pop": 82, "note": "" }
-        ]
-      }
-    ]
-  },
-  "2026-12-13": {
-    "title": "Daily #11",
-    "stages": [
-      {
-        "id": "d11-1",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "Body Pillow", "aliases": [], "pop": 95, "note": "" }         
-        ]
-      },
-      {
-        "id": "d11-2",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "Pickle", "anime": "Baki", "aliases": [], "pop": 95, "note": "" }
-         ]
-      },
-      {
-        "id": "d11-3",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "Erased", "aliases": [], "pop": 82, "note": "" }
-        ]
-      },
-      {
-        "id": "d11-4",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "animemusicquiz", "aliases": [], "pop": 1, "note": "" }
-        ]
-      },
-      {
-        "id": "d11-5",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-            { "name": "", "aliases": [""], "pop": 82, "note": "" }
-        ]
-      }
-    ]
-  },
-  "2026-12-14": {
-    "title": "Daily #12",
-    "stages": [
-      {
-        "id": "d12-1",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "Body Pillow", "aliases": [], "pop": 95, "note": "" }         
-        ]
-      },
-      {
-        "id": "d12-2",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "Pickle", "anime": "Baki", "aliases": [], "pop": 95, "note": "" }
-         ]
-      },
-      {
-        "id": "d12-3",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "Erased", "aliases": [], "pop": 82, "note": "" }
-        ]
-      },
-      {
-        "id": "d12-4",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "animemusicquiz", "aliases": [], "pop": 1, "note": "" }
-        ]
-      },
-      {
-        "id": "d12-5",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-            { "name": "", "aliases": [""], "pop": 82, "note": "" }
-        ]
-      }
-    ]
-  },
-  "2026-12-15": {
-    "title": "Daily #13",
-    "stages": [
-      {
-        "id": "d13-1",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "Body Pillow", "aliases": [], "pop": 95, "note": "" }         
-        ]
-      },
-      {
-        "id": "d13-2",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "Pickle", "anime": "Baki", "aliases": [], "pop": 95, "note": "" }
-         ]
-      },
-      {
-        "id": "d13-3",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "Erased", "aliases": [], "pop": 82, "note": "" }
-        ]
-      },
-      {
-        "id": "d13-4",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-          { "name": "animemusicquiz", "aliases": [], "pop": 1, "note": "" }
-        ]
-      },
-      {
-        "id": "d13-5",
-        "sector": "",
-        "prompt": "",
-        "hint": "",
-        "answers": [
-            { "name": "", "aliases": [""], "pop": 82, "note": "" }
+          { "name": "Crunchyroll", "aliases": [], "pop": 88, "note": "Crosswords, trivia games, and the such." },
+          { "name": "AniGuessr / Anidle", "aliases": ["AniGuessr", "Anidle", "anime wordle"], "pop": 76, "note": "Enjoyable garbo" },
+          { "name": "Discord", "aliases": ["rin", "rin bot"], "pop": 53, "note": "I'm so glad this exists." },
+                    { "name": "YouTube", "aliases": ["yt", "mobshow"], "pop": 47, "note": "We call this slop." },
+          { "name": "animemusicquiz", "aliases": ["Anime Music Quiz", "amq"], "pop": 32, "note": "I'm so glad this exists." },
+          { "name": "Google", "aliases": ["Google doodle", "halloween google doodle", "google halloween game", "champion island"], "pop": 67, "note": "Yeah, it's not the Animeillion this time." },
+          { "name": "Animeillion", "aliases": ["this game", "anime krillion"], "pop": 0, "note": "Good answer. The best answer, in fact." }
         ]
       }
     ]

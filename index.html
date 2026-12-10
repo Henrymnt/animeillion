@@ -1230,7 +1230,16 @@
                     elevation: elevationGained,
                     points: pointsGained,
                     sound: "common"
-                };    
+                };
+            } else if (popularity === 67) {
+                return {
+                    tier: "HOW CUTE",
+                    badgeClass: "bg-amber-400/25 text-amber-300 border border-amber-400/60",
+                    glowClass: "glow-animeillion",
+                    elevation: elevationGained,
+                    points: pointsGained,
+                    sound: "animeillion"
+                };   
             } else if (popularity >= 40) {
                 return {
                     tier: "SOLID PULL",
@@ -1774,7 +1783,7 @@
             }
 
             const otherDeepCuts = allSortedRarest
-                .filter(a => (!animeillionEntry || a.name !== animeillionEntry.name) && (!match || a.name !== match.name))
+                .filter(a => (!animeillionEntry || a.name !== animeillionEntry.name) && (!match || a.name !== match.name) && (a.pop !== 67))
                 .slice(0, 3);
 
             const deepListEl = document.getElementById('deep-cuts-list');
@@ -1994,6 +2003,7 @@
             return history.map(item => {
                 if (item.status !== 'success') return '⬛';
                 if (item.pop === 0 || item.pop === 1) return '🟨';
+                if (item.pop === 67) return '😂'
                 if (item.pop <= 20) return '🟪';
                 if (item.pop <= 40) return '🟥';
                 if (item.pop <= 70) return '🟦';
@@ -2059,7 +2069,7 @@
                             <div class="text-[11px] font-mono text-slate-400 truncate">0${idx + 1}. ${item.prompt}</div>
                             <div class="font-semibold ${isOk ? 'text-white' : 'text-slate-400'} mt-0.5">
                                 Your Pick: ${item.answer}
-                                <!-- <span class="text-xs font-mono text-amber-300/90 ml-2">• Animeillion: ${item.animeillionName || item.krillionName} (${item.animeillionPop ?? item.krillionPop}%)</span> -->
+                                <span class="text-xs font-mono text-amber-300/90 ml-2">• Animeillion: ${item.animeillionName || item.krillionName} (${item.animeillionPop ?? item.krillionPop}%)</span>
                             </div>
                         </div>
                         <div class="flex items-center gap-3 font-mono text-xs shrink-0">
