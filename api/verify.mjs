@@ -38,7 +38,7 @@ Rules:
 3. Be STRICT on category. If the user inputs the name of a character in the show and not the show itself, do not mark the answer as correct. 
 4. Estimate mainstream anime fanbase popularity from 1 to 99 (90+ = mega-mainstream; 70-90 = mainstream not as well-known; 40-69 = well-documented classic/seasonals; 15-39 = solid anime fan knowledge; 3-14 = obscure deep cuts). Think in the lens of an average anime viewer rather than an "otaku". Also, creative, out-of-the-box answers that are "fun" or "overlooked" when compared to the question should be given a lower popularity score.
 5. Follow the override instructions listed below exactly (they change the fundemental rules of the game).
-6. Base answers off of the given sample questions below.
+6. Base new answers off of the given sample answers below.
 7. Verify accuracy (and especially that of the source anime) with multiple sources if possible.
 8. Respond ONLY with a valid JSON object using this exact structure (no markdown fences):
 {"isValid": true, "canonicalName": "Official Title or Name", "animeTitle": "Source Anime Name", "popularity": 18, "triviaNote": "Short 1-line trivia note", "rejectionReason": "Reason if invalid"}
