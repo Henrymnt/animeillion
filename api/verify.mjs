@@ -12,6 +12,9 @@ export default async function handler(req, res) {
     if (!userInput || !category) {
         return res.status(400).json({ _error: "Missing userInput or category" });
     }
+    if (typeof category.geminiinstructions == 'undefined') {
+        category["geminiinstructions"] = "None"
+    }
 
     const apiKey = process.env.GEMINI_API_KEY;
     if (!apiKey) {
@@ -29,15 +32,20 @@ Determine if the player's answer is a factually valid match for the prompt and h
 Rules:
 1. Be generous with spelling, single-word character mononyms, English/Romaji titles, or acronyms (e.g. "Isla" -> valid white/silver-haired character from Plastic Memories; "Kare Kano" or "His and Her Circumstances" -> valid 1990s anime).
 2. Be STRICT on factual accuracy (e.g. if the prompt asks for a 1990s anime, it must have premiered between 1990 and 1999; if Studio Ghibli, it must be produced by Studio Ghibli; if it asks for an official hero in One Punch Man; reject Black S. because they are not registered; if it asks for an upcoming show [accurate as of Dec. 2026], include the new Evangelion series (unnamed) because it has announced to be in production). If in doubt, consult the hint and allow technicalities (that's what makes the game fun).
-3. Estimate mainstream anime fanbase popularity from 1 to 99 (90+ = mega-mainstream; 70-90 = mainstream not as well-known; 40-69 = well-documented classic/seasonals; 15-39 = solid anime fan knowledge; 3-14 = obscure deep cuts). Think in the lens of an average anime viewer rather than an "otaku". Also, creative, out-of-the-box answers that are "fun" or "overlooked" when compared to the question should be given a lower popularity score.
-4. Be STRICT on category. If the user inputs the name of a character in the show and not the show itself, do not mark the answer as correct.
-5. Verify accuracy with multiple sources if possible.
-6. Respond ONLY with a valid JSON object using this exact structure (no markdown fences):
+3. Be STRICT on category. If the user inputs the name of a character in the show and not the show itself, do not mark the answer as correct. 
+4. Estimate mainstream anime fanbase popularity from 1 to 99 (90+ = mega-mainstream; 70-90 = mainstream not as well-known; 40-69 = well-documented classic/seasonals; 15-39 = solid anime fan knowledge; 3-14 = obscure deep cuts). Think in the lens of an average anime viewer rather than an "otaku". Also, creative, out-of-the-box answers that are "fun" or "overlooked" when compared to the question should be given a lower popularity score.
+5. Follow the override instructions listed below exactly (they change the fundemental rules of the game).
+6. Verify accuracy (and especially that of the source anime) with multiple sources if possible.
+7. Respond ONLY with a valid JSON object using this exact structure (no markdown fences):
 {"isValid": true, "canonicalName": "Official Title or Name", "animeTitle": "Source Anime Name", "popularity": 18, "triviaNote": "Short 1-line trivia note", "rejectionReason": "Reason if invalid"}
 
 Prompt: "${category.prompt}"
 Hint/Rules: "${category.hint}"
+Override Instructions: "${category.geminiinstructions}"
 Player's Answer: "${userInput}"`;
+
+// Sample Questions: "${category.answers}"
+// 6. Base answers off of the given sample questions below.
 
     const payload = {
         contents: [{ parts: [{ text: promptText }] }],
