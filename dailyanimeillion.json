@@ -964,7 +964,7 @@
       {
         "id": "d7-1",
         "sector": "ABILITY",
-        "prompt": "Name a magical spell in an anime series",
+        "prompt": "Name a magical spell used in an anime series",
         "hint": "Name a magical spell or incantation used to trigger a magical or supernatural effect.",
         "answers": [
           { "name": "Explosion", "anime": "KonoSuba", "aliases": ["Megumins explosion", "Ekusupuroshon", "Darkness blacker than black and darker than dark, I beseech thee, combine with my deep crimson. The time of awakening cometh... ...EXPLOSION"], "pop": 96, "note": "Darkness blacker than black and darker than dark, I beseech thee, combine with my deep crimson. The time of awakening cometh... ...EKUSOPUROSHON!"},
@@ -1094,7 +1094,7 @@
       {
         "id": "d8-3",
         "sector": "CHARACTER",
-        "prompt": "Name a character that can shapeshift into other characters in an anime series",
+        "prompt": "Name an anime character that can shapeshift into other characters",
         "hint": "The character must shapeshift at will (magically, technologically, or biologically) into another character, not merely dress up as another character.",
         "answers": [
           { "name": "Toga", "anime": "My Hero Academia", "aliases": [], "pop": 91, "note": "ouuuuuuu shi" },
