@@ -16,7 +16,7 @@ export default async function handler(req, res) {
         category["geminiinstructions"] = "None"
     }
     if (category.answers.length > 12) {
-        category.answers.splice(6, list.length - 12);
+        category.answers.splice(6, category.answers.length - 12);
     }
 
     const apiKey = process.env.GEMINI_API_KEY;
