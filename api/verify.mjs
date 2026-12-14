@@ -45,7 +45,7 @@ Rules:
 
 Prompt: "${category.prompt}"
 Hint/Rules: "${category.hint}"
-Override Instructions: "${category.geminiinstructions}"
+Override Instructions: "${category.geminiinstructions} || 'None'"
 Sample Questions: "${category.answers}"
 Player's Answer: "${userInput}"`;
 
