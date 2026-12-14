@@ -13,6 +13,44 @@ export default async function handler(req, res) {
         return res.status(400).json({ _error: "Missing userInput or category" });
     }
 
+    // =========================================================================
+    // 1. BYPASS GEMINI COMPLETELY IF "NO AI CHECK" IS SPECIFIED
+    // =========================================================================
+    const instructions = (category.geminiinstructions || "").toLowerCase();
+    if (instructions.includes("no ai check")) {
+        const cleanInput = userInput.trim().toLowerCase();
+        const answersList = Array.isArray(category.answers) ? category.answers : [];
+
+        // Validate directly against category.answers
+        const matchedAnswer = answersList.find(ans => {
+            const ansText = typeof ans === "string" ? ans : (ans.name || ans.title || "");
+            return ansText.trim().toLowerCase() === cleanInput;
+        });
+
+        if (matchedAnswer) {
+            return res.status(200).json({
+                isValid: true,
+                canonicalName: typeof matchedAnswer === "string" ? matchedAnswer : matchedAnswer.name,
+                animeTitle: matchedAnswer.animeTitle || category.prompt,
+                popularity: matchedAnswer.popularity || 50,
+                triviaNote: "Verified directly from category answer list.",
+                rejectionReason: ""
+            });
+        } else {
+            return res.status(200).json({
+                isValid: false,
+                canonicalName: "",
+                animeTitle: "",
+                popularity: 0,
+                triviaNote: "",
+                rejectionReason: "Not in the accepted answers list for this question."
+            });
+        }
+    }
+
+    // =========================================================================
+    // 2. NORMAL GEMINI FLOW
+    // =========================================================================
     if (Array.isArray(category.answers) && category.answers.length > 12) {
         category.answers.splice(6, category.answers.length - 12);
     }
