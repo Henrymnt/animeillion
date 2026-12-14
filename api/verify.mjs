@@ -49,7 +49,7 @@ Override Instructions: "${category.geminiinstructions} || 'None'"
 Sample Questions: "${category.answers}"
 Player's Answer: "${userInput}"`;
 
-    alert(promptText);
+    console.log(promptText)
     
     const payload = {
         contents: [{ parts: [{ text: promptText }] }],
