@@ -1384,7 +1384,7 @@
         "sector": "WORD",
         "prompt": "Name a word in the original English Pokémon Theme",
         "hint": "This question refers to the extended soundtrack version by Jason Paige",
-        "geminiinstructions": "DO NOT enable AI check for this question.",
+        "geminiinstructions": "ABSOLUTELY NO AI check for this question.",
         "answers": [
           { "name": "Pokémon", "aliases": ["Pokemon"], "pop": 100, "note": "Not very creative, huh" },
           { "name": "Wanna", "aliases": [], "pop": 97, "note": "" },
@@ -1521,7 +1521,7 @@
         "id": "d9-5",
         "sector": "SYSTEM",
         "prompt": "Name a power system in an anime",
-        "hint": "",
+        "hint": "A set of rules, energy sources, and limits that explain how characters get, use, and scale supernatural or combat abilities.",
         "answers": [
             { "name": "Magic", "anime": "You Tell Me", "aliases": ["mahou", "Magic System", "Magical System", "Magic Power", "Magical Power"], "pop": 100, "note": "" },
             { "name": "Nen", "anime": "Hunter x Hunter", "aliases": [""], "pop": 95, "note": "" },
