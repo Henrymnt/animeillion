@@ -49,6 +49,8 @@ Override Instructions: "${category.geminiinstructions} || 'None'"
 Sample Questions: "${category.answers}"
 Player's Answer: "${userInput}"`;
 
+    alert(promptText);
+    
     const payload = {
         contents: [{ parts: [{ text: promptText }] }],
         generationConfig: {
