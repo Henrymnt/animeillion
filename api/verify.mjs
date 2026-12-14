@@ -13,9 +13,7 @@ export default async function handler(req, res) {
         return res.status(400).json({ _error: "Missing userInput or category" });
     }
 
-    // =========================================================================
     // 1. BYPASS GEMINI COMPLETELY IF "NO AI CHECK" IS SPECIFIED
-    // =========================================================================
     const instructions = (category.geminiinstructions || "").toLowerCase();
     if (instructions.includes("no ai check")) {
         const cleanInput = userInput.trim().toLowerCase();
@@ -43,14 +41,12 @@ export default async function handler(req, res) {
                 animeTitle: "",
                 popularity: 0,
                 triviaNote: "",
-                rejectionReason: "Not in the accepted answers list for this question."
+                rejectionReason: "Not in the accepted answers list for this question (AI Judge is not turned on for this question)."
             });
         }
     }
 
-    // =========================================================================
     // 2. NORMAL GEMINI FLOW
-    // =========================================================================
     if (Array.isArray(category.answers) && category.answers.length > 12) {
         category.answers.splice(6, category.answers.length - 12);
     }
