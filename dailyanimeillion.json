@@ -492,7 +492,7 @@
         "sector": "CATEGORY",
         "prompt": "Name a genre or tag on AniList (e.g., Isekai)",
         "hint": "Tags/genres are used to categorize anime. There are exactly 381, as of December 2026. I have every last one listed in the database, so AI check will not accept any extraneous answers.",
-        "geminiinstructions": "DO NOT enable AI check for this question.",
+        "geminiinstructions": "no ai check",
         "answers": [
           { "name": "Action", "aliases": [], "pop": 98, "note": "Focuses on physical combat, fast-paced sequences, and high-stakes conflict." },
           { "name": "Adventure", "aliases": [], "pop": 95, "note": "Centers on journeys, exploration, and discovering new or unknown worlds." },
@@ -1113,7 +1113,7 @@
         "sector": "ANIME",
         "prompt": "Name a season of an anime with more than 1 million members on MyAnimeList (ranked by popularity)",
         "hint": "According to MyAnimeList, accurate as of December 2026. This time, answers will be ranked on how many members the show has, rather than general name recognition. Every single valid show has been documented, so AI check will not accept any extraneous answers.",
-        "geminiinstructions": "DO NOT enable AI check for this question.",
+        "geminiinstructions": "no ai check",
         "answers": [
           { "name": "Attack on Titan", "aliases": ["Shingeki no Kyojin", "AoT"], "pop": 100, "note": "Armin yams?" },
           { "name": "Death Note", "aliases": [], "pop": 100, "note": "Mega tuff 5d chess anime" },
@@ -1323,7 +1323,7 @@
         "sector": "PLACE",
         "prompt": "Name a Japanese prefecture featured in an anime (e.g., Tokyo)",
         "hint": "In other words, just name a Japanese prefecture. Every single prefecture has been documented, so AI check will not accept any extraneous answers.",
-        "geminiinstructions": "DO NOT enable AI check for this question.",
+        "geminiinstructions": "no ai check",
         "answers": [
           { "name": "Tokyo", "anime": "Tonikaku Kawaii", "aliases": ["Tokyo Prefecture"], "pop": 100, "note": "Other, smaller show are also located here, like Jujutsu Kaisen." },
           { "name": "Kyoto", "anime": "The Tatami Galaxy", "aliases": ["Kyoto Prefecture"], "pop": 94, "note": "The Legend of Zelda: Breath of the Wild map is modeled after Kyoto, which is the former capital of Japan" },
@@ -1384,7 +1384,7 @@
         "sector": "WORD",
         "prompt": "Name a word in the original English Pokémon Theme",
         "hint": "This question refers to the extended soundtrack version by Jason Paige",
-        "geminiinstructions": "ABSOLUTELY NO AI check for this question.",
+        "geminiinstructions": "no ai check",
         "answers": [
           { "name": "Pokémon", "aliases": ["Pokemon"], "pop": 100, "note": "Not very creative, huh" },
           { "name": "Wanna", "aliases": [], "pop": 97, "note": "" },
@@ -1480,7 +1480,7 @@
         "sector": "ANIME",
         "prompt": "Name an anime with a Arabic numeral in its English or Japanese title (season numbers do not count)",
         "hint": "1, 2, 3, 4, 5, 6, 7, 8, 9, or 0. Season numbers do not count. Spelled-out numbers (such as in One Piece) also do not count.",
-        "geminiinstructions": "Instead of rating anime by popularity, rate the anime by the number it has in its title. For example, '86' would get a pop score of 86 and 'Mob Pyscho 100' would get a score of 100. Numbers that are not integers between 1 and 100 should default to the nearest valid number.",
+        "geminiinstructions": "Instead of rating anime by popularity, rate the anime by the number it has in its title. For example, '86' would get a pop score of 86 and 'Mob Pyscho 100' would get a score of 100. Numbers that are not integers between 1 and 100 should default to the nearest valid number. ABSOLUTELY NO CHARACTER NAMES ACCEPTED FOR THIS QUESTION",
         "answers": [
           { "name": "Mob Psycho 100", "aliases": ["MP100", "mob psycho 1"], "pop": 100, "note": "Yo mob chill" },
           { "name": "86", "aliases": [], "pop": 86, "note": "86" },
