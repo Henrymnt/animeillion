@@ -12,12 +12,9 @@ export default async function handler(req, res) {
     if (!userInput || !category) {
         return res.status(400).json({ _error: "Missing userInput or category" });
     }
-    if (typeof category.geminiinstructions == 'undefined') {
-        category["geminiinstructions"] = "None"
-    } else {
-        alert("Special Category")
-    }
-    
+    // if (typeof category.geminiinstructions === "undefined") {
+    //     category["geminiinstructions"] = "None"
+    // }
     if (category.answers.length > 12) {
         category.answers.splice(6, category.answers.length - 12);
     }
