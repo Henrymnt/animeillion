@@ -14,7 +14,10 @@ export default async function handler(req, res) {
     }
     if (typeof category.geminiinstructions == 'undefined') {
         category["geminiinstructions"] = "None"
+    } else {
+        alert("Special Category")
     }
+    
     if (category.answers.length > 12) {
         category.answers.splice(6, category.answers.length - 12);
     }
