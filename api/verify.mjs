@@ -45,11 +45,11 @@ Rules:
 
 Prompt: "${category.prompt}"
 Hint/Rules: "${category.hint}"
-Override Instructions: "${category.geminiinstructions} || 'None'"
+Override Instructions: "${category.geminiinstructions || 'None'}"
 Sample Questions: "${category.answers}"
 Player's Answer: "${userInput}"`;
 
-    console.log(promptText)
+    // console.log(promptText)
     
     const payload = {
         contents: [{ parts: [{ text: promptText }] }],
