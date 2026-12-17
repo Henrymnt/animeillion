@@ -41,7 +41,7 @@
           { "name": "Irisviel von Einzbern", "anime": "Fate/Stay Night", "aliases": ["Irisviel"], "pop": 21, "note": "yaaaaams" },
           { "name": "Isla", "anime": "Plastic Memories", "aliases": [], "pop": 15, "note": "SON IM CRINE :sob:" },
           { "name": "Mob", "anime": "Mob Psycho 100", "aliases": [], "pop": 13, "note": "Only at 100% though" },
-          { "name": "Ken Takakura", "anime": "Dandadan", "aliases": ["Okarun", "Takakura"], "pop": 0, "note": "Goofy ahh form, but also mega tuff, I don't know where to stand." }
+          { "name": "Ken Takakura", "anime": "Dandadan", "aliases": ["Okarun", "Takakura"], "pop": 1, "note": "Goofy ahh form, but also mega tuff, I don't know where to stand." }
          ]
       },
       {
@@ -75,7 +75,7 @@
           { "name": "My Neighbor the Yamadas", "aliases": ["houhokekyo tonari no yamada kun"], "pop": 8, "note": "Doodle-y Ghibli classic" },
           { "name": "The Red Turtle", "aliases": ["reddo tatoru aru shima no monogatari"], "pop": 2, "note": "maybe or maybe not ghibli, idk" },
           { "name": "Lupin III: The Castle of Cagliostro", "aliases": ["lupin", "lupin iii", "the castle of cagliostro"], "pop": 67, "note": "This is not Ghibli, unfortunately." },
-          { "name": "Earwig and the Witch", "aliases": ["aya to majou"], "pop": 0, "note": "why does this even exist" }
+          { "name": "Earwig and the Witch", "aliases": ["aya to majou"], "pop": 1, "note": "why does this even exist" }
         ]
       },
       {
@@ -103,7 +103,7 @@
           { "name": "Al", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["aldebaran"], "pop": 56, "note": "Subaru, is that you?" },
           { "name": "Natsuki Naoko", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["naoko", "subarus mom"], "pop": 18, "note": "Top ten moms in fiction..." },
           { "name": "'Character' in Re:Zero", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["R", "e", ":", "Z", "e", "r", "o"], "pop": 67, "note": "Nice try..." },
-          { "name": "Natsumi Schwartz", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["natsumi"], "pop": 0, "note": "ouu shi - Also Natsumi Schwartz is a character Natsuki Subaru plays, so by technicality, they are a character in the series." }
+          { "name": "Natsumi Schwartz", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["natsumi"], "pop": 1, "note": "ouu shi - Also Natsumi Schwartz is a character Natsuki Subaru plays, so by technicality, they are a character in the series." }
         ]
       },
       {
@@ -120,7 +120,7 @@
           { "name": "Nichijou", "aliases": [], "pop": 19, "note": "Sokuyoku sanjuu percent mainasu / Dakedo (I don't care!) kankei nai sa / Pika pika hikaru I do fall in love! / Kimi wa best best friend! / (Yattaa! Osshaa! You're my friend!) / Sasuga saikyou friend! Hey!" },
           { "name": "KonoSuba", "aliases": ["kono subarashii sekai wo shukufuku wo", "KonoSuba: God's Blessing on This Wonderful World!"], "pop": 8, "note": "We are fantastic dreamer!" },
           { "name": "Serial Experiments Lain", "aliases": ["lain"], "pop": 67, "note": "And you don't seem to understand... that this isn't niche" },
-          { "name": "Onimai: I'm Now Your Sister!", "aliases": ["onimai", "onimai im now your sister", "onimai im your sister now"], "pop": 0, "note": "A sense of wonder..." }
+          { "name": "Onimai: I'm Now Your Sister!", "aliases": ["onimai", "onimai im now your sister", "onimai im your sister now"], "pop": 1, "note": "A sense of wonder..." }
         ]
       },
       {
@@ -138,7 +138,7 @@
             { "name": "Shiro", "anime": "Crayon Shin-chan", "aliases": [], "pop": 50, "note": "lmao what is this character design" },
             { "name": "Koro-sensei's Dog Form", "anime": "Assassination Classroom", "aliases": ["Koro-sensei", "koro sensei", "koro"], "pop": 19, "note": "YAAAAAAAAAAAAAAAAAAAAAAMS" },
             { "name": "Unnamed Dog", "anime": "You Tell Me", "aliases": ["dog", "random dog", "some dog"], "pop": 67, "note": "It could literally have been any dog." },
-            { "name": "The Dog from Petting a Dog", "anime": "Petting a Dog", "aliases": ["petting a dog", "petting a dog dog"], "pop": 0, "note": "This show is the only 11/10 in existence, per Heralen. I agree; I am now the Buddha." }
+            { "name": "The Dog from Petting a Dog", "anime": "Petting a Dog", "aliases": ["petting a dog", "petting a dog dog"], "pop": 1, "note": "This show is the only 11/10 in existence, per Heralen. I agree; I am now the Buddha." }
           ]
       }
     ]
@@ -157,7 +157,7 @@
           { "name": "Jinta Yadomi", "anime": "Anohana: The Flower We Saw That Day", "aliases": ["jintan", "jinta","yadomi"], "pop": 18, "note": "It happened once, I think..." },
           { "name": "Yu Ishigami", "anime": "Kaguya-sama: Love is War", "aliases": ["yu","ishigami"], "pop": 8, "note": "Holy tuff" },
           { "name": "Osana Najimi", "anime": "Komi Can't Communicate", "aliases": ["osana", "najimi"], "pop": 67, "note": "Not confirmed to be a boy or a girl- and you thought" },
-          { "name": "Subaru Natsuki", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["Natsuki Subaru", "Natsumi Schwartz","Natsumi","Schwartz","Subaru","Natsuki"], "pop": 0, "note": "Best girl." }
+          { "name": "Subaru Natsuki", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["Natsuki Subaru", "Natsumi Schwartz","Natsumi","Schwartz","Subaru","Natsuki"], "pop": 1, "note": "Best girl." }
          ]
       },
       {
@@ -170,7 +170,7 @@
           { "name": "Super Fly", "anime": "JoJo's Bizarre Adventure", "aliases": [], "pop": 65, "note": "Pretty niche, ig" },
           { "name": "Bastet", "anime": "JoJo's Bizarre Adventure", "aliases": [], "pop": 25, "note": "Mad freaaakkyyyy" },
           { "name": "Wired", "anime": "JoJo's Bizarre Adventure", "aliases": [], "pop": 24, "note": "Part 7 is peak?" },
-          { "name": "Gucci Bag Stand", "anime": "JoJo's Bizarre Adventure", "aliases": ["gucci", "gucci bag"], "pop": 0, "note": "Why does this even exist?" }
+          { "name": "Gucci Bag Stand", "anime": "JoJo's Bizarre Adventure", "aliases": ["gucci", "gucci bag"], "pop": 1, "note": "Why does this even exist?" }
          ]
       },
       {
@@ -183,7 +183,7 @@
           { "name": "Re:Zero - Starting Life in Another World", "aliases": ["re zero", "zero kara hajimeru isekai seikatsu"], "pop": 76, "note": "Expectedly peak." },
           { "name": "Witch Hat Atelier", "aliases": ["wha","witch hat", "tongari boshi no atorie"], "pop": 58, "note": "Tetia the GOAAAT" },
           { "name": "Little Witch Academia", "aliases": ["lwa","little witch"], "pop": 45, "note": "Unexpectedly peak." },
-          { "name": "Howl's Moving Castle", "aliases": ["howls", "hauru no ugoku shiro"], "pop": 0, "note": "Top ten things no one has ever thought about." }
+          { "name": "Howl's Moving Castle", "aliases": ["howls", "hauru no ugoku shiro"], "pop": 1, "note": "Top ten things no one has ever thought about." }
         ]
       },
       {
@@ -198,7 +198,7 @@
           { "name": "Love Live!", "aliases": ["rabu raibu"], "pop": 83, "note": "Idol anime classic" },
           { "name": "Aikatsu Stars!", "aliases": ["aikatsu", "aidoru katsudou stars", "aidoru katsudou"], "pop": 35, "note": "'Fire' moment-" },
           { "name": "Idol", "aliases": ["bocchi"], "pop": 67, "note": "Not an idol show." },
-          { "name": "Cosmic Princess Kaguya!", "aliases": ["cpk", "chou kaguya hime"], "pop": 0, "note": "Genuinely so peak" }
+          { "name": "Cosmic Princess Kaguya!", "aliases": ["cpk", "chou kaguya hime"], "pop": 1, "note": "Genuinely so peak" }
         ]
       },
       {
@@ -212,7 +212,7 @@
             { "name": "SephirothSword57", "aliases": ["sephiroth sword", "seph sama"], "pop": 37, "note": "The one and only GOAAAT" },
             { "name": "The React Pack", "aliases": [], "pop": 15, "note": "Reaction channels can get pretty niche." },
             { "name": "TicedUp", "aliases": ["tyler", "ticeddown"], "pop": 12, "note": "Funny guy." },
-            { "name": "firefoxvulpix", "aliases": ["fire", "firefox"], "pop": 0, "note": "Fellow 'Aikatsu Stars!' enjoyer" }
+            { "name": "firefoxvulpix", "aliases": ["fire", "firefox"], "pop": 1, "note": "Fellow 'Aikatsu Stars!' enjoyer" }
         ]
       }
     ]
@@ -243,7 +243,7 @@
           { "name": "Stinger", "anime": "One Punch Man", "aliases": [], "pop": 31, "note": "What does he even do?" },
           { "name": "Lightning Genji", "anime": "One Punch Man", "aliases": [], "pop": 25, "note": "What does he even do?" },
           { "name": "Golden Ball", "anime": "One Punch Man", "aliases": [], "pop": 11, "note": "What does he even do?" },
-          { "name": "Suiryu", "anime": "One Punch Man", "aliases": [], "pop": 0, "note": "Bet you never though of this." }
+          { "name": "Suiryu", "anime": "One Punch Man", "aliases": [], "pop": 1, "note": "Bet you never though of this." }
          ]
       },
       {
@@ -265,7 +265,7 @@
           { "name": "Animepahe", "aliases": [], "pop": 29, "note": "w ball" },
           { "name": "animemusicquiz", "aliases": ["amq"], "pop": 18, "note": "You can watch clips, I guess." },
           { "name": "HIDIVE", "aliases": [], "pop": 51, "note": "Crunchyroll, but rarer" },
-          { "name": "GIF Libraries", "aliases": ["gif", "gif library", "giphy", "tenor"], "pop": 0, "note": "You can watch the entirity of Spirited Away on a GIF. GIPHY and Tenor are examples of these sites." }
+          { "name": "GIF Libraries", "aliases": ["gif", "gif library", "giphy", "tenor"], "pop": 1, "note": "You can watch the entirity of Spirited Away on a GIF. GIPHY and Tenor are examples of these sites." }
          ]
       },
       {
@@ -278,7 +278,7 @@
           { "name": "Charizard", "anime": "Pokémon", "aliases": ["char"], "pop": 95, "note": "dragon" },
           { "name": "Ferrothorn", "anime": "Pokémon", "aliases": [], "pop": 55, "note": "Harder than steel, just like me" },
           { "name": "Dhelmise", "anime": "Pokémon", "aliases": [], "pop": 35, "note": "I mean it's an anchor, what else can I say?" },
-          { "name": "Unown", "anime": "Pokémon", "aliases": ["unknown"], "pop": 0, "note": "No one knows this Pokemon; it's unown." }
+          { "name": "Unown", "anime": "Pokémon", "aliases": ["unknown"], "pop": 1, "note": "No one knows this Pokemon; it's unown." }
         ]
       },
       {
@@ -291,7 +291,7 @@
           { "name": "The Monster Association", "anime": "One Punch Man", "aliases": ["the monster assoc", "monster association"], "pop": 85, "note": "Orochi highkey chopped" },
           { "name": "N.H.K", "anime": "Welcome to the N.H.K", "aliases": ["the nhk", "nhk"], "pop": 15, "note": "At least according to Tatsuhiro Satou" },
           { "name": "The Brimhats", "anime": "Witch Hat Atelier", "aliases": ["brimhats"], "pop": 34, "note": "Freaky ahh witches" },
-          { "name": "The Shinomiya Conglomerate", "anime": "Kaguya-sama: Love is War", "aliases": ["The Shinomiya Zaibatsu", "the shinomiya family", "shinomiya family", "shinomiya", "shinomiya conglomerate", "shinomiya zaibatsu"], "pop": 0, "note": "It is a mafia, as stated by Betsy, and revealed later in the manga." }
+          { "name": "The Shinomiya Conglomerate", "anime": "Kaguya-sama: Love is War", "aliases": ["The Shinomiya Zaibatsu", "the shinomiya family", "shinomiya family", "shinomiya", "shinomiya conglomerate", "shinomiya zaibatsu"], "pop": 1, "note": "It is a mafia, as stated by Betsy, and revealed later in the manga." }
         ]
       },
       {
@@ -305,7 +305,7 @@
             { "name": "Now That We Draw", "aliases": ["Kakunaru Ue wa"], "pop": 46, "note": "It premieres on January 8, 2027" },
             { "name": "The Guy She Was Interested in Wasn't a Guy at All", "aliases": ["TGSWIIWAGAA", "Green Yuri", "KiniOto", "Kininatteru Hito ga Otoko ja Nakatta"], "pop": 62, "note": "It premieres on January 8, 2027" },
             { "name": "Untitled Evangelion Project", "aliases": ["untitled evangelion", "evangelion","nge", "neon genesis evangelion"], "pop": 12, "note": "Didn't even know this existed." },
-            { "name": "There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her Season 2", "aliases": ["There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her", "There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her s2", "Yuusha party ni kawaii ko ga ita no de, kokuhaku shite mita 2nd season", "There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her 2nd Season", "Yuusha party ni kawaii ko ga ita no de, kokuhaku shite mita"], "pop": 0, "note": "No scheduled release date. Hope the animation is better because the story might be peak." }
+            { "name": "There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her Season 2", "aliases": ["There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her", "There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her s2", "Yuusha party ni kawaii ko ga ita no de, kokuhaku shite mita 2nd season", "There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her 2nd Season", "Yuusha party ni kawaii ko ga ita no de, kokuhaku shite mita"], "pop": 1, "note": "No scheduled release date. Hope the animation is better because the story might be peak." }
         ]
       }
     ]
@@ -324,7 +324,7 @@
           { "name": "Yushiro", "anime": "Demon Slayer", "aliases": [], "pop": 49, "note": "Fellow simper for Lady Tamayo" },
           { "name": "Shizu Shinazugawa", "anime": "Demon Slayer", "aliases": ["shizu", "genyas mother", "sanemis mother", "shinazugawas mother"], "pop": 8, "note": "Sanemi and Genya's mother" },
            { "name": "Tanjiro Kamado", "anime": "Demon Slayer", "aliases": ["tanjiro"], "pop": 67, "note": "Muzan juiced up my boi." },
-          { "name": "Chachamaru", "anime": "Demon Slayer", "aliases": ["lady tamayos cat", "tamayos cat", "tamayos demon cat"], "pop": 0, "note": "Lady Tamayo's cat-turned-demon-cat, the only known 'non-humanoid' demon. #2 only to Chomusuke." }
+          { "name": "Chachamaru", "anime": "Demon Slayer", "aliases": ["lady tamayos cat", "tamayos cat", "tamayos demon cat"], "pop": 1, "note": "Lady Tamayo's cat-turned-demon-cat, the only known 'non-humanoid' demon. #2 only to Chomusuke." }
          ]
       },
       {
@@ -339,7 +339,7 @@
           { "name": "Chunchunmaru", "anime": "KonoSuba", "aliases": ["kazumas sword", "kazuma satous sword"], "pop": 61, "note": "Kazuma Satou's sword - brought to you by Megumin the exploder" },
           { "name": "Kensuke", "anime": "Dungeon Meshi", "aliases": ["Laios's sword"], "pop": 46, "note": "Laios's sword is actually a living colony of mollusk monsters mimicking a blade." },
           { "name": "Sword", "anime": "You Tell Me", "aliases": [], "pop": 67, "note": "An arbitrary sword, located somewhere in some anime." },
-          { "name": "Jugan Sword", "anime": "Mob Psycho 100", "aliases": ["Yusuke Sakurais sword", "sakurais sword"], "pop": 0, "note": "A plastic sword wielded by Yusuke Sakurai during the 7th Division arc. A mere illusion of superiority." }
+          { "name": "Jugan Sword", "anime": "Mob Psycho 100", "aliases": ["Yusuke Sakurais sword", "sakurais sword"], "pop": 1, "note": "A plastic sword wielded by Yusuke Sakurai during the 7th Division arc. A mere illusion of superiority." }
          ]
       },
       {
@@ -354,7 +354,7 @@
           { "name": "Ascendance of a Bookworm", "aliases": ["honzuki no gekokujou", "honzuki no gekokujouL shisho ni naru tame ni wa shudan o erandeiraremasen"], "pop": 68, "note": "This show's opening theme is better than sex." },
           { "name": "Saving 80,000 Gold in Another World for My Retirement", "aliases": ["rougo ni sonaete isekai de 8-manmai no kinka wo tamemasu", "rougo 8-man"], "pop": 10, "note": "Not, not enjoyable, I guess." },
           { "name": "That Time I got Reincarnated as a Slime", "aliases": ["Tensei shitara Slime Datta Ken", "ttigraas", "tensura"], "pop": 67, "note": "I guess Rimuru inhabits a female body, but this one is too borderline." },
-          { "name": "Spirited Away", "aliases": ["sen to chihiro no kamikakushi"], "pop": 0, "note": "Spirited Away revolves around a girl who accidentally gets transported into a spirit world, so yes, it is an isekai." }
+          { "name": "Spirited Away", "aliases": ["sen to chihiro no kamikakushi"], "pop": 1, "note": "Spirited Away revolves around a girl who accidentally gets transported into a spirit world, so yes, it is an isekai." }
         ]
       },
       {
@@ -369,7 +369,7 @@
           { "name": "Isekai Quartet", "aliases": [], "pop": 77, "note": "~12 minutes per episode. Enjoyable garbo, per Heralen" },
           { "name": "The Disastrous Life of Saiki K.", "aliases": ["saiki k", "saiki", "saiki kusuo no psinan"], "pop": 94, "note": "~5 minutes per episode. Strange." },
           { "name": "Re:Zero - Starting Life in Another World", "aliases": ["rezero"], "pop": 67, "note": "I mean, they go over 30 minutes sometimes." },
-          { "name": "Re:Zero - Starting Life in Another World - Director's Cut", "aliases": ["rezero directors cut", "re zero directors cut"], "pop": 0, "note": "woah. another re:zero reference - this guy must like re:zero." }
+          { "name": "Re:Zero - Starting Life in Another World - Director's Cut", "aliases": ["rezero directors cut", "re zero directors cut"], "pop": 1, "note": "woah. another re:zero reference - this guy must like re:zero." }
         ]
       },
       {
@@ -426,7 +426,7 @@
             { "name": "Arata Kasuga", "anime": "Trinity Seven", "aliases": ["Superbia"], "pop": 36, "note": "" },
             { "name": "Lucifero", "anime": "Black Clover", "aliases": [], "pop": 42, "note": "" },
             { "name": "Natsuki Subaru (Lust IF)", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["natsuki subaru lust if", "subaru lust if", "lust if subaru", "lust if natsuki subaru"], "pop": 2, "note": "This is OUR favorite IF route. Tappei gifted us a banger for April Fool's." },
-            { "name": "Pot of Greed", "anime": "Yu-Gi-Oh!", "aliases": [], "pop": 0, "note": "I SUMMON POT OF GREED TO DRAW THREE ADDITIONAL CARDS FROM MY DECK" }
+            { "name": "Pot of Greed", "anime": "Yu-Gi-Oh!", "aliases": [], "pop": 1, "note": "I SUMMON POT OF GREED TO DRAW THREE ADDITIONAL CARDS FROM MY DECK" }
         ]
       }
     ]
@@ -445,7 +445,7 @@
           { "name": "Armed Girl's Machiavellianism", "aliases": ["armed girls", "machiavellianism", "busou shoujo machiavellianism"], "pop": 55, "note": "I LOVE THIS SHOW its so goofy" },
           { "name": "Sakurada Reset", "aliases": ["sagrada reset"], "pop": 32, "note": "11d chess ahh anime" },
           { "name": "Petting a Dog", "aliases": [], "pop": 4, "note": "This show is the only 11/10 in existence, per Heralen. I agree; I am now the Buddha." },
-          { "name": "Big Mac to, Susume", "aliases": ["big mac", "big mac anime", "big mac to susume", "suzume big mac", "suzume big mac ad", "suzume no tokimari x mcdonald's", "suzume mcdonalds ad"], "pop": 0, "note": "The indisputable greatest anime of all time. ba bum bum bam bum" }
+          { "name": "Big Mac to, Susume", "aliases": ["big mac", "big mac anime", "big mac to susume", "suzume big mac", "suzume big mac ad", "suzume no tokimari x mcdonald's", "suzume mcdonalds ad"], "pop": 1, "note": "The indisputable greatest anime of all time. ba bum bum bam bum" }
          ]
       },
       {
@@ -458,7 +458,7 @@
           { "name": "The NBA", "aliases": ["nba", "the national basketball association", "national basketball association"], "pop": 61, "note": "Lebron James + Katsuki Bakugo finna be lit" },
           { "name": "Brawl Stars / Supercell", "aliases": ["supercell", "brawl stars"], "pop": 68, "note": "The trailer for ts was actually so peak. Go check it out." },
           { "name": "Asphalt 9: Legends / Gameloft", "aliases": ["gameloft", "asphalt 9", "asphalt 9: legend"], "pop": 30, "note": "Who invited Tsu to this collab? (I did)" },
-          { "name": "Trill Burgers", "aliases": [], "pop": 0, "note": "Trill Burgers is a popular Houston smashburger restaurant co-founded by hip-hop artist Bun B. I have no idea how they got the My Hero Academia collab, but it's pretty cool ig." }
+          { "name": "Trill Burgers", "aliases": [], "pop": 1, "note": "Trill Burgers is a popular Houston smashburger restaurant co-founded by hip-hop artist Bun B. I have no idea how they got the My Hero Academia collab, but it's pretty cool ig." }
          ]
       },
       {
@@ -471,7 +471,7 @@
           { "name": "Rumi Usagiyama", "anime": "My Hero Academia", "aliases": ["mirko","rumi","usagiyama"], "pop": 65, "note": "We ALL goon to ts" },
           { "name": "Onyankopon", "anime": "Attack on Titan", "aliases": [], "pop": 47, "note": "Based black man." },
           { "name": "Sister Krone", "anime": "The Promised Neverland", "aliases": [], "pop": 72, "note": "Why did they draw her like that? :sob:" },
-          { "name": "Barack Ozma", "anime": "Baki", "aliases": ["ozma", "obama", "barack obama", "barack"], "pop": 0, "note": "tf is this show even about (peak)"}
+          { "name": "Barack Ozma", "anime": "Baki", "aliases": ["ozma", "obama", "barack obama", "barack"], "pop": 1, "note": "tf is this show even about (peak)"}
         ]
       },
       {
@@ -484,7 +484,7 @@
           { "name": "Shota Aizawa", "anime": "My Hero Academia", "aliases": ["aizawa", "eraser head","aizawa sensei"], "pop": 83, "note": "nomu cooked his dry-eyed russell brand looking ahh" },
           { "name": "Mr. Kimura", "anime": "Azumanga Daioh", "aliases": ["kimura", "kimura sensei"], "pop": 68, "note": "he likes high school girls, thats why" },
           { "name": "Shin Yasuda", "anime": "Horimiya", "aliases": ["yasuda sensei"], "pop": 31, "note": "another funny pdf (for legal reasons thats a joke)" },
-          { "name": "Nasa Yuzaki", "anime": "Tonikaku Kawaii", "aliases": ["nasa", "mr yuzaki", "yuzaki sensei"], "pop": 0, "note": "TONIKAKU KAWAII REFERENCE OH MY GAWWWWWWD" }
+          { "name": "Nasa Yuzaki", "anime": "Tonikaku Kawaii", "aliases": ["nasa", "mr yuzaki", "yuzaki sensei"], "pop": 1, "note": "TONIKAKU KAWAII REFERENCE OH MY GAWWWWWWD" }
         ]
       },
       {
@@ -874,7 +874,7 @@
           { "name": "Youkai", "aliases": ["Spirits", "Monsters"], "pop": 77, "note": "Features traditional supernatural spirits, demons, and monsters from Japanese folklore." },
           { "name": "Yuri", "aliases": ["Girls' Love", "GL", "Shoujo Ai"], "pop": 81, "note": "Centers on romantic and sexual relationships between female characters." },
           { "name": "Zombie", "aliases": ["Undead"], "pop": 74, "note": "Features reanimated corpses and survivors fighting off zombie outbreaks." },
-          { "name": "Cannibalism", "aliases": [], "pop": 0, "note": " w h a t " }
+          { "name": "Cannibalism", "aliases": [], "pop": 1, "note": " w h a t " }
         ]
       }
     ]
@@ -895,7 +895,7 @@
           { "name": "Doujinshi", "aliases": ["self published manga", "fan made comics"], "pop": 18, "note": "Either wholesome or the most vile shi you will ever read" },
           { "name": "Deodorant", "aliases": [""], "pop": 67, "note": "They probably need it." },
           { "name": "Shower", "aliases": ["bath"], "pop": 67, "note": "They probably need it." },
-          { "name": "Parking Pass", "aliases": ["parking", "parking spot", "parking ticket", "convention parking", "garage parking", "valet"], "pop": 0, "note": "I'd be surprised if some of the people attending anime conventions can ever get out of their car." }     
+          { "name": "Parking Pass", "aliases": ["parking", "parking spot", "parking ticket", "convention parking", "garage parking", "valet"], "pop": 1, "note": "I'd be surprised if some of the people attending anime conventions can ever get out of their car." }     
         ]
       },
       {
@@ -912,7 +912,7 @@
           { "name": "Toshiro Hijikata", "anime": "Gintama", "aliases": ["toshiro", "hijikata"], "pop": 55, "note": "freaky friday / your name ahh plotline" },
           { "name": "Nasa Yuzaki", "anime": "Tonikaku Kawaii", "aliases": ["nasa"], "pop": 67, "note": "TONIKAKU KAWAII REFERENCE OH MY GAWWWWWWD" },
           { "name": "Mai Sakurajima", "anime": "Bunny Girl Senpai", "aliases": ["mai"], "pop": 67, "note": "Technically speaking yes, but she actually dies in that timeline. also top ten sad moments in history" },
-          { "name": "Pickle", "anime": "Baki", "aliases": [], "pop": 0, "note": "Absolutely demolished Truck-kun. Pickle is who Tsukasa (from the big Stone) thinks he is." }
+          { "name": "Pickle", "anime": "Baki", "aliases": [], "pop": 1, "note": "Absolutely demolished Truck-kun. Pickle is who Tsukasa (from the big Stone) thinks he is." }
          ]
       },
       {
@@ -926,7 +926,7 @@
           { "name": "86", "aliases": ["Eighty-six"], "pop": 86, "note": " 86." },
           { "name": "Mushishi", "aliases": [], "pop": 68, "note": "Socrates level pull" },
           { "name": "Mononoke", "aliases": [], "pop": 32, "note": "Not Princess Mononoke, LSD Mononoke" },
-          { "name": "X", "aliases": ["x"], "pop": 0, "note": "(formerly known as Twitter)" }    
+          { "name": "X", "aliases": ["x"], "pop": 1, "note": "(formerly known as Twitter)" }    
         ]
       },
       {
@@ -942,7 +942,7 @@
           { "name": "Crunchyroll", "aliases": [], "pop": 17, "note": "You can rate anime on a five-star scale on Crunchyroll." },
           { "name": "Animepahe", "aliases": [], "pop": 8, "note": "shhhhhhhhh" },
           { "name": "Excel", "aliases": [], "pop": 67, "note": "I SAID NO EXCEL" },
-          { "name": "Google", "aliases": [], "pop": 0, "note": "Although discontinued after September 12, 2026, Google once allowed you to assign a thumbs-up or thumbs-down rating to shows if you searched them up." }
+          { "name": "Google", "aliases": [], "pop": 1, "note": "Although discontinued after September 12, 2026, Google once allowed you to assign a thumbs-up or thumbs-down rating to shows if you searched them up." }
         ]
       },
       {
@@ -955,7 +955,7 @@
           { "name": "Nasa Yuzaki", "anime": "Tonikaku Kawaii", "aliases": ["nasa"], "pop": 67, "note": "TONIKAKU KAWAII REFERENCE RAAAAAAAAAAAAAAAAAAH" },
           { "name": "Anne Frank", "anime": "The Diary of Anne Frank", "aliases": [], "pop": 2, "note": "*spoiler* sad ending :(" },
           { "name": "Morty Smith", "anime": "Rick and Morty: The Anime", "aliases": ["morty"], "pop": 2, "note": "Super duper mega tuff (also did mitosis a whole bunch)" },
-          { "name": "Rick Sanchez", "anime": "Rick and Morty: The Anime", "aliases": ["rick"], "pop": 0, "note": "Even more super duper mega tuff" }
+          { "name": "Rick Sanchez", "anime": "Rick and Morty: The Anime", "aliases": ["rick"], "pop": 1, "note": "Even more super duper mega tuff" }
         ]
       }
     ]
@@ -975,7 +975,7 @@
           { "name": "Field of Flowers", "anime": "Frieren: Beyond Journey's End", "aliases": [], "pop": 39, "note": "Ts beautiful :teary-eyes:" },
           { "name": "Angelic Transformation Chant from Panty & Stocking", "anime": "Panty & Stocking", "aliases": ["Angelic Transformation Chant from Panty and Stocking", "Panty and Stockings Angelic Transformation Chant", "panty and stocking spell", "panty and stocking", "panty and stocking incantation", "Backlace", "Stripes I", "Stripes II"], "pop": 8, "note": "O pitiful shadow lost in the darkness. O evil spirit born of those drifting between Heaven and Earth. May the thunderous power from the garments of these holy delicate maidens strike down upon you with great vengeance and furious anger. Shattering your loathsome impurity and returning you from whence you came. Repent, motherf*****!" },
           { "name": "Appraisal", "anime": "Every Isekai Ever", "aliases": [], "pop": 67, "note": "Literally every single isekai anime has this specific spell." },
-          { "name": "Heal", "anime": "Redo of a Healer", "aliases": ["Heal from Redo of a Healer, Redo of a Healer Heal"], "pop": 0, "note": "The MOST vile spell of all time" }
+          { "name": "Heal", "anime": "Redo of a Healer", "aliases": ["Heal from Redo of a Healer, Redo of a Healer Heal"], "pop": 1, "note": "The MOST vile spell of all time" }
         ]
       },
       {
@@ -989,7 +989,7 @@
           { "name": "Neon Genesis Evangelion", "aliases": ["nge","evangelion"], "pop": 38, "note": "This is what Evangelion warned us about" },
           { "name": "Suzume", "aliases": ["big mac to, susume"], "pop": 11, "note": "[Guy reading from a golden book]" },
           { "name": "The Devil Is a Part-Timer!", "aliases": ["Hataraku Maou-sama!"], "pop": 18, "note": "This show might have singlehandedly saved McDonald's PR in Japan" },
-          { "name": "Kiki's Delivery Service", "aliases": ["kikis", "majo no takkyubin"], "pop": 0, "note": "Kiki (and Jiji) deadass built like a MHA Season 8 character here" }
+          { "name": "Kiki's Delivery Service", "aliases": ["kikis", "majo no takkyubin"], "pop": 1, "note": "Kiki (and Jiji) deadass built like a MHA Season 8 character here" }
          ]
       },
       {
@@ -1002,7 +1002,7 @@
           { "name": "Casca", "anime": "Berserk", "aliases": [], "pop": 77, "note": "why did this have to happen to her" },
           { "name": "Lemon Yakishio", "anime": "Makeine: Too Many Losing Heroines!", "aliases": ["lemon", "yakishio"], "pop": 45, "note": "We are ALL salivating" },
           { "name": "Ed", "anime": "Cowboy Bebop", "aliases": ["Radical Edward", "Edward Wong Hau Pepelu Tivrusky IV"], "pop": 26, "note": "ts me fr fr" },
-          { "name": "Ryuunosuke Fujinami", "anime": "Urusei Yatsura", "aliases": ["Ryuunosuke", "Fujinami"], "pop": 0, "note": "Her fiance is Nagisa Shiowatari, who is a femboy - so they're straight, but in a gay way." }
+          { "name": "Ryuunosuke Fujinami", "anime": "Urusei Yatsura", "aliases": ["Ryuunosuke", "Fujinami"], "pop": 1, "note": "Her fiance is Nagisa Shiowatari, who is a femboy - so they're straight, but in a gay way." }
         ]
       },
       {
@@ -1016,7 +1016,7 @@
           { "name": "Paledusk", "anime": "Gachiakuta OP 1", "aliases": [""], "pop": 55, "note": "Enjoyable 'akuta'" },
           { "name": "Yuki Chiba", "anime": "JoJo's Bizarre Adventure: Steel Ball Run ED 1", "aliases": [""], "pop": 18, "note": "Possibly the worst artist of all time." },
           { "name": "TOOBOE", "anime": "Scum of the Brave OP 1", "aliases": [""], "pop": 15, "note": "Kenshi Yonezu but more unhinged" },
-          { "name": "Freddy Mercury", "anime": "The Great Pretender ED 1", "aliases": ["mercury"], "pop": 0, "note": "This ending always hits." }
+          { "name": "Freddy Mercury", "anime": "The Great Pretender ED 1", "aliases": ["mercury"], "pop": 1, "note": "This ending always hits." }
         ]
       },
       {
@@ -1031,7 +1031,7 @@
           { "name": "YouTube", "aliases": ["yt", "mobshow"], "pop": 47, "note": "We call this slop." },
           { "name": "animemusicquiz", "aliases": ["Anime Music Quiz", "amq"], "pop": 32, "note": "I'm so glad this exists." },
           { "name": "Google", "aliases": ["Google doodle", "halloween google doodle", "google halloween game", "champion island"], "pop": 67, "note": "Yeah, it's not the Animeillion this time." },
-          { "name": "Animeillion", "aliases": ["this game", "anime krillion"], "pop": 0, "note": "Good answer. The best answer, in fact." }
+          { "name": "Animeillion", "aliases": ["this game", "anime krillion"], "pop": 1, "note": "Good answer. The best answer, in fact." }
         ]
       }
     ]
@@ -1077,7 +1077,7 @@
           { "name": "Assassination", "anime": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat", "aliases": ["Fighter Jet", "Missile", "Getting assassinated", "Betrayed"], "pop": 35, "note": "Loid would never" },
           { "name": "Button", "anime": "Isekai Quartet", "aliases": ["Red Button", "Pressing a button", "Clicking a button"], "pop": 30, "note": "This show is enjoyable garbo, per Heralen. I agree. I enjoyed ts like Tom Pearl" },
           { "name": "Blinking", "anime": "Re:Zero -Starting Life in Another World-", "aliases": ["Blinked", "Blinking eyes", "Closed their eyes"], "pop": 67, "note": "Satella devious for this shi" },
-          { "name": "Crushed by a Vending Machine", "anime": "Reincarnated as a Vending Machine, Now I Wander the Dungeon", "aliases": ["Hit by vending machine", "Getting hit vending machine", "Crushed by a vending machine", "Getting crushed by a vending machine", "Squashed by a vending machine", "Vending Machine fall on you", "Vending Machine"], "pop": 0, "note": "If you can't beat em', join em'" }
+          { "name": "Crushed by a Vending Machine", "anime": "Reincarnated as a Vending Machine, Now I Wander the Dungeon", "aliases": ["Hit by vending machine", "Getting hit vending machine", "Crushed by a vending machine", "Getting crushed by a vending machine", "Squashed by a vending machine", "Vending Machine fall on you", "Vending Machine"], "pop": 1, "note": "If you can't beat em', join em'" }
         ]
       },
       {
@@ -1090,7 +1090,7 @@
           { "name": "Kaguya-sama: Love Is War", "aliases": ["Kaguya-sama", "Love Is War", "Kaguya-sama: Love Is War -The First Kiss That Never Ends-"], "pop": 80, "note": "We are ALL salivating for Ice Kaguya" },
           { "name": "Rascal Does Not Dream of a Dreaming Girl", "aliases": ["Bunny Girl Senpai", "Rascal Does Not Dream of Bunny Girl Senpai", "Seishun Buta Yarou", "Rascal Does Not Dream of Santa Claus"], "pop": 75, "note": "It's ending - noooooooooooo" },
           { "name": "Tokyo Revengers", "aliases": [], "pop": 40, "note": "The arc is literally called The Christmas Showdown Arc" },
-          { "name": "Sanda", "aliases": [], "pop": 0, "note": "This series was authored by Paru Itagaki, who also made Beastars. Her dad wrote Baki. I'm not really surprised." }
+          { "name": "Sanda", "aliases": [], "pop": 1, "note": "This series was authored by Paru Itagaki, who also made Beastars. Her dad wrote Baki. I'm not really surprised." }
          ]
       },
       {
@@ -1105,7 +1105,7 @@
           { "name": "Fushi", "anime": "To Your Eternity", "aliases": ["The Beholder"], "pop": 71, "note": "Fushi has the ability to turn into anybody who has left an impact on his heart. Anyone in the eyes of 'the beholder'." },
           { "name": "Mew", "anime": "Pokémon", "aliases": [], "pop": 31, "note": "Apparently the genetic ancestor of all Pokemon (yams)" },
           { "name": "Oingo", "anime": "JoJo's Bizarre Adventure", "aliases": [], "pop": 12, "note": "Episode was mad funny, according to William" },
-          { "name": "No-Face", "anime": "Spirited Away", "aliases": ["No face", "Kaonashi"], "pop": 0, "note": "We ALL know No-Face is mad thicc" }
+          { "name": "No-Face", "anime": "Spirited Away", "aliases": ["No face", "Kaonashi"], "pop": 1, "note": "We ALL know No-Face is mad thicc" }
         ]
       },
       {
@@ -1315,7 +1315,7 @@
           { "name": "Monthly Girls' Nozaki-kun", "aliases": ["Gekkan Shoujo Nozaki-kun", "Monthly Girls Nozaki-kun"], "pop": 2, "note": "The origin of the 'sports commentators commentate anime' meme" },
           { "name": "Hell's Paradise", "aliases": ["Jigokuraku", "Hells Paradise"], "pop": 2, "note": "Uh oh bad fu**ing word in the title" },
           { "name": "Tonikaku Kawaii", "aliases": ["Tonikawa"], "pop": 67, "note": "Nice try, but no. Tonikawa does not currently have 1 million members on MAL. I'll give you some points though." },
-          { "name": "Nichijou", "aliases": ["Nichijou - My Ordinary Life", "My Ordinary Life"], "pop": 0, "note": "They tell me, 'Keep it simple, I tell them, 'Take it slow.' I feed and water an idea so I let it grow. - The Living Tombstone" }
+          { "name": "Nichijou", "aliases": ["Nichijou - My Ordinary Life", "My Ordinary Life"], "pop": 1, "note": "They tell me, 'Keep it simple, I tell them, 'Take it slow.' I feed and water an idea so I let it grow. - The Living Tombstone" }
         ]
       },
       {
@@ -1371,7 +1371,7 @@
           { "name": "Oita", "anime": "Suzume", "aliases": ["Oita Prefecture"], "pop": 2, "note": "Istg Suzume visits like every single prefecture in the movie (moving like prime IShowSpeed)." },
           { "name": "Miyazaki", "anime": "Suzume", "aliases": ["Miyazaki Prefecture"], "pop": 4, "note": "Istg Suzume visits like every single prefecture in the movie (moving like prime IShowSpeed)." },
           { "name": "Okinawa", "anime": "Sk8 the Infinity", "aliases": ["Okinawa Prefecture"], "pop": 67, "note": "Yeah nah this isn't niche" },
-          { "name": "Saga", "anime": "Zombie Land Saga", "aliases": ["Saga Prefecture"], "pop": 0, "note": "Like 'Tokyo Revengers', Zombie Land Saga contains the name of the prefecture in its title, albeit in a more clever fashion. The name of the prefecture is Land." }
+          { "name": "Saga", "anime": "Zombie Land Saga", "aliases": ["Saga Prefecture"], "pop": 1, "note": "Like 'Tokyo Revengers', Zombie Land Saga contains the name of the prefecture in its title, albeit in a more clever fashion. The name of the prefecture is Land." }
         ]
       }
     ]
@@ -1471,8 +1471,8 @@
           { "name": "Win", "aliases": [], "pop": 4, "note": "the katsu in tonkatsu, at least that it feels like" },
           { "name": "Fight", "aliases": [], "pop": 3, "note": "Fight club reference?" },
           { "name": "Always", "aliases": [], "pop": 2, "note": "It's always been our dream!!!" },
-          { "name": "Been", "aliases": [], "pop": 1, "note": "A one-time verb, nothing special" },
-          { "name": "Dream", "aliases": [], "pop": 0, "note": "'I have a dream...' - Martin Luther King Jr." }
+          { "name": "Been", "aliases": [], "pop": 2, "note": "A one-time verb, nothing special" },
+          { "name": "Dream", "aliases": [], "pop": 1, "note": "'I have a dream...' - Martin Luther King Jr." }
         ]
       },
       {
@@ -1480,14 +1480,14 @@
         "sector": "ANIME",
         "prompt": "Name an anime with a Arabic numeral in its English or Japanese title (season numbers do not count)",
         "hint": "1, 2, 3, 4, 5, 6, 7, 8, 9, or 0. Season numbers do not count. Spelled-out numbers (such as in One Piece) also do not count.",
-        "geminiinstructions": "Instead of rating anime by popularity, rate the anime by the number it has in its title. For example, '86' would get a pop score of 86 and 'Mob Pyscho 100' would get a score of 100. Numbers that are not integers between 1 and 100 should default to the nearest valid number. ABSOLUTELY NO CHARACTER NAMES ACCEPTED FOR THIS QUESTION",
+        "geminiinstructions": "Instead of rating anime by popularity, rate the anime by the number it has in its title. For example, '86' would get a pop score of 86 and 'Mob Pyscho 100' would get a score of 100. Numbers that are not integers between 0 and 100 should default to the nearest valid number. ABSOLUTELY NO CHARACTER NAMES ACCEPTED FOR THIS QUESTION. If there is more than one number, pick the smallest.",
         "answers": [
           { "name": "Mob Psycho 100", "aliases": ["MP100", "mob psycho 1"], "pop": 100, "note": "Yo mob chill" },
-          { "name": "86", "aliases": [], "pop": 86, "note": "86" },
+          { "name": "86", "aliases": ["86"], "pop": 86, "note": "86" },
+          { "name": "Kaiju No.8", "aliases": [], "pop": 8, "note": "opening mad tuff" },
           { "name": "5 Centimeters per Second", "aliases": ["Byousoku 5 Centimeter", "5 cm/s"], "pop": 5, "note": ":sob:" },
-          { "name": "Steins;Gate 0", "aliases": ["steins gate 0"], "pop": 0, "note": "MORE THAN ONE ANIMEILLION???" },
-          { "name": "Jujutsu Kaisen 0", "aliases": ["Jujutsu Kaisen 0 Movie", "JJK 0"], "pop": 0, "note": "MORE THAN ONE ANIMEILLION???" }
-         ]
+          { "name": "Steins;Gate 0", "aliases": ["steins gate 0"], "pop": 1, "note": "MORE THAN ONE ANIMEILLION???" }
+        ]
       },
       {
         "id": "d9-3",
@@ -1501,7 +1501,7 @@
           { "name": "Kyojuro Rengoku", "anime": "Demon Slayer", "aliases": ["Rengoku", "Fire Hashira"], "pop": 86, "note": "Just look at him, he clearly is a master of water" },
           { "name": "Charizard", "anime": "Pokémon", "aliases": ["Lizardon"], "pop": 75, "note": "doragon" },
           { "name": "Bazz-B", "anime": "Bleach: Thousand-Year Blood War", "aliases": ["Bazzard Black"], "pop": 35, "note": "gang slime your barber"},
-          { "name": "Rin Shima", "anime": "Laid-Back Camp", "aliases": ["rin", "shima", "laid back camp girl", "yuru camp girl", "blue haired girl from laid back camp", "blue haired girl from yuru camp"], "pop": 0, "note": "She's really good at making fires, take it or leave it." }
+          { "name": "Rin Shima", "anime": "Laid-Back Camp", "aliases": ["rin", "shima", "laid back camp girl", "yuru camp girl", "blue haired girl from laid back camp", "blue haired girl from yuru camp"], "pop": 1, "note": "She's really good at making fires, take it or leave it." }
         ]
       },
       {
@@ -1515,7 +1515,7 @@
           { "name": "Kaguya-sama: Love Is War", "aliases": ["Kaguya sama", "Love is war"], "pop": 64, "note": "OH LOVE ME MISTER OOH MISTER" },
           { "name": "Bobobo-bo Bo-bobo", "aliases": ["bobobobo bobobo"], "pop": 39, "note": "This manga series contains an iconic silly character popularity poll, one that has inspired countless other mangaka's works (including Hajime Komoto, the creator of Mashle)." },
           { "name": "Tonikaku Kawaii", "aliases": ["Tonikawa"], "pop": 25, "note": "TONIKAKU KAWAII REFERENCE OH MY GAWWWWWWD" },
-          { "name": "Black Torch", "aliases": [], "pop": 0, "note": "Canceled in Jump Square after just 19 chapters from 2016 to 2018 due to low rankings, it gained a massive cult following online (especially in Western circles) and later received a full 12-episode anime adaptation." }
+          { "name": "Black Torch", "aliases": [], "pop": 1, "note": "Canceled in Jump Square after just 19 chapters from 2016 to 2018 due to low rankings, it gained a massive cult following online (especially in Western circles) and later received a full 12-episode anime adaptation." }
         ]
       },
       {
@@ -1534,7 +1534,7 @@
             { "name": "Magic from Witch Hat Atelier", "anime": "Witch Hat Atelier", "aliases": ["Sigils", "Glyph Magic"], "pop": 30, "note": "Legitimately one of the coolest power systems devised in anime" },
             { "name": "Sigils from Darwin's Game", "anime": "Darwin's Game", "aliases": [], "pop": 17, "note": "More depressing Witch Hat Atelier" },
             { "name": "Trion and Triggers", "anime": "World Trigger", "aliases": ["Trion", "Triggers"], "pop": 12, "note": "What rhymes with bigger?" },
-            { "name": "Invisible Black Matter", "anime": "Ajin: Demi-Human", "aliases": ["ibm", "ajin power system", "ajin", "black ghosts"], "pop": 0, "note": "I didn't know International Business Machines Corporation (IBM) had a dedicated power system - actually they're called PSU's" }
+            { "name": "Invisible Black Matter", "anime": "Ajin: Demi-Human", "aliases": ["ibm", "ajin power system", "ajin", "black ghosts"], "pop": 1, "note": "I didn't know International Business Machines Corporation (IBM) had a dedicated power system - actually they're called PSU's" }
         ]
       }
     ]
@@ -1558,7 +1558,7 @@
           { "name": "Magic", "anime": "My Hero Academia", "aliases": [], "pop": 8, "note": "Los Angeles Lakers legend is all im sayin" },
           { "name": "Luminescence", "anime": "My Hero Academia", "aliases": [], "pop": 5, "note": "The 'supposed' first quirk used by the Qing Qing Glowing Baby who got low-diffed by AFO" },
           { "name": "Wooden Swords From His Hands", "anime": "My Hero Academia", "aliases": [], "pop": 2, "note": "A Quirk in My Hero Academia: Vigilantes used by Jube Namimaru. It's widely noted as a nod to Marvel's Wolverine." },
-          { "name": "Spray Bottle", "anime": "My Hero Academia", "aliases": [], "pop": 0, "note": "Yeah nah this is ridiculous" }
+          { "name": "Spray Bottle", "anime": "My Hero Academia", "aliases": [], "pop": 1, "note": "Yeah nah this is ridiculous" }
         ]
       },
       {
@@ -1578,7 +1578,7 @@
           { "name": "Do It Yourself!!", "aliases": ["diy"], "pop": 16, "note": "🪚 ahh anime" },
           { "name": "Ruri Rocks!", "aliases": [], "pop": 22, "note": "yo the yams are getting outta hand" },
           { "name": "Mono", "aliases": [], "pop": 8, "note": "sha la la la" },
-          { "name": "Girls' Last Tour", "aliases": ["Shoujo Shuumatsu Ryokou", "girls last tour", "girls last larp"], "pop": 0, "note": "Not the most niche necessarily, but the most underrated. It's also *barely* CGDCT (since it has no ecchi 😔)." }
+          { "name": "Girls' Last Tour", "aliases": ["Shoujo Shuumatsu Ryokou", "girls last tour", "girls last larp"], "pop": 1, "note": "Not the most niche necessarily, but the most underrated. It's also *barely* CGDCT (since it has no ecchi 😔)." }
          ]
       },
       {
@@ -1591,7 +1591,7 @@
           { "name": "Yuji Itadori", "anime": "Jujutsu Kaiden", "aliases": ["Yuji", "Itadori"], "pop": 94, "note": "Typa chicken finger in school lunches" },
           { "name": "The Smiling Titan", "anime": "Attack on Titan", "aliases": ["Dina Fritz"], "pop": 55, "note": ":D" },
           { "name": "En", "anime": "Dorohedoro", "aliases": ["Mr en", "Mr. En", "Yeon", "Boss En"], "pop": 45, "note": "even worse shrooms" },
-          { "name": "Deku", "anime": "My Hero Academia", "aliases": ["Izuku Midoriya", "Izuku", "Midoriya"], "pop": 0, "note": "I also eat hair." }
+          { "name": "Deku", "anime": "My Hero Academia", "aliases": ["Izuku Midoriya", "Izuku", "Midoriya"], "pop": 1, "note": "I also eat hair." }
         ]
       },
       {
@@ -1606,8 +1606,8 @@
           { "name": "Christian Bale", "anime": "Howl's Moving Castle (Bale)", "aliases": ["Bale"], "pop": 63, "note": "voiced the big howl" },
           { "name": "Robert Pattinson", "anime": "The Boy and the Heron (The Gray Heron)", "aliases": ["Pattinson"], "pop": 35, "note": "birhd." },
           { "name": "Willem Dafoe", "anime": "Tales from Earthsea (Cob)", "aliases": ["Dafoe"], "pop": 16, "note": "Top ten movies no one has ever seen (except me)" },
-          { "name": "Huxley Westemeier", "anime": "Lonely Castle in the Mirror (Rion Mizumori), The First Slam Dunk (Junpei)", "aliases": ["Huxley", "Westemeier"], "pop": 1, "note": "Brian's opp (i know this guy from isef)" },
-          { "name": "Hayao Miyazaki", "anime": "Mei and the Kittenbus (Totoro/Catbus), Imaginary Flying Machines (Narrator)", "aliases": ["Miyazaki"], "pop": 0, "note": "Yes, the kingpin of Ghibli. However, he's only voice acted in Ghibli shorts that are technically only supposed to be watched at the Ghibli museum." }
+          { "name": "Huxley Westemeier", "anime": "Lonely Castle in the Mirror (Rion Mizumori), The First Slam Dunk (Junpei)", "aliases": ["Huxley", "Westemeier"], "pop": 2, "note": "Brian's opp (i know this guy from isef)" },
+          { "name": "Hayao Miyazaki", "anime": "Mei and the Kittenbus (Totoro/Catbus), Imaginary Flying Machines (Narrator)", "aliases": ["Miyazaki"], "pop": 1, "note": "Yes, the kingpin of Ghibli. However, he's only voice acted in Ghibli shorts that are technically only supposed to be watched at the Ghibli museum." }
         ]
       },
       {
@@ -1630,7 +1630,7 @@
           { "name": "Punch Line", "aliases": [], "pop": 10, "note": "This guy a freaaak" },
           { "name": "Kaiba", "aliases": [], "pop": 18, "note": "Not as much 'Freaky Friday' as it is 'body swap'. Memories are stored on chips, and people routinely swap bodies" },
           { "name": "Urusei Yatsura", "aliases": [], "pop": 27, "note": "Yo that Ranma 1/2 author on some crack (crack :p)" },
-          { "name": "KonoSuba", "aliases": ["KonoSuba: God's Blessing on This Wonderful World!"], "pop": 0, "note": "Princess Iris should have anyone EXCEPT kazuma" }
+          { "name": "KonoSuba", "aliases": ["KonoSuba: God's Blessing on This Wonderful World!", "KonoSuba: God's Blessing on This Wonderful World! 3", "KonoSuba Season 3", "KonoSuba s3"], "pop": 1, "note": "Princess Iris should have anyone EXCEPT kazuma" }
         ]
       }
     ]

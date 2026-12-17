@@ -1211,7 +1211,7 @@
             const rarityFactor = 100 - popularity;
             const rarityCurve = Math.pow(rarityFactor / 99, 1.35);
             const elevationGained = Math.min(1000, Math.round(100 + rarityCurve * 900));
-            const pointsGained = Math.round(elevationGained * (1 + rarityFactor / 100));
+            const pointsGained = Math.round(elevationGained * (1 + (rarityFactor + 1) / 100));
 
             if (popularity >= 90) {
                 return {
@@ -1553,7 +1553,12 @@
             if (roundSolved) return;
 
             if (aiVerdict && aiVerdict.isValid) {
-                const clampedPop = Math.max(0.5, Math.min(98, Number(aiVerdict.popularity) || 25));
+                const clampedPop = Math.max(0.5, Math.min(99, Number(aiVerdict.popularity) || 25));
+
+                if (clampedPop === 67){
+                    clampedPop = 66
+                }
+
                 const aiMatch = {
                     name: aiVerdict.canonicalName || rawVal,
                     anime: aiVerdict.animeTitle || "",
@@ -1728,7 +1733,7 @@
                 animateValue(popEl, 100, match.pop, 700, "%");
                 animateValue(elevEl, 0, result.elevation, 850, "m", "+");
 
-                const rarityBarPct = Math.max(5, Math.min(100, 100 - match.pop));
+                const rarityBarPct = Math.max(5, Math.min(100, 100 + 1 - match.pop));
                 setTimeout(() => { barEl.style.width = `${rarityBarPct}%`; }, 60);
             } else {
                 card.classList.add('border-slate-700');
@@ -2002,7 +2007,7 @@
         function getAscentEmojiGrid(history) {
             return history.map(item => {
                 if (item.status !== 'success') return '⬛';
-                if (item.pop === 0) return '🟨';
+                if (item.pop === 1) return '🟨';
                 if (item.pop === 67) return '😂'
                 if (item.pop <= 20) return '🟪';
                 if (item.pop <= 40) return '🟥';
