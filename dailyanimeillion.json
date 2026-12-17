@@ -39,7 +39,7 @@
           { "name": "Ryo Asuka", "anime": "Devilman Crybaby", "aliases": ["Ryo", "Asuka"], "pop": 55, "note": "I hate this man with a burning passion. Also he's gay (?)" },
           { "name": "Hakudoshi", "anime": "Inuyasha", "aliases": [], "pop": 27, "note": "I would say 'yaaaams' but hes actually a femboy - and also a child" },
           { "name": "Irisviel von Einzbern", "anime": "Fate/Stay Night", "aliases": ["Irisviel"], "pop": 21, "note": "yaaaaams" },
-          { "name": "Isla", "anime": "Plastic Memories", "aliases": [], "pop": 15, "note": "SON IM CRINE :sob:" },
+          { "name": "Isla", "anime": "Plastic Memories", "aliases": [], "pop": 15, "note": "SON IM CRINE 😭" },
           { "name": "Mob", "anime": "Mob Psycho 100", "aliases": [], "pop": 13, "note": "Only at 100% though" },
           { "name": "Ken Takakura", "anime": "Dandadan", "aliases": ["Okarun", "Takakura"], "pop": 1, "note": "Goofy ahh form, but also mega tuff, I don't know where to stand." }
          ]
@@ -305,7 +305,7 @@
             { "name": "Now That We Draw", "aliases": ["Kakunaru Ue wa"], "pop": 46, "note": "It premieres on January 8, 2027" },
             { "name": "The Guy She Was Interested in Wasn't a Guy at All", "aliases": ["TGSWIIWAGAA", "Green Yuri", "KiniOto", "Kininatteru Hito ga Otoko ja Nakatta"], "pop": 62, "note": "It premieres on January 8, 2027" },
             { "name": "Untitled Evangelion Project", "aliases": ["untitled evangelion", "evangelion","nge", "neon genesis evangelion"], "pop": 12, "note": "Didn't even know this existed." },
-            { "name": "There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her Season 2", "aliases": ["There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her", "There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her s2", "Yuusha party ni kawaii ko ga ita no de, kokuhaku shite mita 2nd season", "There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her 2nd Season", "Yuusha party ni kawaii ko ga ita no de, kokuhaku shite mita"], "pop": 1, "note": "No scheduled release date. Hope the animation is better because the story might be peak." }
+            { "name": "There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her Season 2", "aliases": ["There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her", "There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her s2", "Yuusha party ni kawaii ko ga ita no de, kokuhaku shite mita 2nd season", "There Was A Cute Girl in the Hero's Party, so I Tried Confessing to Her 2nd Season", "Yuusha party ni kawaii ko ga ita no de, kokuhaku shite mita", "yuukawa s2", "yuukawa season 2", "ypkk s2"], "pop": 1, "note": "No scheduled release date. Hope the animation is better because the story might be peak." }
         ]
       }
     ]
@@ -470,7 +470,7 @@
           { "name": "Yoruichi Shihoin", "anime": "Bleach", "aliases": ["yoruichi", "shihoin"], "pop": 88, "note": "yaaaams" },
           { "name": "Rumi Usagiyama", "anime": "My Hero Academia", "aliases": ["mirko","rumi","usagiyama"], "pop": 65, "note": "We ALL goon to ts" },
           { "name": "Onyankopon", "anime": "Attack on Titan", "aliases": [], "pop": 47, "note": "Based black man." },
-          { "name": "Sister Krone", "anime": "The Promised Neverland", "aliases": [], "pop": 72, "note": "Why did they draw her like that? :sob:" },
+          { "name": "Sister Krone", "anime": "The Promised Neverland", "aliases": [], "pop": 72, "note": "Why did they draw her like that? 😭" },
           { "name": "Barack Ozma", "anime": "Baki", "aliases": ["ozma", "obama", "barack obama", "barack"], "pop": 1, "note": "tf is this show even about (peak)"}
         ]
       },
@@ -1485,7 +1485,7 @@
           { "name": "Mob Psycho 100", "aliases": ["MP100", "mob psycho 1"], "pop": 100, "note": "Yo mob chill" },
           { "name": "86", "aliases": ["86"], "pop": 86, "note": "86" },
           { "name": "Kaiju No.8", "aliases": [], "pop": 8, "note": "opening mad tuff" },
-          { "name": "5 Centimeters per Second", "aliases": ["Byousoku 5 Centimeter", "5 cm/s"], "pop": 5, "note": ":sob:" },
+          { "name": "5 Centimeters per Second", "aliases": ["Byousoku 5 Centimeter", "5 cm/s"], "pop": 5, "note": "😭" },
           { "name": "Steins;Gate 0", "aliases": ["steins gate 0"], "pop": 1, "note": "MORE THAN ONE ANIMEILLION???" }
         ]
       },
@@ -1570,10 +1570,10 @@
           { "name": "K-On!", "aliases": ["K-ON", "kon"], "pop": 96, "note": "I see you..." },
           { "name": "Bocchi the Rock!", "aliases": ["Bocchi the Rock", "bocchi"], "pop": 93, "note": "'distortion, its motion' - agreed. :p" },
           { "name": "Laid-Back Camp", "aliases": ["Yuru Camp"], "pop": 84, "note": "I once guessed 'yuru camp' on Bocchi the Rock, whoopsie" },
-          { "name": "Lucky Star", "aliases": ["rakki suta"], "pop": 88, "note": ":DDD, also whats with the strange ending themes" },
+          { "name": "Lucky Star", "aliases": ["rakki suta"], "pop": 88, "note": "😊, also whats with the strange ending themes" },
           { "name": "Azumanga Daioh", "aliases": ["azumanga"], "pop": 75, "note": "i wish a were a bird" },
           { "name": "Nichijou", "aliases": ["Nichijou My Ordinary Life"], "pop": 80, "note": "They tell me, 'Keep it simple, I tell them, 'Take it slow.' I feed and water an idea so I let it grow. - The Living Tombstone" },
-          { "name": "A Place Further Than the Universe", "aliases": ["Sora yori mo Tooi Basho", "yorimoi", "sora yori", "APFTTU"], "pop": 71, "note": ":sob:" },
+          { "name": "A Place Further Than the Universe", "aliases": ["Sora yori mo Tooi Basho", "yorimoi", "sora yori", "APFTTU"], "pop": 71, "note": "😭" },
           { "name": "Jellyfish Can't Swim in the Night", "aliases": ["Jellyfish cant swim at night", "Yoru no Kurage wa Oyogenai"], "pop": 18, "note": "SIX SEVEENNNN (elite ball knowledge)" },
           { "name": "Do It Yourself!!", "aliases": ["diy"], "pop": 16, "note": "🪚 ahh anime" },
           { "name": "Ruri Rocks!", "aliases": [], "pop": 22, "note": "yo the yams are getting outta hand" },
@@ -1585,11 +1585,12 @@
         "id": "d10-3",
         "sector": "CHARACTER",
         "prompt": "Name an anime character who has eaten a body part",
-        "hint": "It has to have happened at least once, and it must be a body part of a humanoid creature",
+        "hint": "It has to have happened at least once, and it must be a body part of a humanoid creature.",
         "answers": [
-          { "name": "Denji", "anime": "Chainsaw Man", "aliases": [], "pop": 16, "note": "makima yams (literally)" },
+          { "name": "Denji", "anime": "Chainsaw Man", "aliases": [], "pop": 85, "note": "makima yams (literally)" },
           { "name": "Yuji Itadori", "anime": "Jujutsu Kaiden", "aliases": ["Yuji", "Itadori"], "pop": 94, "note": "Typa chicken finger in school lunches" },
-          { "name": "The Smiling Titan", "anime": "Attack on Titan", "aliases": ["Dina Fritz"], "pop": 55, "note": ":D" },
+          { "name": "Evangelion Unit-01", "anime": "Neon Genesis Evangelion", "aliases": ["unit 01"], "pop": 70, "note": "rip Zeruel..." },
+          { "name": "The Smiling Titan", "anime": "Attack on Titan", "aliases": ["Dina Fritz"], "pop": 55, "note": "😃" },
           { "name": "En", "anime": "Dorohedoro", "aliases": ["Mr en", "Mr. En", "Yeon", "Boss En"], "pop": 45, "note": "even worse shrooms" },
           { "name": "Deku", "anime": "My Hero Academia", "aliases": ["Izuku Midoriya", "Izuku", "Midoriya"], "pop": 1, "note": "I also eat hair." }
         ]
@@ -1618,19 +1619,109 @@
         "answers": [
           { "name": "Your Name.", "aliases": ["Your Name", "Kimi no Na wa"], "pop": 99, "note": "taki lowk a freeeak" },
           { "name": "Kokoro Connect", "aliases": [], "pop": 76, "note": "Yamada and the seven witches but less kissing and more depression" },
-          { "name": "Yamada-kun and the Seven Witches", "aliases": ["Yamada-kun to 7-nin no Majo"], "pop": 84, "note": "Holy shi theres so much kissing :o" },
+          { "name": "Yamada-kun and the Seven Witches", "aliases": ["Yamada-kun to 7-nin no Majo"], "pop": 84, "note": "Holy shi theres so much kissing 🤤" },
           { "name": "Dragon Ball Z", "aliases": ["DBZ"], "pop": 92, "note": "Generational sell from Captain Ginyu (and it happens again...)" },
           { "name": "One Piece", "aliases": [], "pop": 73, "note": "Trafalgar Law Op-Op Fruit creating ops" },
-          { "name": "Rascal Does Not Dream of Bunny Girl Senpai", "aliases": ["Seishun Buta Yarou", "bunny girl senpai"], "pop": 66, "note": "It should have been me not her :0 - Nodoka also built like ram" },
-          { "name": "JoJo's Bizarre Adventure: Golden Wind", "aliases": ["JoJo's Bizarre Adventure", "JoJos Part 5", "JoJo Part 5", "Vento Aureo", "Golden Wind"], "pop": 70, "note": "What is jojos even about :sob:" },
+          { "name": "Rascal Does Not Dream of Bunny Girl Senpai", "aliases": ["Seishun Buta Yarou", "bunny girl senpai"], "pop": 66, "note": "It should have been me not her 😬 - Nodoka also built like ram" },
+          { "name": "JoJo's Bizarre Adventure: Golden Wind", "aliases": ["JoJo's Bizarre Adventure", "JoJos Part 5", "JoJo Part 5", "Vento Aureo", "Golden Wind", "Jojo"], "pop": 70, "note": "What is jojos even about 😭" },
           { "name": "The Disastrous Life of Saiki K.", "aliases": ["Saiki Kusuo no Psi-nan", "Saiki K."], "pop": 59, "note": "Saiki accidentally swaps bodies with Teruhashi (crazy sell)" },
-          { "name": "Gintama", "aliases": [], "pop": 63, "note": "Truck-kun doing wonders :D" },
+          { "name": "Gintama", "aliases": [], "pop": 63, "note": "Truck-kun doing wonders 😊" },
           { "name": "Fairy Tail", "aliases": [], "pop": 50, "note": "guess we gotta watch fairy tail" },
-          { "name": "A Whisker Away", "aliases": ["Nakitai Watashi wa Neko o Kaburu"], "pop": 67, "note": "Yes, but not really" },
           { "name": "Punch Line", "aliases": [], "pop": 10, "note": "This guy a freaaak" },
           { "name": "Kaiba", "aliases": [], "pop": 18, "note": "Not as much 'Freaky Friday' as it is 'body swap'. Memories are stored on chips, and people routinely swap bodies" },
-          { "name": "Urusei Yatsura", "aliases": [], "pop": 27, "note": "Yo that Ranma 1/2 author on some crack (crack :p)" },
-          { "name": "KonoSuba", "aliases": ["KonoSuba: God's Blessing on This Wonderful World!", "KonoSuba: God's Blessing on This Wonderful World! 3", "KonoSuba Season 3", "KonoSuba s3"], "pop": 1, "note": "Princess Iris should have anyone EXCEPT kazuma" }
+          { "name": "Urusei Yatsura", "aliases": [], "pop": 27, "note": "Yo that Ranma 1/2 author on some crack (crack 😛)" },
+          { "name": "A Whisker Away", "aliases": ["Nakitai Watashi wa Neko o Kaburu"], "pop": 67, "note": "Yes, but not really" },
+          { "name": "KonoSuba", "aliases": ["KonoSuba: God's Blessing on This Wonderful World!", "KonoSuba: God's Blessing on This Wonderful World! 3", "KonoSuba Season 3", "KonoSuba s3"], "pop": 1, "note": "Princess Iris should have anyone EXCEPT kazuma (me)" }
+        ]
+      }
+    ]
+  },
+    "2026-12-13": {
+    "title": "Daily #11",
+    "stages": [
+      {
+        "id": "d11-1",
+        "sector": "SCENE",
+        "prompt": "Name a scenario where an anime studio may include fanservice (e.g., bath scene)",
+        "hint": "Do not list a specific anime title in your response- it must be a description of the scene.",
+        "answers": [
+          { "name": "Bath Scene", "anime": "Bleach", "aliases": ["Bath"], "pop": 95, "note": "You never had an original thought." },
+          { "name": "Bath House Fight", "anime": "Armed Girls' Machiavellism", "aliases": ["Bath House Battle", "Fight at a Bath House"], "pop": 42, "note": "its just so peak [insert gif]" },
+          { "name": "Onsen", "anime": "Isekai Onsen Paradise", "aliases": ["Hot Spring", "Hot Spring Episode", "Hot Spring Scene"], "pop": 91, "note": "yo demolish this anime" },
+          { "name": "Beach Episode", "anime": "Darling in the FRANXX", "aliases": ["Beach Scene", "Beach"], "pop": 98, "note": "You never had an original thought." },
+          { "name": "Taking off Socks", "anime": "Alya-san Sometimes Hides Her Feelings in Russian", "aliases": ["Sock scene", "Sock"], "pop": 73, "note": "50% of the animation budget spent on that one alya scene" },
+          { "name": "OVA", "anime": "Kaguya-sama: Love is War", "aliases": ["Original Video Animation"], "pop": 50, "note": "yo some of these ovas are wild" },
+          { "name": "Dream Sequence", "anime": "The Angel Next Door Spoils Me Rotten", "aliases": ["Dream", "Dream Scene"], "pop": 59, "note": "mahiru ...?" },
+          { "name": "Himmel Appearance", "anime": "Frieren: Beyond Journey's End", "aliases": ["Himmel", "Himmel Existing", "Himmel Scene"], "pop": 1, "note": "my king himmel mentioned?" }
+        ]
+      },
+      {
+        "id": "d11-2",
+        "sector": "ANIME",
+        "prompt": "Name an anime with the word 'game' in it",
+        "hint": "It must contain the string 'game' in its official title (English, Japanese, etc.)",
+        "answers": [
+          { "name": "No Game No Life", "aliases": ["ngnl"], "pop": 93, "note": "Q: What is the overall premise of Sword Art Online? A:" },
+          { "name": "Tomodachi Game", "aliases": [], "pop": 80, "note": "just like tomodachi life 😊🥹 - classroom of the elite if it was good" },
+          { "name": "Liar Game", "aliases": [], "pop": 64, "note": "One of the few opening-carried anime (it is good tho) - abuku is fire" },
+          { "name": "New Game!", "aliases": ["new game"], "pop": 77, "note": "non non biyori but more chuddified" },
+          { "name": "The Exiled Heavy Knight Knows How to Game the System", "aliases": ["The Exiled Heavy Knight", "Heavy Knight", "Tsuihou sareta tenseii juu kishi wa geimu chishiki de musou suru", "tsuihou juukishi", "ehk", "tehkkhtgts"], "pop": 11, "note": "Worse pacing the One Piece istg" },
+          { "name": "Cultural Exchange with a Game Center Girl", "aliases": ["Geesen Shoujo to inbunka kouryuu","GaCen Girl", "Gasen shoujo"], "pop": 1, "note": "Nijika is that you????" }
+         ]
+      },
+      {
+        "id": "d11-3",
+        "sector": "CHARACTER",
+        "prompt": "Name an anime character with blue hair who is rejected romantically",
+        "hint": "There are a lot. Rejection can either by explicit or implied (including unrequited love)",
+        "answers": [
+          { "name": "Rem", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["rams sister"], "pop": 98, "note": "ZERO KARA *dies of peak*" },
+          { "name": "Anna Yanami", "anime": "Makeine: Too Many Losing Heroines!", "aliases": ["anna", "yanami"], "pop": 79, "note": "Yo this girl goofy (and broke) asf, w rice tho" },
+          { "name": "Ichigo", "anime": "Darling in the FRANXX", "aliases": [], "pop": 73, "note": "'best girl' until you remember zero two (and 001) also exist in this anime" },
+          { "name": "Ami Kawashima", "anime": "Toradora!", "aliases": ["ami", "kawashima"], "pop": 49, "note": "she didn't even confess (it was implied)" },
+          { "name": "Ruka Sarashima", "anime": "Rent-a-Girlfriend", "aliases": ["ruka", "sarashima"], "pop": 68, "note": "best girl imo (chizuru can date the author)" },
+          { "name": "Aoi Hyoudou", "anime": "Maid-sama", "aliases": ["aoi", "hyoudou", "aoi hyodo"], "pop": 18, "note": "yo this guy js like me (femboy)" },
+          { "name": "Fumino Furuhashi", "anime": "We Never Learn", "aliases": ["fumino", "furuhashi"], "pop": 8, "note": "In the alternate routes..." },
+          { "name": "Minami Nanami", "anime": "Bottom-tier Character Tomozaki", "aliases": ["mimimi", "minami"], "pop": 4, "note": "mimimimimimimimimimi" },
+          { "name": "Rui Tachibana", "anime": "Domestic Girlfriend", "aliases": ["rui"], "pop": 60, "note": "how do you get cracked episode one and still get rejected 😭" },
+          { "name": "Aya Arisugawa", "anime": "Tonikaku Kawaii", "aliases": ["aya", "aya from tonikaku kawaii"], "pop": 25, "note": "genuinely dumb as bricks (and funny asf)" },
+          { "name": "Mitsuo Yanagisawa", "anime": "Golden Time", "aliases": ["mitsuo", "yanagisawa"], "pop": 55, "note": "rejected so hard he became a white-blooded protestant 'Murican" },
+          { "name": "Rick Sanchez", "anime": "Rick and Morty: The Anime", "aliases": ["rick"], "pop": 1, "note": "yo rick got some SOUR taste" }
+        ]
+      },
+      {
+        "id": "d11-4",
+        "sector": "",
+        "prompt": "Name a random talent Subaru just happens to have.",
+        "hint": "My man Natsuki Subaru (from Re:Zero) is deada-- just a superhuman (just like me).",
+        "answers": [
+          { "name": "Pain Tolerance", "aliases": ["dying", "pain", "tolerance", "perserverance"], "pop": 92, "note": "genuinely inhuman pain tolerance (top five most tortured characters)" },
+          { "name": "Latte Art", "aliases": ["latte"], "pop": 8, "note": "In a side story, Subaru shows Rem how to do latte art (she ends up failing)" },
+          { "name": "Voice Modulation", "aliases": ["voice", "vocal inflection", "voice feminization", "voice modification"], "pop": 24, "note": "The one element of crossdressing Subaru wasn't able to master until he got Isekai'd" },
+          { "name": "Sewing", "aliases": ["knitting"], "pop": 51, "note": "Meili FEINING for them stuffed animals" },
+          { "name": "Whip Mastery", "aliases": ["whip", "whipping", "using a whip"], "pop": 68, "note": "yo subaru chill" },
+          { "name": "Oration", "aliases": ["speaking", "speeches", "speech"], "pop": 62, "note": "Why does everyone in this anime have mad speaking skills (except Subaru when he's speaking to Emilia) also his priestella speech is second only to rems ZERO KARA" },
+          { "name": "Painting", "aliases": ["painting", "watercolor", "drawing", "watercolor painting"], "pop": 15, "note": "He once drew Emilia and Beatrice" },
+          { "name": "Playing the Lyulyre", "aliases": ["playing instruments", "lyulyre", "playing the guitar", "guitar"], "pop": 38, "note": "This man can do EVERYTHING. Also Liliana is older than Priscilla" },
+          { "name": "Mayonnaise Making", "aliases": ["sauce", "sauce making", "mayonnaise"], "pop": 43, "note": "'God dayum BUSTINATOR' - a certain meme" },
+          { "name": "Astronomy", "aliases": ["stars", "space", "astronomy knowledge"], "pop": 78, "note": "'Subaru' in Japanese literally means the Pleiades star cluster" },
+          { "name": "Crossdressing", "aliases": ["cross dressing", "femboy", "femboymaxxing", "drag", "natsumi schwartz", "dressing up as a girl"], "pop": 67, "note": "natsumi schwartz 😛" },
+          { "name": "Ice Skating", "aliases": ["figure skating"], "pop": 1, "note": "This man used to be called the 'Ice Princess' back in Japan due to his skating prowess..." }
+        ]
+      },
+      {
+        "id": "d11-5",
+        "sector": "ANIME",
+        "prompt": "Name a sports anime.",
+        "hint": "An anime that revolves around an officially recognized sport (or more).",
+        "answers": [
+          { "name": "Blue Lock", "aliases": [""], "pop": 98, "note": "hardly an anime, more like a montage of music and still lifes" },
+          { "name": "Haikyuu!", "aliases": ["Haikyuu!! To the Top"], "pop": 95, "note": "an actual sports anime (unlike blue lock)" },
+          { "name": "Blue Box", "aliases": [""], "pop": 84, "note": "official hige dandism cooked with this opening (also love the animation style)" },
+          { "name": "Ping Pong the Animation", "aliases": ["ping pong"], "pop": 68, "note": "PEAK" },
+          { "name": "Teekyu", "aliases": [""], "pop": 33, "note": "One of the greatest animes of all time, second only to Nekopara" },
+          { "name": "Gamers!", "aliases": [""], "pop": 15, "note": "esports... count, i think?" }, 
+          { "name": "March Comes in Like a Lion", "aliases": ["sangatsu no lion"], "pop": 1, "note": "Rei Kiriyami, the main character, is professional Shoji, or Japanese Chess, player. Shoji is an officially recognized sport." }
         ]
       }
     ]
