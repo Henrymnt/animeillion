@@ -166,11 +166,11 @@
         "prompt": "Name a stand in JoJo's Bizarre Adventure",
         "hint": "A supernatural ability possessed by a character in the series- including all spin-offs, side stories, or adaptations.",
         "answers": [
-          { "name": "Star Platinum", "aliases": [], "pop": 91, "note": "Super iconic" },
-          { "name": "Super Fly", "aliases": [], "pop": 65, "note": "Pretty niche, ig" },
-          { "name": "Bastet", "aliases": [], "pop": 25, "note": "Mad freaaakkyyyy" },
-          { "name": "Wired", "aliases": [], "pop": 24, "note": "Part 7 is peak?" },
-          { "name": "Gucci Bag Stand", "aliases": ["gucci", "gucci bag"], "pop": 0, "note": "Why does this even exist?" }
+          { "name": "Star Platinum", "anime": "JoJo's Bizarre Adventure", "aliases": [], "pop": 91, "note": "Super iconic" },
+          { "name": "Super Fly", "anime": "JoJo's Bizarre Adventure", "aliases": [], "pop": 65, "note": "Pretty niche, ig" },
+          { "name": "Bastet", "anime": "JoJo's Bizarre Adventure", "aliases": [], "pop": 25, "note": "Mad freaaakkyyyy" },
+          { "name": "Wired", "anime": "JoJo's Bizarre Adventure", "aliases": [], "pop": 24, "note": "Part 7 is peak?" },
+          { "name": "Gucci Bag Stand", "anime": "JoJo's Bizarre Adventure", "aliases": ["gucci", "gucci bag"], "pop": 0, "note": "Why does this even exist?" }
          ]
       },
       {
@@ -297,7 +297,7 @@
       {
         "id": "d3-5",
         "sector": "ANIME",
-        "prompt": "Name an upcoming anime (accurate as of December 2026)",
+        "prompt": "Name an upcoming anime (accurate as of March 2026)",
         "hint": "Any season of anime that has not premiered and has been announced to be in production according to MyAnimeList (with exceptions). Future seasons/specials of existing/completed series count as well.",
         "answers": [
             { "name": "Mashle: Magic and Muscles Season 3: The Tri-Magicathlon Divine Visionary Final Exam Arc", "aliases": ["mashle", "mashle season 3", "the trimagicathlon divine visionary final exam arc"], "pop": 73, "note": "It premieres on January 9, 2027." },
@@ -923,7 +923,7 @@
         "geminiinstructions": "Only accept and display the title that contains one word. For example, reject Hell's Paradise but accept Jigokuraku - make sure to display the one word title as well.",
         "answers": [
           { "name": "Erased", "aliases": [], "pop": 81, "note": "ts so peak. Also, I don't know how they managed to shorten 'Boku dake ga Inai Machi' to 'Erased'" }, 
-          { "name": "86", "aliases": ["Eighty-six"], "pop": 86, "note": "Numbers count too." },
+          { "name": "86", "aliases": ["Eighty-six"], "pop": 86, "note": " 86." },
           { "name": "Mushishi", "aliases": [], "pop": 68, "note": "Socrates level pull" },
           { "name": "Mononoke", "aliases": [], "pop": 32, "note": "Not Princess Mononoke, LSD Mononoke" },
           { "name": "X", "aliases": ["x"], "pop": 0, "note": "(formerly known as Twitter)" }    
@@ -1104,7 +1104,7 @@
           { "name": "Rimuru Tempest", "anime": "That Time I Got Reincarnated as a Slime", "aliases": ["Rimuru", "Shizu"], "pop": 20, "note": "Just so you know, Rimuru chooses to take the shape of a female (who is also a former hero and colleague)" },
           { "name": "Fushi", "anime": "To Your Eternity", "aliases": ["The Beholder"], "pop": 71, "note": "Fushi has the ability to turn into anybody who has left an impact on his heart. Anyone in the eyes of 'the beholder'." },
           { "name": "Mew", "anime": "Pokémon", "aliases": [], "pop": 31, "note": "Apparently the genetic ancestor of all Pokemon (yams)" },
-          { "name": "Oingo", "anime": "Jojo's Bizarre Adventure", "aliases": [], "pop": 12, "note": "Episode was mad funny, according to William" },
+          { "name": "Oingo", "anime": "JoJo's Bizarre Adventure", "aliases": [], "pop": 12, "note": "Episode was mad funny, according to William" },
           { "name": "No-Face", "anime": "Spirited Away", "aliases": ["No face", "Kaonashi"], "pop": 0, "note": "We ALL know No-Face is mad thicc" }
         ]
       },
@@ -1276,7 +1276,7 @@
           { "name": "I Want to Eat Your Pancreas", "aliases": ["Kimi no Suizou wo Tabetai"], "pop": 21, "note": "" },
           { "name": "That Time I Got Reincarnated as a Slime Season 2", "aliases": ["Tensei shitara Slime Datta Ken 2nd Season", "TenSura Season 2", "TTIGRAAS Season 2"], "pop": 21, "note": "" },
           { "name": "Overlord II", "aliases": ["Overlord Season 2", "Overlord 2"], "pop": 20, "note": "" },
-          { "name": "K-On!", "aliases": ["K-On", "kon"], "pop": 20, "note": "Holy nazi" },
+          { "name": "K-On!", "aliases": ["K-On", "kon"], "pop": 20, "note": "Holy na*i" },
           { "name": "Kaguya-sama: Love Is War -Ultra Romantic-", "aliases": ["Kaguya-sama wa Kokurasetai: Ultra Romantic", "Kaguya-sama Season 3", "Kaguya-sama: Love Is War Season 3", "Ultra Romantic"], "pop": 19, "note": "" },
           { "name": "Magi: The Labyrinth of Magic", "aliases": ["Magi"], "pop": 19, "note": "" },
           { "name": "Date A Live", "aliases": [], "pop": 18, "note": "yams" },
@@ -1508,13 +1508,14 @@
         "id": "d9-4",
         "sector": "ANIME",
         "prompt": "Name an anime series that was adapted from a manga published in a Shonen magazine",
-        "hint": "",
+        "hint": "Weekly Shounen Jump, Weekly Shōnen Sunday, Jump GIGA, etc.",
         "answers": [
           { "name": "One Piece", "aliases": [""], "pop": 100, "note": "We gon all be dead by the time Oda finishes this" },
           { "name": "Chainsaw Man", "aliases": ["csm"], "pop": 95, "note": "Fujimoto on some crack" },
           { "name": "Kaguya-sama: Love Is War", "aliases": ["Kaguya sama", "Love is war"], "pop": 64, "note": "OH LOVE ME MISTER OOH MISTER" },
           { "name": "Bobobo-bo Bo-bobo", "aliases": ["bobobobo bobobo"], "pop": 39, "note": "This manga series contains an iconic silly character popularity poll, one that has inspired countless other mangaka's works (including Hajime Komoto, the creator of Mashle)." },
-          { "name": "Tonikaku Kawaii", "aliases": ["Tonikawa"], "pop": 0, "note": "TONIKAKU KAWAII REFERENCE OH MY GAWWWWWWD" }
+          { "name": "Tonikaku Kawaii", "aliases": ["Tonikawa"], "pop": 25, "note": "TONIKAKU KAWAII REFERENCE OH MY GAWWWWWWD" },
+          { "name": "Black Torch", "aliases": [], "pop": 0, "note": "Canceled in Jump Square after just 19 chapters from 2016 to 2018 due to low rankings, it gained a massive cult following online (especially in Western circles) and later received a full 12-episode anime adaptation." }
         ]
       },
       {
@@ -1523,17 +1524,113 @@
         "prompt": "Name a power system in an anime",
         "hint": "A set of rules, energy sources, and limits that explain how characters get, use, and scale supernatural or combat abilities.",
         "answers": [
-            { "name": "Magic", "anime": "You Tell Me", "aliases": ["mahou", "Magic System", "Magical System", "Magic Power", "Magical Power"], "pop": 100, "note": "" },
-            { "name": "Nen", "anime": "Hunter x Hunter", "aliases": [""], "pop": 95, "note": "" },
-            { "name": "Devil Fruits", "anime": "One Piece", "aliases": ["fruits"], "pop": 93, "note": "" },
-            { "name": "Stands", "anime": "Jojo's Bizarre Adventure", "aliases": [], "pop": 91, "note": "" },
-            { "name": "Magic from Re:Zero", "anime": "Re:Zero − Starting Life in Another World", "aliases": [""], "pop": 33, "note": "" },
-            { "name": "Divine Protections", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["Blessings"], "pop": 55, "note": "" },
+            { "name": "Magic", "anime": "You Tell Me", "aliases": ["mahou", "Magic System", "Magical System", "Magic Power", "Magical Power"], "pop": 100, "note": "Literally every isekai and every fantasy and every action shounen as a system called 'Magic'" },
+            { "name": "Nen", "anime": "Hunter x Hunter", "aliases": [""], "pop": 95, "note": "All that power just to become a pedo 😔" },
+            { "name": "Devil Fruits", "anime": "One Piece", "aliases": ["fruits"], "pop": 93, "note": "We ALL eatin that larp-larp fruit" },
+            { "name": "Stands", "anime": "JoJo's Bizarre Adventure", "aliases": [], "pop": 91, "note": "Freaaaaky ahh power system" },
+            { "name": "Magic from Re:Zero", "anime": "Re:Zero − Starting Life in Another World", "aliases": [""], "pop": 33, "note": "Subaru absolutely destroyed his gate" },
+            { "name": "Divine Protections", "anime": "Re:Zero − Starting Life in Another World", "aliases": ["Blessings"], "pop": 55, "note": "Reinhard missing the divine protection of motherly love (and also intelligence)" },
             { "name": "Authorities", "anime": "Re:Zero − Starting Life in Another World", "aliases": [""], "pop": 43, "note": "" },
-            { "name": "Magic from Witch Hat Atelier", "anime": "Witch Hat Atelier", "aliases": ["Sigils", "Glyph Magic"], "pop": 30, "note": "" },
-            { "name": "Sigils from Darwin's Game", "anime": "Darwin's Game", "aliases": [], "pop": 17, "note": "" },
-            { "name": "Trion and Triggers", "anime": "World Trigger", "aliases": ["Trion", "Triggers"], "pop": 12, "note": "" },
-            { "name": "Invisible Black Matter", "anime": "Ajin: Demi-Human", "aliases": ["ibm", "ajin power system", "ajin", "black ghosts"], "pop": 0, "note": "" }
+            { "name": "Magic from Witch Hat Atelier", "anime": "Witch Hat Atelier", "aliases": ["Sigils", "Glyph Magic"], "pop": 30, "note": "Legitimately one of the coolest power systems devised in anime" },
+            { "name": "Sigils from Darwin's Game", "anime": "Darwin's Game", "aliases": [], "pop": 17, "note": "More depressing Witch Hat Atelier" },
+            { "name": "Trion and Triggers", "anime": "World Trigger", "aliases": ["Trion", "Triggers"], "pop": 12, "note": "What rhymes with bigger?" },
+            { "name": "Invisible Black Matter", "anime": "Ajin: Demi-Human", "aliases": ["ibm", "ajin power system", "ajin", "black ghosts"], "pop": 0, "note": "I didn't know International Business Machines Corporation (IBM) had a dedicated power system - actually they're called PSU's" }
+        ]
+      }
+    ]
+  },
+  "2026-12-12": {
+    "title": "Daily #10",
+    "stages": [
+      {
+        "id": "d10-1",
+        "sector": "ABILITY",
+        "prompt": "Name a quirk from My Hero Academia",
+        "hint": "Any named or mentioned quirk in My Hero Academia",
+        "answers": [
+          { "name": "One For All", "anime": "My Hero Academia", "aliases": ["ofa"], "pop": 95, "note": "I agree. United States of SMASH." }, 
+          { "name": "All For One", "anime": "My Hero Academia", "aliases": ["AFO"], "pop": 85, "note": "Used by AFO (same name) and Shigaraki to pursue petty theft as a career (and a little more)" },
+          { "name": "Explosion", "anime": "My Hero Academia", "aliases": [], "pop": 91, "note": "My man Bakugo got sweaty ahh hands" },
+          { "name": "Half-Cold Half-Hot", "anime": "My Hero Academia", "aliases": ["Half-Hot Half-Cold", "half cold"], "pop": 88, "note": "My man Todoroki got some fiery daddy issues" },
+          { "name": "Frog", "anime": "My Hero Academia", "aliases": [], "pop": 82, "note": "crazy tung game" },
+          { "name": "Blackwhip", "anime": "My Hero Academia", "aliases": [], "pop": 75, "note": "Whip but black (ayo?), used by Daigoro Banjo and Izuku Midoriya" },
+          { "name": "Copy", "anime": "My Hero Academia", "aliases": [], "pop": 45, "note": "AFO but socialist, used by Neito Monoma" },
+          { "name": "Magic", "anime": "My Hero Academia", "aliases": [], "pop": 8, "note": "Los Angeles Lakers legend is all im sayin" },
+          { "name": "Luminescence", "anime": "My Hero Academia", "aliases": [], "pop": 5, "note": "The 'supposed' first quirk used by the Qing Qing Glowing Baby who got low-diffed by AFO" },
+          { "name": "Wooden Swords From His Hands", "anime": "My Hero Academia", "aliases": [], "pop": 2, "note": "A Quirk in My Hero Academia: Vigilantes used by Jube Namimaru. It's widely noted as a nod to Marvel's Wolverine." },
+          { "name": "Spray Bottle", "anime": "My Hero Academia", "aliases": [], "pop": 0, "note": "Yeah nah this is ridiculous" }
+        ]
+      },
+      {
+        "id": "d10-2",
+        "sector": "ANIME",
+        "prompt": "Name a CGDCT (Cute Girls Doing Cute Things) anime",
+        "hint": "An anime and manga subgenre focused on female characters doing everyday activities, hobbies, or low-stakes adventures in a charming, lighthearted way.",
+        "answers": [
+          { "name": "K-On!", "aliases": ["K-ON", "kon"], "pop": 96, "note": "I see you..." },
+          { "name": "Bocchi the Rock!", "aliases": ["Bocchi the Rock", "bocchi"], "pop": 93, "note": "'distortion, its motion' - agreed. :p" },
+          { "name": "Laid-Back Camp", "aliases": ["Yuru Camp"], "pop": 84, "note": "I once guessed 'yuru camp' on Bocchi the Rock, whoopsie" },
+          { "name": "Lucky Star", "aliases": ["rakki suta"], "pop": 88, "note": ":DDD, also whats with the strange ending themes" },
+          { "name": "Azumanga Daioh", "aliases": ["azumanga"], "pop": 75, "note": "i wish a were a bird" },
+          { "name": "Nichijou", "aliases": ["Nichijou My Ordinary Life"], "pop": 80, "note": "They tell me, 'Keep it simple, I tell them, 'Take it slow.' I feed and water an idea so I let it grow. - The Living Tombstone" },
+          { "name": "A Place Further Than the Universe", "aliases": ["Sora yori mo Tooi Basho", "yorimoi", "sora yori", "APFTTU"], "pop": 71, "note": ":sob:" },
+          { "name": "Jellyfish Can't Swim in the Night", "aliases": ["Jellyfish cant swim at night", "Yoru no Kurage wa Oyogenai"], "pop": 18, "note": "SIX SEVEENNNN (elite ball knowledge)" },
+          { "name": "Do It Yourself!!", "aliases": ["diy"], "pop": 16, "note": "🪚 ahh anime" },
+          { "name": "Ruri Rocks!", "aliases": [], "pop": 22, "note": "yo the yams are getting outta hand" },
+          { "name": "Mono", "aliases": [], "pop": 8, "note": "sha la la la" },
+          { "name": "Girls' Last Tour", "aliases": ["Shoujo Shuumatsu Ryokou", "girls last tour", "girls last larp"], "pop": 0, "note": "Not the most niche necessarily, but the most underrated. It's also *barely* CGDCT (since it has no ecchi 😔)." }
+         ]
+      },
+      {
+        "id": "d10-3",
+        "sector": "CHARACTER",
+        "prompt": "Name an anime character who has eaten a body part",
+        "hint": "It has to have happened at least once, and it must be a body part of a humanoid creature",
+        "answers": [
+          { "name": "Denji", "anime": "Chainsaw Man", "aliases": [], "pop": 16, "note": "makima yams (literally)" },
+          { "name": "Yuji Itadori", "anime": "Jujutsu Kaiden", "aliases": ["Yuji", "Itadori"], "pop": 94, "note": "Typa chicken finger in school lunches" },
+          { "name": "The Smiling Titan", "anime": "Attack on Titan", "aliases": ["Dina Fritz"], "pop": 55, "note": ":D" },
+          { "name": "En", "anime": "Dorohedoro", "aliases": ["Mr en", "Mr. En", "Yeon", "Boss En"], "pop": 45, "note": "even worse shrooms" },
+          { "name": "Deku", "anime": "My Hero Academia", "aliases": ["Izuku Midoriya", "Izuku", "Midoriya"], "pop": 0, "note": "I also eat hair." }
+        ]
+      },
+      {
+        "id": "d10-4",
+        "sector": "PERSON",
+        "prompt": "Name a voice actor who has voice acted in an anime",
+        "hint": "Any official dub - accepts either last name or full name",
+        "answers": [
+          { "name": "Yuki Kaji", "anime": "Attack on Titan (Eren Jaeger), My Hero Academia (Shoto Todoroki)", "aliases": ["Kaji"], "pop": 95, "note": "He voices people with some pretty fiery daddy issues" },
+          { "name": "Rie Takahashi", "anime": "KonoSuba (Megumin), Re:Zero (Emilia), Oshi no Ko (Ai Hoshino)", "aliases": ["Takahashi"], "pop": 87, "note": "All the voices in Isekai Quartet, pretty much" },
+          { "name": "Ian Sinclair", "anime": "One Piece (Brook), Kaguya-sama: Love Is War (Narrator), Space Dandy (Space Dandy)", "aliases": ["Sinclair"], "pop": 55, "note": "Best narrator in fiction." },
+          { "name": "Christian Bale", "anime": "Howl's Moving Castle (Bale)", "aliases": ["Bale"], "pop": 63, "note": "voiced the big howl" },
+          { "name": "Robert Pattinson", "anime": "The Boy and the Heron (The Gray Heron)", "aliases": ["Pattinson"], "pop": 35, "note": "birhd." },
+          { "name": "Willem Dafoe", "anime": "Tales from Earthsea (Cob)", "aliases": ["Dafoe"], "pop": 16, "note": "Top ten movies no one has ever seen (except me)" },
+          { "name": "Huxley Westemeier", "anime": "Lonely Castle in the Mirror (Rion Mizumori), The First Slam Dunk (Junpei)", "aliases": ["Huxley", "Westemeier"], "pop": 1, "note": "Brian's opp (i know this guy from isef)" },
+          { "name": "Hayao Miyazaki", "anime": "Mei and the Kittenbus (Totoro/Catbus), Imaginary Flying Machines (Narrator)", "aliases": ["Miyazaki"], "pop": 0, "note": "Yes, the kingpin of Ghibli. However, he's only voice acted in Ghibli shorts that are technically only supposed to be watched at the Ghibli museum." }
+        ]
+      },
+      {
+        "id": "d10-5",
+        "sector": "ANIME",
+        "prompt": "Name an anime that implements the 'Freaky Friday' gimmick (body swapping)",
+        "hint": "A comedic trope where two people somehow switch bodies.",
+        "answers": [
+          { "name": "Your Name.", "aliases": ["Your Name", "Kimi no Na wa"], "pop": 99, "note": "taki lowk a freeeak" },
+          { "name": "Kokoro Connect", "aliases": [], "pop": 76, "note": "Yamada and the seven witches but less kissing and more depression" },
+          { "name": "Yamada-kun and the Seven Witches", "aliases": ["Yamada-kun to 7-nin no Majo"], "pop": 84, "note": "Holy shi theres so much kissing :o" },
+          { "name": "Dragon Ball Z", "aliases": ["DBZ"], "pop": 92, "note": "Generational sell from Captain Ginyu (and it happens again...)" },
+          { "name": "One Piece", "aliases": [], "pop": 73, "note": "Trafalgar Law Op-Op Fruit creating ops" },
+          { "name": "Rascal Does Not Dream of Bunny Girl Senpai", "aliases": ["Seishun Buta Yarou", "bunny girl senpai"], "pop": 66, "note": "It should have been me not her :0 - Nodoka also built like ram" },
+          { "name": "JoJo's Bizarre Adventure: Golden Wind", "aliases": ["JoJo's Bizarre Adventure", "JoJos Part 5", "JoJo Part 5", "Vento Aureo", "Golden Wind"], "pop": 70, "note": "What is jojos even about :sob:" },
+          { "name": "The Disastrous Life of Saiki K.", "aliases": ["Saiki Kusuo no Psi-nan", "Saiki K."], "pop": 59, "note": "Saiki accidentally swaps bodies with Teruhashi (crazy sell)" },
+          { "name": "Gintama", "aliases": [], "pop": 63, "note": "Truck-kun doing wonders :D" },
+          { "name": "Fairy Tail", "aliases": [], "pop": 50, "note": "guess we gotta watch fairy tail" },
+          { "name": "A Whisker Away", "aliases": ["Nakitai Watashi wa Neko o Kaburu"], "pop": 67, "note": "Yes, but not really" },
+          { "name": "Punch Line", "aliases": [], "pop": 10, "note": "This guy a freaaak" },
+          { "name": "Kaiba", "aliases": [], "pop": 18, "note": "Not as much 'Freaky Friday' as it is 'body swap'. Memories are stored on chips, and people routinely swap bodies" },
+          { "name": "Urusei Yatsura", "aliases": [], "pop": 27, "note": "Yo that Ranma 1/2 author on some crack (crack :p)" },
+          { "name": "KonoSuba", "aliases": ["KonoSuba: God's Blessing on This Wonderful World!"], "pop": 0, "note": "Princess Iris should have anyone EXCEPT kazuma" }
         ]
       }
     ]
