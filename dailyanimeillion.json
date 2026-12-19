@@ -1926,11 +1926,14 @@
       {
         "id": "d12-3",
         "sector": "CHARACTER",
-        "prompt": "Name a female anime character with pink hair",
+        "prompt": "Name an anime character with pink hair",
         "hint": "Pink hair represents silly goofy (or eternal torture)",
         "answers": [
           { "name": "Ram", "anime": "Re:Zero - Starting Life in Another World", "aliases": [], "pop": 84, "note": "We NEED that wrath IF anime adaptation" },
+          { "name": "Saiki Kusuo", "anime": "The Disastrous Life of Saiki K.", "aliases": ["saki", "saiki", "saiki k."], "pop": 87, "note": "My nonchalant goofy-ahh-hair king" },
           { "name": "Zero Two", "anime": "Darling in the FRANXX", "aliases": ["02"], "pop": 93, "note": "yaaaaaaaaaaaaaaaaaaaaams" },
+          { "name": "Astolfo", "anime": "Fate Series", "aliases": [], "pop": 95, "note": "Yaammmmmms" },
+          { "name": "Hisoka Morow", "anime": "Hunter x Hunter", "aliases": ["hisoka"], "pop": 79, "note": "All that power just to become a pedo 😔" },
           { "name": "Kurumi Fukuga", "anime": "FX Fighter Kurumi-chan", "aliases": ["kurumi", "fukuga", "kurumi chan"], "pop": 60, "note": "Top ten horror anime" },
           { "name": "Nadeshiko Kagamihara", "anime": "Laid-Back Camp", "aliases": ["nadeshiko", "kagamihara"], "pop": 35, "note": "Deadahh built like 😃" },
           { "name": "Tsukasa Yuzaki", "anime": "Tonikaku Kawaii", "aliases": ["tsukasa"], "pop": 67, "note": "TONIKAKU KAWAII REFERENCE OH MY GAWWWWWWD" },
