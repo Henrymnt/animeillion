@@ -1904,7 +1904,7 @@
           { "name": "-dono", "aliases": ["dono"], "pop": 55, "note": "Like Rimuru-dono (Tensura)" },
           { "name": "-tono", "aliases": ["tono"], "pop": 15, "note": "Like Waka-tono (Dororo)" },
           { "name": "-han", "aliases": ["han"], "pop": 4, "note": "Like Aizen-han (Gin Ichimaru from Bleach)" },
-          { "name": "no kimi", "aliases": [], "pop": 3, "note": "Like Moro no Kimi (Princess Mononoke)" },
+          { "name": "-no Kimi", "aliases": [], "pop": 3, "note": "Like Moro no Kimi (Princess Mononoke)" },
           { "name": "-ue", "aliases": ["ue"], "pop": 21, "note": "Like Chichi-ue (Soul Eater)" },
           { "name": "-gozen", "aliases": ["gozen"], "pop": 14, "note": "Like Eboshi-gozen (Princess Mononoke)" },
           { "name": "-meijin", "aliases": ["meijin"], "pop": 15, "note": "Like Suou-meijin (Chihayafuru)" },
@@ -1919,8 +1919,8 @@
           { "name": "-chama", "aliases": ["chama"], "pop": 6, "note": "Like Rika-chama (Higurashi)" },
           { "name": "-tama", "aliases": ["tama"], "pop": 7, "note": "[Someone]-tama (Kotaro Lives Alone)" },
           { "name": "Title", "aliases": ["-senshu", "senshu", "touryou", "-touryou"], "pop": 25, "note": "Someone refered to by their occupation/non-standard title. Like Hinata-senshu (Haikyu!) *senshu means athlete*" },
-          { "name": "go-", "aliases": ["go"], "pop": 4, "note": "A prefix? This one will never be attached to regular names though - like Go-shujin-sama (literally any anime)" },
-          { "name": "o-", "aliases": ["o"], "pop": 1, "note": "A prefix? Like O-Tae (Gintama)" }
+          { "name": "Go-", "aliases": ["go"], "pop": 4, "note": "A prefix? This one will never be attached to regular names though - like Go-shujin-sama (literally any anime)" },
+          { "name": "O-", "aliases": ["o"], "pop": 1, "note": "A prefix? Like O-Tae (Gintama)" }
          ]
       },
       {
